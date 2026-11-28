@@ -458,7 +458,7 @@ def cmd_overview(a):
     out = pr.cache / "overview"
     out.mkdir(parents=True, exist_ok=True)
     items = sorted((e for e in man["media"].values() if e.get("status") != "removed" and not e.get("duplicate_of")
-                    and e["kind"] == a.kind), key=lambda e: e.get("path", ""))
+                    and e["kind"] == a.kind and (not a.path or e.get("path", "").startswith(a.path))), key=lambda e: e.get("path", ""))
     if a.kind == "video":
         per, cols = a.per_page, a.frames
         for pg in range(0, len(items), per):
@@ -473,7 +473,7 @@ def cmd_overview(a):
                     imgs.append(pr.idx(e["id"]) / t["file"])
                     dur = ix.get("probe", {}).get("duration", 0)
                     labs.append(f"{e['id']} {fmt_t(t['t'])}/{dur:.0f}s" if k == 0 else fmt_t(t["t"]))
-            dest = out / f"videos-{pg // per + 1:02d}.jpg"
+            dest = out / f"videos{('-' + a.path.replace('/', '')) if a.path else ''}-{pg // per + 1:02d}.jpg"
             contact_sheet(imgs, labs, dest, cols=cols, cell=a.cell, title=f"videos {pg + 1}-{min(len(items), pg + per)} of {len(items)}")
             print(dest)
     else:
@@ -481,6 +481,6 @@ def cmd_overview(a):
         for pg in range(0, len(items), per):
             chunk = items[pg:pg + per]
             imgs = [pr.idx(e["id"]) / "thumbs" / "t0000000.jpg" for e in chunk]
-            dest = out / f"photos-{pg // per + 1:02d}.jpg"
+            dest = out / f"photos{('-' + a.path.replace('/', '')) if a.path else ''}-{pg // per + 1:02d}.jpg"
             contact_sheet(imgs, [e["id"] for e in chunk], dest, cols=a.frames, cell=a.cell, title=f"photos {pg + 1}-{min(len(items), pg + per)} of {len(items)}")
             print(dest)

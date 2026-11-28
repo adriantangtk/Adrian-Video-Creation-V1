@@ -135,7 +135,7 @@ def bang():
 if __name__ == "__main__":
     bgs = json.loads(sys.argv[1]) if len(sys.argv) > 1 else {}
     jobs = {"title": title(), "chapter-day1": chapter(1, "27 November 2026", "Building the tribe"),
-            "chapter-day2": chapter(2, "28 November 2026", "C.A.R.E in action"), "padlet": padlet(), "bang": bang()}
+            "chapter-day2": chapter(2, "28 November 2026", "Champions of C.A.R.E"), "padlet": padlet(), "bang": bang()}
     for name, (dur, html) in jobs.items():
         d = ROOT / "graphics" / f"v4-{name}"
         (d / "vendor").mkdir(parents=True, exist_ok=True); (d / "fonts").mkdir(exist_ok=True)

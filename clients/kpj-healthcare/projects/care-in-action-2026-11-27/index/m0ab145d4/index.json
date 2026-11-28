@@ -1,0 +1,58 @@
+{
+ "probe": {
+  "duration": 7.0,
+  "size": 1606115,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 210,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 7.0
+  }
+ ],
+ "quality": {
+  "frames_decoded": 210,
+  "luma_mean": 62.1,
+  "dark_pct": 0.0,
+  "bright_pct": 0.5,
+  "sat_mean": 3.2
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m0ab145d4",
+ "name": "v4-bang.mp4",
+ "kind": "video",
+ "sha256": "089d03fa1359ab28f05a4c8db1e1f9467fd03fe6a3789cf4c3522fae7a40242d",
+ "indexed": "2026-11-28T19:28:03+00:00"
+}

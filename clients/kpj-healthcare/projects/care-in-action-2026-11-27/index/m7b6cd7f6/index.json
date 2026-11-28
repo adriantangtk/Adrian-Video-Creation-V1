@@ -1,0 +1,48 @@
+{
+ "probe": {
+  "duration": 2.433333,
+  "size": 621794,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 73,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.433
+  }
+ ],
+ "quality": {
+  "frames_decoded": 73,
+  "luma_mean": 58.7,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 3.0
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m7b6cd7f6",
+ "name": "v4-chapter-day2.mp4",
+ "kind": "video",
+ "sha256": "2c728f34c0738a5ea66c251ee5d7b8e4cb712cfc6f03921466b6d90402582cb5",
+ "indexed": "2026-11-28T19:27:59+00:00"
+}

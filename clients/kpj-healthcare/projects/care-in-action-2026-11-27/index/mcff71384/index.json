@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3000,
+  "h": 4000,
+  "taken": "2026:11:28 16:31:38",
+  "luma_mean": 101.9
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mcff71384",
+ "name": "20261128_163138.jpg",
+ "kind": "photo",
+ "sha256": "59add66e5007e15acc583dfd814ac2dd7b816b5661d7280386b947872c627c71",
+ "indexed": "2026-11-28T18:54:06+00:00"
+}

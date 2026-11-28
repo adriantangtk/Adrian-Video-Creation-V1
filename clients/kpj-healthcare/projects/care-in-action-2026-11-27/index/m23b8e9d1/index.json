@@ -1,0 +1,73 @@
+{
+ "probe": {
+  "duration": 12.1,
+  "size": 3796617,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 363,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 12.1
+  }
+ ],
+ "quality": {
+  "frames_decoded": 363,
+  "luma_mean": 90.2,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 3.2
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m23b8e9d1",
+ "name": "v4-padlet.mp4",
+ "kind": "video",
+ "sha256": "7dfc5a507862459b6ce6b8746048f560658d11155829118e98286f25a232bcfe",
+ "indexed": "2026-11-28T19:28:05+00:00"
+}

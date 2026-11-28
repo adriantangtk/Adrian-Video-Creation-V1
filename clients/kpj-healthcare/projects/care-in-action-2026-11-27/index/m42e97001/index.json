@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 2.5,
+  "size": 9852375,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 75,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.5
+  }
+ ],
+ "quality": {
+  "frames_decoded": 75,
+  "luma_mean": 116.8,
+  "dark_pct": 1.3,
+  "bright_pct": 0.0,
+  "sat_mean": 5.9,
+  "audio": {
+   "lufs": -70.0,
+   "true_peak": "-inf",
+   "silences": [
+    [
+     0.0,
+     2.52
+    ]
+   ]
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m42e97001",
+ "name": "grid-finale.mp4",
+ "kind": "video",
+ "sha256": "2b31eb62fb4a28a7a196cdb6f6fa5f3741d8a33e98cf6047781213ea7692befc",
+ "indexed": "2026-11-28T19:28:05+00:00"
+}

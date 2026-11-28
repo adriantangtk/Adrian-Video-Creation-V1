@@ -1,0 +1,240 @@
+{
+ "model": "small",
+ "words": [
+  {
+   "w": "Hari",
+   "s": 0.0,
+   "e": 0.4
+  },
+  {
+   "w": "ini",
+   "s": 0.4,
+   "e": 0.7
+  },
+  {
+   "w": "kita",
+   "s": 0.7,
+   "e": 1.1
+  },
+  {
+   "w": "jumpa",
+   "s": 1.1,
+   "e": 1.59
+  },
+  {
+   "w": "lagi",
+   "s": 1.59,
+   "e": 1.94
+  },
+  {
+   "w": "dan",
+   "s": 2.0,
+   "e": 2.37
+  },
+  {
+   "w": "saya",
+   "s": 2.37,
+   "e": 2.87
+  },
+  {
+   "w": "minta",
+   "s": 2.87,
+   "e": 3.48
+  },
+  {
+   "w": "maaf",
+   "s": 3.48,
+   "e": 4.0
+  },
+  {
+   "w": "kalau",
+   "s": 4.0,
+   "e": 5.04
+  },
+  {
+   "w": "sialat",
+   "s": 5.04,
+   "e": 5.55
+  },
+  {
+   "w": "cakap",
+   "s": 5.55,
+   "e": 5.94
+  },
+  {
+   "w": "ada",
+   "s": 6.0,
+   "e": 6.3
+  },
+  {
+   "w": "putih",
+   "s": 6.3,
+   "e": 6.78
+  },
+  {
+   "w": "sialat",
+   "s": 6.79,
+   "e": 7.37
+  },
+  {
+   "w": "sentuh",
+   "s": 7.37,
+   "e": 8.0
+  },
+  {
+   "w": "agaknya",
+   "s": 8.0,
+   "e": 9.06
+  },
+  {
+   "w": "lambat",
+   "s": 9.06,
+   "e": 9.94
+  },
+  {
+   "w": "sikit",
+   "s": 9.94,
+   "e": 10.0
+  },
+  {
+   "w": "kita",
+   "s": 10.0,
+   "e": 10.0
+  },
+  {
+   "w": "habis",
+   "s": 10.0,
+   "e": 10.0
+  },
+  {
+   "w": "tapi",
+   "s": 10.0,
+   "e": 10.99
+  },
+  {
+   "w": "kita",
+   "s": 10.99,
+   "e": 11.8
+  },
+  {
+   "w": "enjoy",
+   "s": 11.8,
+   "e": 12.0
+  },
+  {
+   "w": "okey",
+   "s": 12.0,
+   "e": 13.8
+  },
+  {
+   "w": "okey",
+   "s": 12.0,
+   "e": 13.8
+  },
+  {
+   "w": "jadi",
+   "s": 14.0,
+   "e": 14.61
+  },
+  {
+   "w": "kita",
+   "s": 14.61,
+   "e": 15.22
+  },
+  {
+   "w": "ingat",
+   "s": 15.22,
+   "e": 15.94
+  },
+  {
+   "w": "kita",
+   "s": 16.0,
+   "e": 16.57
+  },
+  {
+   "w": "datang",
+   "s": 16.57,
+   "e": 17.41
+  },
+  {
+   "w": "sini",
+   "s": 17.41,
+   "e": 17.87
+  },
+  {
+   "w": "dan",
+   "s": 18.0,
+   "e": 18.5
+  },
+  {
+   "w": "kita",
+   "s": 18.5,
+   "e": 19.16
+  },
+  {
+   "w": "balik",
+   "s": 19.16,
+   "e": 19.94
+  },
+  {
+   "w": "kebanyakan",
+   "s": 20.0,
+   "e": 21.81
+  },
+  {
+   "w": "banyak",
+   "s": 21.81,
+   "e": 22.0
+  },
+  {
+   "w": "pih",
+   "s": 22.0,
+   "e": 22.0
+  },
+  {
+   "w": "mo",
+   "s": 22.0,
+   "e": 22.0
+  },
+  {
+   "w": "puter",
+   "s": 22.0,
+   "e": 22.0
+  },
+  {
+   "w": "game",
+   "s": 22.0,
+   "e": 22.0
+  },
+  {
+   "w": "okey,",
+   "s": 22.0,
+   "e": 24.0
+  },
+  {
+   "w": "jangan",
+   "s": 24.0,
+   "e": 24.3
+  },
+  {
+   "w": "lupa",
+   "s": 24.3,
+   "e": 24.6
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.0,
+   "e": 12.0,
+   "text": "Hari ini kita jumpa lagi dan saya minta maaf kalau sialat cakap ada putih sialat sentuh agaknya lambat sikit kita habis tapi kita enjoy"
+  },
+  {
+   "s": 12.0,
+   "e": 24.6,
+   "text": "okey okey jadi kita ingat kita datang sini dan kita balik kebanyakan banyak pih mo puter game okey, jangan lupa"
+  }
+ ],
+ "made": "2026-11-28T19:27:02+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

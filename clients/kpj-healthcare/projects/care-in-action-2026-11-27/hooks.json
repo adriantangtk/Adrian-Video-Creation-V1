@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T11:53:11+00:00",
+ "updated": "2026-11-28T19:30:29+00:00",
  "weights": "equal across attention, curiosity, emotion, clarity, shareability, av_impact",
  "note": "editorial estimates, not predictions",
  "hooks": [
@@ -28,6 +28,72 @@
    "rank": 1
   },
   {
+   "clip": "mab06d5ed",
+   "in": 98.5,
+   "out": 99.5,
+   "action": "Participant pulled across the lawn in a cardboard box-car",
+   "overlay": "TWO DAYS.",
+   "scores": {
+    "attention": 9,
+    "curiosity": 9,
+    "emotion": 7,
+    "clarity": 7,
+    "shareability": 9,
+    "av_impact": 8
+   },
+   "why": "unexpected, playful, instantly visual",
+   "selected_for": [
+    "landscape"
+   ],
+   "score": 8.17,
+   "thumb": "index/_hooks/mab06d5ed_0098500.jpg",
+   "rank": 2
+  },
+  {
+   "clip": "md79baa13",
+   "in": 86.0,
+   "out": 88.0,
+   "action": "Gratitude tunnel: man beaming as colleagues reach out",
+   "overlay": "ONE MISSION.",
+   "scores": {
+    "attention": 8,
+    "curiosity": 6,
+    "emotion": 10,
+    "clarity": 8,
+    "shareability": 8,
+    "av_impact": 7
+   },
+   "why": "the emotional peak of the two days",
+   "selected_for": [
+    "landscape"
+   ],
+   "score": 7.83,
+   "thumb": "index/_hooks/md79baa13_0086000.jpg",
+   "rank": 3
+  },
+  {
+   "clip": "m401b129b",
+   "in": 300.0,
+   "out": 301.0,
+   "action": "Team performing on stage under blue lights",
+   "overlay": "ONE HEART.",
+   "scores": {
+    "attention": 8,
+    "curiosity": 7,
+    "emotion": 7,
+    "clarity": 7,
+    "shareability": 7,
+    "av_impact": 9
+   },
+   "why": "cinematic lighting",
+   "selected_for": [
+    "landscape"
+   ],
+   "score": 7.5,
+   "thumb": "index/_hooks/m401b129b_0300000.jpg",
+   "rank": 4
+  },
+  {
    "clip": "mc76fc6a2",
    "in": 44.0,
    "out": 46.0,
@@ -47,7 +113,7 @@
    ],
    "score": 7.33,
    "thumb": "index/_hooks/mc76fc6a2_0044000.jpg",
-   "rank": 2
+   "rank": 5
   },
   {
    "clip": "m5fa6dffe",
@@ -67,7 +133,28 @@
    "why": "real voice, values in their words; long, so used as the mid-film moment",
    "score": 7.0,
    "thumb": "index/_hooks/m5fa6dffe_0023150.jpg",
-   "rank": 3
+   "rank": 6
+  },
+  {
+   "clip": "m3177d22d",
+   "in": 7.5,
+   "out": 8.5,
+   "action": "Day 2 morning laughter",
+   "scores": {
+    "attention": 8,
+    "curiosity": 5,
+    "emotion": 8,
+    "clarity": 7,
+    "shareability": 8,
+    "av_impact": 6
+   },
+   "why": "genuine joy",
+   "selected_for": [
+    "landscape"
+   ],
+   "score": 7.0,
+   "thumb": "index/_hooks/m3177d22d_0007500.jpg",
+   "rank": 7
   },
   {
    "clip": "m5e0e4909",
@@ -87,7 +174,7 @@
    "why": "fun, but needs context",
    "score": 6.67,
    "thumb": "index/_hooks/m5e0e4909_0000200.jpg",
-   "rank": 4
+   "rank": 8
   },
   {
    "clip": "m33d8b7ec",
@@ -107,7 +194,7 @@
    "why": "states the theme; wide shot so less punchy",
    "score": 6.33,
    "thumb": "index/_hooks/m33d8b7ec_0004400.jpg",
-   "rank": 5
+   "rank": 9
   },
   {
    "clip": "mf764b2dc",
@@ -126,7 +213,7 @@
    "why": "clean energy card, no people",
    "score": 6.17,
    "thumb": "index/_hooks/mf764b2dc_0000300.jpg",
-   "rank": 6
+   "rank": 10
   }
  ]
 }

@@ -1,0 +1,197 @@
+{
+ "probe": {
+  "duration": 78.511767,
+  "size": 534414987,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-11-28T06:48:38.000000Z",
+  "video": {
+   "codec": "hevc",
+   "w": 3840,
+   "h": 2160,
+   "fps": 29.97,
+   "rotation": 0,
+   "pix_fmt": "yuvj420p",
+   "frames": 2353,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 12.012
+  },
+  {
+   "start": 12.012,
+   "end": 18.852
+  },
+  {
+   "start": 18.852,
+   "end": 27.628
+  },
+  {
+   "start": 27.628,
+   "end": 42.609
+  },
+  {
+   "start": 42.609,
+   "end": 58.191
+  },
+  {
+   "start": 58.191,
+   "end": 76.944
+  },
+  {
+   "start": 76.944,
+   "end": 78.512
+  }
+ ],
+ "quality": {
+  "frames_decoded": 2353,
+  "luma_mean": 127.0,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 9.8,
+  "audio": {
+   "lufs": -27.1,
+   "true_peak": "-8.0",
+   "silences": [
+    [
+     31.47,
+     31.87
+    ]
+   ]
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 19.0,
+   "file": "thumbs/t0019000.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 20.0,
+   "file": "thumbs/t0020000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 24.0,
+   "file": "thumbs/t0024000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 27.78,
+   "file": "thumbs/t0027780.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 32.0,
+   "file": "thumbs/t0032000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 36.0,
+   "file": "thumbs/t0036000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 40.0,
+   "file": "thumbs/t0040000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 42.76,
+   "file": "thumbs/t0042760.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 44.0,
+   "file": "thumbs/t0044000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 48.0,
+   "file": "thumbs/t0048000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 52.0,
+   "file": "thumbs/t0052000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 56.0,
+   "file": "thumbs/t0056000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 58.34,
+   "file": "thumbs/t0058340.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 60.0,
+   "file": "thumbs/t0060000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 64.0,
+   "file": "thumbs/t0064000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 68.0,
+   "file": "thumbs/t0068000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 72.0,
+   "file": "thumbs/t0072000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 76.0,
+   "file": "thumbs/t0076000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 77.09,
+   "file": "thumbs/t0077090.jpg",
+   "why": "scene"
+  }
+ ],
+ "id": "m46682fea",
+ "name": "VID_20261128_144838_453.mp4",
+ "kind": "video",
+ "sha256": "48938540f85908f5567db19572ae2f358556f69a52929bc61b672469dd8e88d9",
+ "indexed": "2026-11-28T18:55:56+00:00"
+}

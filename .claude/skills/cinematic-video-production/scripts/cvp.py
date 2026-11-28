@@ -132,6 +132,7 @@ def main():
     p = add("overview", media.cmd_overview, "paged overview sheets of all clips (cheapest first look)")
     p.add_argument("--kind", choices=["video", "photo"], default="video"); p.add_argument("--per-page", type=int, default=8)
     p.add_argument("--frames", type=int, default=6); p.add_argument("--cell", type=int, default=260)
+    p.add_argument("--path", help="only media whose source path starts with this (e.g. a day folder)")
     p = add("find", media.cmd_find, "search transcripts for words"); p.add_argument("text")
     p = add("frame", media.cmd_frame, "extract stills at times"); p.add_argument("id"); p.add_argument("times", type=float, nargs="+")
     p.add_argument("--full", action="store_true")

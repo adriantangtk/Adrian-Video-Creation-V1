@@ -1,0 +1,98 @@
+{
+ "bpm": 124,
+ "seed": 11,
+ "title": "C.A.R.E in Action: two-day film",
+ "tail": 1.2,
+ "sections": [
+  {
+   "type": "drop",
+   "bars": 4,
+   "name": "cold-open"
+  },
+  {
+   "type": "sting",
+   "bars": 2,
+   "name": "title"
+  },
+  {
+   "type": "intro",
+   "bars": 5,
+   "name": "day1-arrival"
+  },
+  {
+   "type": "intro",
+   "bars": 3,
+   "name": "day1-programme"
+  },
+  {
+   "type": "build",
+   "bars": 4,
+   "name": "day1-sessions"
+  },
+  {
+   "type": "drop",
+   "bars": 11,
+   "name": "day1-values"
+  },
+  {
+   "type": "break",
+   "bars": 4,
+   "name": "day1-anthem"
+  },
+  {
+   "type": "lift",
+   "bars": 2,
+   "name": "day1-anthem-lift"
+  },
+  {
+   "type": "drop",
+   "bars": 2,
+   "name": "day1-close"
+  },
+  {
+   "type": "build",
+   "bars": 4,
+   "name": "day2-morning"
+  },
+  {
+   "type": "drop",
+   "bars": 7,
+   "name": "day2-outdoor"
+  },
+  {
+   "type": "drop",
+   "bars": 3,
+   "name": "day2-stage"
+  },
+  {
+   "type": "break",
+   "bars": 5,
+   "name": "day2-gratitude"
+  },
+  {
+   "type": "lift",
+   "bars": 3,
+   "name": "day2-champions"
+  },
+  {
+   "type": "break",
+   "bars": 6,
+   "name": "padlet"
+  },
+  {
+   "type": "build",
+   "bars": 4,
+   "name": "finale-build"
+  },
+  {
+   "type": "drop",
+   "bars": 4,
+   "name": "finale-drop"
+  },
+  {
+   "type": "sting",
+   "bars": 3,
+   "name": "bang"
+  }
+ ]
+}
