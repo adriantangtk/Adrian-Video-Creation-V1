@@ -422,6 +422,23 @@ def cmd_render(a):
         g.append(f"{vbase}[lg{j}]overlay=x={cx}-w/2:y={cy}-h/2:enable='between(t,{st:.3f},{st + du:.3f})'[vl{j}]")
         vbase = f"[vl{j}]"
         k += 1
+    # warm light-leak bursts, screen-blended (RGB) at chosen times: "leaks": [{"at": 12.3, "dur": 1.2}]
+    if sb.get("leaks"):
+        from .fx import leak_burst
+        burst = pr.cache / "fx" / "leak-burst.mp4"
+        burst.parent.mkdir(parents=True, exist_ok=True)
+        if not burst.exists():
+            leak_burst(burst)
+        for j, lk in enumerate(sb["leaks"]):
+            inputs += ["-i", str(burst)]
+            at = max(0.0, float(lk["at"]))
+            g.append(f"[{k}:v]scale={W}:{H},fps={fps},setpts=PTS-STARTPTS,format=gbrp,"
+                     f"tpad=start_duration={at:.3f}:start_mode=add:color=black,"
+                     f"tpad=stop_duration={total:.3f}:stop_mode=add:color=black,trim=0:{total:.3f},setpts=PTS-STARTPTS[lk{j}]")
+            g.append(f"{vbase}format=gbrp[lb{j}]")
+            g.append(f"[lb{j}][lk{j}]blend=all_mode=screen:all_opacity={float(lk.get('opacity', 0.85))},format=yuv420p[vlk{j}]")
+            vbase = f"[vlk{j}]"
+            k += 1
     if nev:
         g.append(f"{vbase}ass=filename='{ass_path}':fontsdir='/usr/share/fonts'[vout]")
     else:

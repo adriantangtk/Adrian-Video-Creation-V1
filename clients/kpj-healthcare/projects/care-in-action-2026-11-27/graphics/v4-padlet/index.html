@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+
+@font-face { font-family: Inter; font-weight: 400; src: url(fonts/inter-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:#14100C; }
+#root { position:relative; width:100%; height:100%; font-family: Inter, sans-serif; color:#fff; }
+#bg { position:absolute; inset:-40px; background:url(bg.jpg) center/cover; }
+#shade { position:absolute; inset:0; background: radial-gradient(ellipse at 50% 45%, rgba(20,16,12,.45), rgba(20,16,12,.88)); }
+.kicker { position:absolute; color:#D4B07A; font-weight:600; letter-spacing:.32em; text-transform:uppercase; }
+.title { position:absolute; font-weight:700; letter-spacing:-.01em; line-height:1.05; }
+.gold { color:#D4B07A; }
+.rule { position:absolute; background:#D4B07A; transform-origin:left center; }
+
+@font-face { font-family: 'Noto Color Emoji'; src: url(fonts/NotoColorEmoji.ttf) format("truetype"); }
+#k { left:120px; top:70px; font-size:24px; }
+#t { left:120px; top:110px; font-size:66px; }
+#meta { position:absolute; left:120px; top:200px; font-size:26px; color:#F4EBDD; opacity:.85; }
+.chips { position:absolute; left:120px; top:265px; display:flex; gap:14px; }
+.chip { font-weight:700; font-size:22px; letter-spacing:.08em; text-transform:uppercase; color:#14100C; background:#D4B07A; border-radius:99px; padding:8px 18px; }
+.card { position:absolute; width:530px; background:#FBF7F0; color:#1d1a16; border-radius:16px; padding:20px 24px; box-shadow:0 16px 36px rgba(0,0,0,.38); }
+.card .tag { display:inline-block; font-size:15px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#7a5c2e; background:#F1E3C8; border-radius:99px; padding:4px 10px; }
+.card .a { font-size:18px; color:#6E6151; font-weight:600; margin-top:10px; }
+.card h4 { font-size:34px; font-weight:700; margin-top:4px; line-height:1.15; font-family: Inter, 'Noto Color Emoji', sans-serif; }
+.card p { font-size:30px; margin-top:4px; line-height:1.2; font-family: Inter, 'Noto Color Emoji', sans-serif; }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12.113" data-fps="30" data-width="1920" data-height="1080">
+<div id="bg" class="clip" data-start="0" data-duration="12.113" data-track-index="0"></div>
+<div id="shade" class="clip" data-start="0" data-duration="12.113" data-track-index="1"></div>
+<div id="k" class="clip kicker" data-start="0" data-duration="12.113" data-track-index="2">From the team Padlet</div>
+<div id="t" class="clip title" data-start="0" data-duration="12.113" data-track-index="3">Moments of <span class="gold">C.A.R.E</span> in Action</div>
+<div id="meta" class="clip" data-start="0" data-duration="12.113" data-track-index="4">27–28 Nov 2026 · Putri Anis + 40 contributors</div>
+<div id="chips" class="clip chips" data-start="0" data-duration="12.113" data-track-index="5"><span class="chip">Committed</span><span class="chip">Accountable</span><span class="chip">Respectful</span><span class="chip">Excellent</span></div>
+<div id="p0" class="clip card" style="left:120px;top:360px;transform:rotate(-1.5deg)" data-start="0" data-duration="12.113" data-track-index="6"><span class="tag">Committed</span><div class="a">Yaya</div><h4>Team 1</h4><p>Magic Mirror on the wall</p></div>
+<div id="p1" class="clip card" style="left:680px;top:360px;transform:rotate(1.2deg)" data-start="0" data-duration="12.113" data-track-index="7"><span class="tag">Committed</span><div class="a">Compassionate Llama</div><h4>Team 2</h4><p>In action!!!! 💪🏻</p></div>
+<div id="p2" class="clip card" style="left:1240px;top:360px;transform:rotate(-0.8deg)" data-start="0" data-duration="12.113" data-track-index="8"><span class="tag">Committed</span><div class="a">Compassionate Llama</div><h4>Morning</h4><p>Auuummmm 🐯</p></div>
+<div id="p3" class="clip card" style="left:120px;top:610px;transform:rotate(1.6deg)" data-start="0" data-duration="12.113" data-track-index="9"><span class="tag">Committed</span><div class="a">Yaya</div><h4>The gorgeous Ms Mu</h4></div>
+<div id="p4" class="clip card" style="left:680px;top:610px;transform:rotate(-1.1deg)" data-start="0" data-duration="12.113" data-track-index="10"><span class="tag">Excellent</span><div class="a">CtIsha</div><h4>Starting a reflection</h4><p>Starting a new chapter</p></div>
+<div id="p5" class="clip card" style="left:1240px;top:610px;transform:rotate(0.9deg)" data-start="0" data-duration="12.113" data-track-index="11"><span class="tag">Excellent</span><div class="a">Una</div><p>Reflection</p></div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const B = 0.483871;
+  tl.fromTo('#bg', {scale:1.0}, {scale:1.06, duration:12.113, ease:'none'}, 0);
+  tl.from('#k', {opacity:0, y:16, duration:.3}, 0.02);
+  tl.from('#t', {opacity:0, y:36, duration:.45, ease:'expo.out'}, B);
+  tl.from('#meta', {opacity:0, duration:.4}, B*2);
+  tl.from('#chips .chip', {opacity:0, y:14, duration:.3, stagger:B, ease:'power3.out'}, B*3);
+  tl.from('#p0', {opacity:0, y:70, scale:.88, duration:.45, ease:'back.out(1.6)'}, B*7);
+  tl.from('#p1', {opacity:0, y:70, scale:.88, duration:.45, ease:'back.out(1.6)'}, B*9);
+  tl.from('#p2', {opacity:0, y:70, scale:.88, duration:.45, ease:'back.out(1.6)'}, B*11);
+  tl.from('#p3', {opacity:0, y:70, scale:.88, duration:.45, ease:'back.out(1.6)'}, B*13);
+  tl.from('#p4', {opacity:0, y:70, scale:.88, duration:.45, ease:'back.out(1.6)'}, B*15);
+  tl.from('#p5', {opacity:0, y:70, scale:.88, duration:.45, ease:'back.out(1.6)'}, B*17);
+  tl.to('#root', {scale:1.04, duration:12.113, ease:'none'}, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

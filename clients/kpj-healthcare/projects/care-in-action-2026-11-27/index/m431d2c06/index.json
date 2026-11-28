@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 1280,
+  "h": 720,
+  "taken": null,
+  "luma_mean": 113.7
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m431d2c06",
+ "name": "IMG-20261128-WA0027.jpg",
+ "kind": "photo",
+ "sha256": "6843cdfd5e1c197d8968cfda80940b45f4cce5320947203af1a67637d32f49c7",
+ "indexed": "2026-11-28T18:48:13+00:00"
+}

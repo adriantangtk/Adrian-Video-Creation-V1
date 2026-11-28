@@ -9,7 +9,7 @@ import argparse, json, os, shutil, subprocess, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from cvplib import common, store, media, beats, creative, render, qc, artifact, compose  # noqa: E402
+from cvplib import common, store, media, beats, creative, render, qc, artifact, compose, fx  # noqa: E402
 
 
 def cmd_doctor(a):
@@ -142,6 +142,11 @@ def main():
     p = add("storyboard", creative.cmd_storyboard, "validate + beat-snap a storyboard JSON"); p.add_argument("file")
     p.add_argument("--format", choices=list(common.FORMATS)); p.add_argument("--snap", choices=["none", "beat", "bar"], default="beat")
     p.add_argument("--tolerance", type=float, default=0.12)
+    p = add("grid", fx.cmd_grid, "build a synced multi-panel montage clip and register it")
+    p.add_argument("name"); p.add_argument("cells", nargs="+", help="mediaId:inSeconds per panel")
+    p.add_argument("--layout", choices=list(fx.LAYOUTS), default="3x1"); p.add_argument("--format", choices=list(common.FORMATS), default="landscape")
+    p.add_argument("--dur", type=float, default=2.0); p.add_argument("--gap", type=int, default=12); p.add_argument("--bg", default="0x14100C")
+    p.add_argument("--fps", type=float, default=30); p.add_argument("--stagger", type=float, default=0.12); p.add_argument("--grade", default="")
     p = add("proof", creative.cmd_proof, "list all on-screen text of a storyboard for proofreading")
     p.add_argument("format", choices=list(common.FORMATS))
     p = add("music-add", beats.cmd_music_add, "add a music track + beat map"); p.add_argument("file")

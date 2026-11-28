@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+
+@font-face { font-family: Inter; font-weight: 400; src: url(fonts/inter-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:#14100C; }
+#root { position:relative; width:100%; height:100%; font-family: Inter, sans-serif; color:#fff; }
+#bg { position:absolute; inset:-40px; background:url(bg.jpg) center/cover; }
+#shade { position:absolute; inset:0; background: radial-gradient(ellipse at 50% 45%, rgba(20,16,12,.45), rgba(20,16,12,.88)); }
+.kicker { position:absolute; color:#D4B07A; font-weight:600; letter-spacing:.32em; text-transform:uppercase; }
+.title { position:absolute; font-weight:700; letter-spacing:-.01em; line-height:1.05; }
+.gold { color:#D4B07A; }
+.rule { position:absolute; background:#D4B07A; transform-origin:left center; }
+
+#logo { position:absolute; left:50%; top:330px; width:900px; transform:translateX(-50%); }
+#t { left:0; width:100%; text-align:center; top:520px; font-size:118px; }
+#d { left:0; width:100%; text-align:center; top:690px; font-size:34px; }
+#ring { position:absolute; left:50%; top:560px; width:40px; height:40px; margin:-20px 0 0 -20px; border:4px solid #D4B07A; border-radius:50%; }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="4.371" data-fps="30" data-width="1920" data-height="1080">
+<div id="bg" class="clip" data-start="0" data-duration="4.371" data-track-index="0"></div>
+<div id="shade" class="clip" data-start="0" data-duration="4.371" data-track-index="1"></div>
+<div id="ring" class="clip" data-start="0" data-duration="4.371" data-track-index="2"></div>
+<img id="logo" src="logo.png" class="clip" data-start="0" data-duration="4.371" data-track-index="3">
+<div id="t" class="clip title" data-start="0" data-duration="4.371" data-track-index="4"><span class="gold">C.A.R.E</span> in Action</div>
+<div id="d" class="clip kicker" data-start="0" data-duration="4.371" data-track-index="5">KPJ Healthcare Teambuilding · 27–28 Nov 2026</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const B = 0.483871;
+  tl.fromTo('#bg', {scale:1.0}, {scale:1.06, duration:4.371, ease:'none'}, 0);
+
+  tl.fromTo('#ring', {scale:0, opacity:1}, {scale:60, opacity:0, duration:B*2, ease:'expo.out'}, 0);
+  tl.from('#logo', {opacity:0, scale:1.25, filter:'blur(12px)', duration:B*1, ease:'expo.out'}, 0);
+  tl.from('#t', {opacity:0, y:50, scale:1.08, duration:B, ease:'expo.out'}, B*2);
+  tl.from('#d', {opacity:0, y:24, duration:B*1.2, ease:'power3.out'}, B*3);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>
