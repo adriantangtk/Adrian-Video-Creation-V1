@@ -54,6 +54,9 @@ owner says **DIG**, use the `cinematic-video-production` skill and its script to
 (`python3 .claude/skills/cinematic-video-production/scripts/cvp.py`). Client records live in `clients/<client>/projects/<project>/`
 (footage cache git-ignored); commit and push the record and new `versions/` at the end of every session, since the container is wiped.
 Its FFmpeg renderer (`cvp.py render`) is allowed; the RENDER RULE above applies to HyperFrames only.
+Owner rules for client videos: deliver the landscape (16:9) edit by default and make a Reel (9:16) ONLY when asked;
+proofread every on-screen word and the report before each draft and final (`cvp.py proof <format>`: spelling, grammar,
+punctuation, names, Malay and English); subtitle bilingually (spoken line + English/Malay translation) when the speech mixes English and Malay.
 
 ## Talking-head edits (footage from the owner)
 

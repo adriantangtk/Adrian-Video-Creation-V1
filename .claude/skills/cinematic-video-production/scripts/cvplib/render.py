@@ -175,7 +175,11 @@ def build_ass(pr, sb, fmt, shots_t):
                 continue
             if isinstance(s.get("captions"), list):
                 for c in s["captions"]:
-                    events.append((t0 + c["start"], t0 + c["end"], "Caption", _wrap(c["text"], csize, x1 - x0), ""))
+                    txt = _wrap(c["text"], csize, x1 - x0)
+                    if c.get("translation"):  # bilingual: spoken line on top, translation smaller and lighter below
+                        tsize = int(csize * 0.72)
+                        txt += "\\N{\\fs%d\\c&HD8E6EE&\\b0\\i1}" % tsize + _wrap(c["translation"], tsize, x1 - x0)
+                    events.append((t0 + c["start"], t0 + c["end"], "Caption", txt, ""))
                 continue
             tr = rj(pr.idx(s["clip"]) / "transcript.json")
             if not tr:

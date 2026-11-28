@@ -68,7 +68,7 @@ One file per format. The script checks every source in/out, computes the timelin
    "grade": "eq=contrast=1.05:saturation=1.08,colorbalance=rs=0.02",
    "audio": "source|mute", "audio_gain_db": 0, "speech": true,
    "transition": "cut|dissolve|fade|flash|whip|wipe|slide|zoom|<any xfade name>", "transition_dur": 0.3,
-   "captions": "auto|none|[{\"text\":\"...\",\"start\":0.2,\"end\":1.4}]",
+   "captions": "auto|none|[{\"text\":\"as spoken\",\"translation\":\"optional second language\",\"start\":0.2,\"end\":1.4}]",
    "overlay": [{"text": "Not a buzzword", "style": "hook|kinetic|lower|callout", "anim": "pop|slide|type|fade",
                 "start": 0.1, "dur": 1.8, "pos": [540, 420], "highlight": ["buzzword"]}],
    "sfx": [{"file": "kit/sfx/sx-impact-bass-2.wav", "at": -0.36, "gain_db": -6}],
@@ -90,6 +90,7 @@ Write the three ranked recommendations to `music/recommendations.json` as `{"ran
 ## Versions, render, QC, artifact
 | command | does |
 |---|---|
+| `proof <landscape\|vertical>` | lists every on-screen string (overlays, captions, translations, graphics to check) with times and automatic flags; then proofread each line (mandatory before drafts and finals) |
 | `version-new --note "..."` | opens `versions/vNNN/` (never overwritten) |
 | `render <landscape\|vertical> [--draft]` | per-shot intermediates cached in `cache/shots/` (reused across versions), one assembly pass: xfade transitions, natural sound, music ducked under speech, SFX, loudnorm -14 LUFS + limiter, ASS captions/overlays; H.264 High/AAC 48k, +faststart. Writes `<client>-<project>-<fmt>-vNNN.mp4`, `<fmt>.edl` (CMX 3600 for Premiere/Resolve), storyboard and captions copies, `render.json`. Drafts go to `drafts/`. |
 | `qc [--version vNNN] [--file F --format fmt]` | resolution/codec/pix_fmt, black and frozen frames, loudness and true peak, 8 review stills + `stills/<fmt>-review.jpg` |

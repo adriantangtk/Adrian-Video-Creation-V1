@@ -142,6 +142,8 @@ def main():
     p = add("storyboard", creative.cmd_storyboard, "validate + beat-snap a storyboard JSON"); p.add_argument("file")
     p.add_argument("--format", choices=list(common.FORMATS)); p.add_argument("--snap", choices=["none", "beat", "bar"], default="beat")
     p.add_argument("--tolerance", type=float, default=0.12)
+    p = add("proof", creative.cmd_proof, "list all on-screen text of a storyboard for proofreading")
+    p.add_argument("format", choices=list(common.FORMATS))
     p = add("music-add", beats.cmd_music_add, "add a music track + beat map"); p.add_argument("file")
     for f in ("--id", "--title", "--artist", "--source", "--license"):
         p.add_argument(f)

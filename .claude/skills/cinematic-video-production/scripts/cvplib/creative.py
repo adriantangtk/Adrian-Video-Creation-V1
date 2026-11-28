@@ -149,3 +149,37 @@ def cmd_storyboard(a):
     for s in sb["shots"]:
         print(f"  {s['id']} {fmt_t(s['t_start'])}-{fmt_t(s['t_end'])} {s['clip']} "
               f"{'' if s['kind'] == 'photo' else str(s['in']) + '-' + str(s['out'])} {s.get('transition', 'cut')} {s.get('purpose', '')[:40]}")
+
+
+def cmd_proof(a):
+    """List every on-screen string of a storyboard (overlays, captions, translations, logos) with times and automatic checks.
+    The model then proofreads each line itself; graphics HTML must be proofread from its source."""
+    import re as _re
+    pr = active_project(a.project)
+    sb = rj(pr.p("storyboards", f"{a.format}.json")) or die(f"no {a.format} storyboard")
+    items = []
+    for s in sb["shots"]:
+        t0 = s.get("t_start", 0)
+        for o in s.get("overlay", []):
+            items.append((t0 + o.get("start", 0), f"{s['id']} overlay/{o.get('style', 'hook')}", o["text"]))
+        if isinstance(s.get("captions"), list):
+            for c in s["captions"]:
+                items.append((t0 + c["start"], f"{s['id']} caption", c["text"]))
+                if c.get("translation"):
+                    items.append((t0 + c["start"], f"{s['id']} translation", c["translation"]))
+        if s.get("kind") == "video" and str(pr.manifest()["media"].get(s["clip"], {}).get("source_id", "")).startswith("file:"):
+            items.append((t0, f"{s['id']} graphic", f"[rendered graphic {s['clip']}: proofread its HTML source]"))
+    for o in sb.get("overlays", []):
+        items.append((o.get("start", 0), "global overlay", o["text"]))
+    problems = 0
+    for t, where, raw in sorted(items):
+        text = _re.sub(r"\{[^}]*\}", "", raw).replace("\\N", " / ")
+        flags = []
+        if "  " in text: flags.append("double space")
+        if _re.search(r"\b(\w+)\s+\1\b", text, _re.I): flags.append("repeated word")
+        if _re.search(r"\s[,.!?;:]", text): flags.append("space before punctuation")
+        if text.count('"') % 2 or text.count("(") != text.count(")"): flags.append("unbalanced quotes/brackets")
+        if _re.search(r"[a-z][.!?]\s+[a-z]", text): flags.append("lower-case after sentence end")
+        problems += bool(flags)
+        print(f"{t:7.2f}s  {where:24s} {text}" + (f"   <-- {', '.join(flags)}" if flags else ""))
+    print(f"{len(items)} strings, {problems} with automatic flags. Now read every line for spelling, grammar and naming.")
