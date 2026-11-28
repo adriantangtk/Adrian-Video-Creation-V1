@@ -24,7 +24,7 @@
  "leaks": [
   {
    "at": 0.0,
-   "opacity": 0.5
+   "opacity": 0.3
   },
   {
    "at": 7.741935483870968,
@@ -45,17 +45,17 @@
  ],
  "shots": [
   {
-   "clip": "mab06d5ed",
+   "clip": "m8bc3d072",
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 98.5,
-   "out": 99.618,
+   "in": 13.6,
+   "out": 14.718,
    "audio_gain_db": -14,
    "focus": [
     0.5,
-    0.55
+    0.52
    ],
-   "purpose": "hook: box-car race",
+   "purpose": "hook: box-car race, rider laughing",
    "sfx": [
     {
      "file": "sfx/sx-impact-bass-2.wav",
@@ -312,13 +312,14 @@
    "clip": "mf764b2dc",
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 0.1,
-   "out": 2.035,
+   "in": 0.0,
+   "out": 0.968,
    "audio_gain_db": -14,
+   "speed": 0.5,
    "zoom": 1.0,
-   "zoom_to": 1.0,
+   "zoom_to": 1.06,
    "focus": [
-    1.0,
+    0.85,
     0.5
    ],
    "transition": "zoom",
@@ -334,7 +335,7 @@
    "id": "s12",
    "kind": "video",
    "t_start": 15.485,
-   "t_end": 17.42
+   "t_end": 17.421
   },
   {
    "clip": "m33d8b7ec",
@@ -369,8 +370,8 @@
    "purpose": "trainer: Muhaini",
    "id": "s13",
    "kind": "video",
-   "t_start": 17.42,
-   "t_end": 20.323
+   "t_start": 17.421,
+   "t_end": 20.324
   },
   {
    "clip": "m33d8b7ec",
@@ -384,8 +385,8 @@
    "zoom_to": 1.0,
    "id": "s14",
    "kind": "video",
-   "t_start": 20.323,
-   "t_end": 21.591
+   "t_start": 20.324,
+   "t_end": 21.592
   },
   {
    "clip": "mcff1ad2a",
@@ -420,8 +421,8 @@
    ],
    "id": "s15",
    "kind": "video",
-   "t_start": 21.291,
-   "t_end": 27.297
+   "t_start": 21.292,
+   "t_end": 27.298
   },
   {
    "clip": "m33d8b7ec",
@@ -445,8 +446,8 @@
    "zoom_to": 1.07,
    "id": "s16",
    "kind": "video",
-   "t_start": 27.097,
-   "t_end": 28.065
+   "t_start": 27.098,
+   "t_end": 28.066
   },
   {
    "clip": "m6dda40ef",
@@ -459,8 +460,8 @@
    "zoom_to": 1.0,
    "id": "s17",
    "kind": "video",
-   "t_start": 28.065,
-   "t_end": 29.033
+   "t_start": 28.066,
+   "t_end": 29.034
   },
   {
    "clip": "mc427ad1e",
@@ -472,8 +473,8 @@
    "zoom_to": 1.1,
    "id": "s18",
    "kind": "photo",
-   "t_start": 29.033,
-   "t_end": 30.001
+   "t_start": 29.034,
+   "t_end": 30.002
   },
   {
    "clip": "mcb2640b4",
@@ -490,8 +491,8 @@
    "zoom_to": 1.07,
    "id": "s19",
    "kind": "video",
-   "t_start": 30.001,
-   "t_end": 31.169
+   "t_start": 30.002,
+   "t_end": 31.17
   },
   {
    "clip": "me32b8112",
@@ -536,8 +537,8 @@
    ],
    "id": "s20",
    "kind": "video",
-   "t_start": 30.969,
-   "t_end": 34.96
+   "t_start": 30.97,
+   "t_end": 34.961
   },
   {
    "clip": "m89c1e919",
@@ -574,8 +575,8 @@
    "zoom_to": 1.0,
    "id": "s21",
    "kind": "video",
-   "t_start": 34.84,
-   "t_end": 36.775
+   "t_start": 34.841,
+   "t_end": 36.776
   },
   {
    "clip": "ma3abb7f7",
@@ -589,8 +590,8 @@
    "zoom_to": 1.07,
    "id": "s22",
    "kind": "video",
-   "t_start": 36.775,
-   "t_end": 38.91
+   "t_start": 36.776,
+   "t_end": 38.911
   },
   {
    "clip": "m7904d089",
@@ -627,8 +628,8 @@
    ],
    "id": "s23",
    "kind": "video",
-   "t_start": 38.71,
-   "t_end": 40.945
+   "t_start": 38.711,
+   "t_end": 40.946
   },
   {
    "clip": "m81d20c93",
@@ -663,8 +664,8 @@
    ],
    "id": "s24",
    "kind": "video",
-   "t_start": 40.645,
-   "t_end": 46.651
+   "t_start": 40.646,
+   "t_end": 46.652
   },
   {
    "clip": "m5e0e4909",
@@ -701,8 +702,8 @@
    "zoom_to": 1.0,
    "id": "s25",
    "kind": "video",
-   "t_start": 46.451,
-   "t_end": 48.386
+   "t_start": 46.452,
+   "t_end": 48.387
   },
   {
    "clip": "m62ddce82",
@@ -719,8 +720,8 @@
    "zoom_to": 1.07,
    "id": "s26",
    "kind": "video",
-   "t_start": 48.386,
-   "t_end": 50.521
+   "t_start": 48.387,
+   "t_end": 50.522
   },
   {
    "clip": "m792b212d",
@@ -757,8 +758,8 @@
    ],
    "id": "s27",
    "kind": "video",
-   "t_start": 50.321,
-   "t_end": 52.256
+   "t_start": 50.322,
+   "t_end": 52.257
   },
   {
    "clip": "mb8f104bd",
@@ -779,8 +780,8 @@
    "speech": true,
    "id": "s28",
    "kind": "video",
-   "t_start": 52.256,
-   "t_end": 54.191
+   "t_start": 52.257,
+   "t_end": 54.192
   },
   {
    "clip": "m466f6022",
@@ -816,8 +817,8 @@
    ],
    "id": "s29",
    "kind": "photo",
-   "t_start": 54.191,
-   "t_end": 54.675
+   "t_start": 54.192,
+   "t_end": 54.676
   },
   {
    "clip": "me8f3bee0",
@@ -841,8 +842,8 @@
    "overlay": [],
    "id": "s30",
    "kind": "photo",
-   "t_start": 54.675,
-   "t_end": 55.159
+   "t_start": 54.676,
+   "t_end": 55.16
   },
   {
    "clip": "m7ff99f4a",
@@ -866,8 +867,8 @@
    "overlay": [],
    "id": "s31",
    "kind": "photo",
-   "t_start": 55.159,
-   "t_end": 55.643
+   "t_start": 55.16,
+   "t_end": 55.644
   },
   {
    "clip": "mb0f460d5",
@@ -891,8 +892,8 @@
    "overlay": [],
    "id": "s32",
    "kind": "photo",
-   "t_start": 55.643,
-   "t_end": 56.627
+   "t_start": 55.644,
+   "t_end": 56.628
   },
   {
    "clip": "m5fa6dffe",
@@ -926,8 +927,8 @@
    "transition_dur": 0.5,
    "id": "s33",
    "kind": "video",
-   "t_start": 56.127,
-   "t_end": 59.998
+   "t_start": 56.128,
+   "t_end": 59.999
   },
   {
    "clip": "m5fa6dffe",
@@ -959,8 +960,8 @@
    "purpose": "anthem: Team 3 'Respect Shield'",
    "id": "s34",
    "kind": "video",
-   "t_start": 59.998,
-   "t_end": 63.869
+   "t_start": 59.999,
+   "t_end": 63.87
   },
   {
    "clip": "m5fa6dffe",
@@ -986,8 +987,8 @@
    "purpose": "anthem: Team 3 'Respect Shield'",
    "id": "s35",
    "kind": "video",
-   "t_start": 63.869,
-   "t_end": 67.86
+   "t_start": 63.87,
+   "t_end": 67.861
   },
   {
    "clip": "m506a5205",
@@ -1008,8 +1009,8 @@
    ],
    "id": "s36",
    "kind": "photo",
-   "t_start": 67.74,
-   "t_end": 68.708
+   "t_start": 67.741,
+   "t_end": 68.709
   },
   {
    "clip": "m1598a19c",
@@ -1021,8 +1022,8 @@
    "zoom_to": 1.0,
    "id": "s37",
    "kind": "photo",
-   "t_start": 68.708,
-   "t_end": 69.676
+   "t_start": 68.709,
+   "t_end": 69.677
   },
   {
    "clip": "m53a9b5ec",
@@ -1046,8 +1047,8 @@
    "zoom_to": 1.0,
    "id": "s38",
    "kind": "video",
-   "t_start": 69.676,
-   "t_end": 71.761
+   "t_start": 69.677,
+   "t_end": 71.762
   },
   {
    "clip": "m7b6cd7f6",
@@ -1066,8 +1067,8 @@
    ],
    "id": "s39",
    "kind": "video",
-   "t_start": 71.611,
-   "t_end": 73.746
+   "t_start": 71.612,
+   "t_end": 73.747
   },
   {
    "clip": "m3177d22d",
@@ -1091,8 +1092,8 @@
    "zoom_to": 1.07,
    "id": "s40",
    "kind": "video",
-   "t_start": 73.546,
-   "t_end": 75.481
+   "t_start": 73.547,
+   "t_end": 75.482
   },
   {
    "clip": "m9225fdf3",
@@ -1106,8 +1107,8 @@
    "zoom_to": 1.0,
    "id": "s41",
    "kind": "video",
-   "t_start": 75.481,
-   "t_end": 76.449
+   "t_start": 75.482,
+   "t_end": 76.45
   },
   {
    "clip": "mef072d17",
@@ -1121,8 +1122,8 @@
    "zoom_to": 1.07,
    "id": "s42",
    "kind": "video",
-   "t_start": 76.449,
-   "t_end": 78.384
+   "t_start": 76.45,
+   "t_end": 78.385
   },
   {
    "clip": "mef072d17",
@@ -1135,8 +1136,8 @@
    "zoom_to": 1.0,
    "id": "s43",
    "kind": "video",
-   "t_start": 78.384,
-   "t_end": 79.552
+   "t_start": 78.385,
+   "t_end": 79.553
   },
   {
    "clip": "md7367e7f",
@@ -1166,8 +1167,8 @@
    "zoom_to": 1.07,
    "id": "s44",
    "kind": "video",
-   "t_start": 79.352,
-   "t_end": 81.287
+   "t_start": 79.353,
+   "t_end": 81.288
   },
   {
    "clip": "m0884c8fe",
@@ -1195,22 +1196,21 @@
    ],
    "id": "s45",
    "kind": "video",
-   "t_start": 81.287,
-   "t_end": 83.222
+   "t_start": 81.288,
+   "t_end": 83.223
   },
   {
-   "clip": "mab06d5ed",
+   "clip": "m8bc3d072",
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 98.0,
-   "out": 100.903,
+   "in": 13.0,
+   "out": 14.935,
    "audio_gain_db": -14,
-   "speed": 1.5,
    "focus": [
     0.5,
-    0.55
+    0.52
    ],
-   "purpose": "box-car race (speed ramp)",
+   "purpose": "box-car race",
    "overlay": [
     {
      "text": "The box-car race",
@@ -1228,19 +1228,19 @@
    "zoom_to": 1.0,
    "id": "s46",
    "kind": "video",
-   "t_start": 83.222,
+   "t_start": 83.223,
    "t_end": 85.158
   },
   {
-   "clip": "me697d7e0",
+   "clip": "mcffc3520",
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 108.0,
-   "out": 109.935,
+   "in": 10.5,
+   "out": 12.435,
    "audio_gain_db": -14,
    "focus": [
     0.5,
-    0.55
+    0.45
    ],
    "zoom": 1.0,
    "zoom_to": 1.07,
@@ -1253,12 +1253,13 @@
    "clip": "m8bc3d072",
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 28.0,
-   "out": 28.968,
+   "in": 5.0,
+   "out": 6.452,
    "audio_gain_db": -14,
+   "speed": 1.5,
    "focus": [
     0.5,
-    0.55
+    0.38
    ],
    "zoom": 1.07,
    "zoom_to": 1.0,
@@ -1268,15 +1269,15 @@
    "t_end": 88.061
   },
   {
-   "clip": "m9a777326",
+   "clip": "mcffc3520",
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 14.0,
-   "out": 15.168,
+   "in": 15.0,
+   "out": 16.168,
    "audio_gain_db": -14,
    "focus": [
     0.5,
-    0.55
+    0.45
    ],
    "zoom": 1.0,
    "zoom_to": 1.07,
@@ -1809,5 +1810,5 @@
   }
  ],
  "duration": 147.088,
- "validated": "2026-11-28T19:29:54+00:00"
+ "validated": "2026-11-28T19:43:24+00:00"
 }

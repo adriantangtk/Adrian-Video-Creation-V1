@@ -36,9 +36,9 @@ def t_now():
 
 
 # 1 COLD OPEN (16 beats, drop)
-leaks.append({"at": 0.0, "opacity": 0.5})
+leaks.append({"at": 0.0, "opacity": 0.3})
 section("drop", "cold-open", [
-    shot("mab06d5ed", 98.5, 2, focus=[0.5, 0.55], purpose="hook: box-car race", sfx=[IMPACT],
+    shot("m8bc3d072", 13.6, 2, focus=[0.5, 0.52], purpose="hook: box-car race, rider laughing", sfx=[IMPACT],
          overlay=[ov("TWO DAYS.", "hook", 0.05, 1.8, highlight=["DAYS."])]),
     shot("m3177d22d", 7.5, 2, purpose="hook: Day 2 laughter", **tr("whip", 0.15), sfx=WHIP),
     shot("m401b129b", 300.0, 2, zoom=1.25, zoom_to=1.32, focus=[0.45, 0.45], purpose="hook: stage under blue lights",
@@ -57,7 +57,7 @@ section("sting", "title", [gfx("title", 8, **tr("flash", 0.15), sfx=[IMPACT])])
 section("intro", "day1-arrival", [
     gfx("ch1", 4, **tr("slide", 0.3), sfx=WHIP),
     shot("m298798b7", 1.0, 4, focus=[0.4, 0.5], focus_to=[0.6, 0.5], **tr("dissolve", 0.4)),
-    shot("mf764b2dc", 0.1, 4, zoom=1.0, zoom_to=1.0, focus=[1.0, 0.5], **tr("zoom", 0.2), sfx=SOFT),
+    shot("mf764b2dc", 0.0, 4, speed=0.5, zoom=1.0, zoom_to=1.06, focus=[0.85, 0.5], **tr("zoom", 0.2), sfx=SOFT),
     shot("m33d8b7ec", 4.3, 6, zoom=1.35, zoom_to=1.42, focus=[0.6, 0.5], audio_gain_db=0, speech=True,
          captions=[{"text": "We have to have action.", "translation": "Kita mesti bertindak.", "start": 0.12, "end": 2.75}],
          overlay=[ov("Muhaini\\NTrainer", "lower", 0.3, 2.4, anim="slide")], purpose="trainer: Muhaini"),
@@ -110,9 +110,9 @@ section("build", "day2-morning", [
 section("drop", "day2-outdoor", [
     shot("md7367e7f", 1.0, 4, **tr("whip", 0.2), sfx=WHIP + [IMPACT], purpose="outdoor games", music_cue="drop"),
     shot(GF["g_games"], 0, 4, gfx=True, purpose="grid: outdoor games", sfx=[sfx("pop", 0.0), sfx("pop-2", 0.12), sfx("pop-3", 0.24)]),
-    shot("mab06d5ed", 98.0, 4, speed=1.5, focus=[0.5, 0.55], purpose="box-car race (speed ramp)",
+    shot("m8bc3d072", 13.0, 4, focus=[0.5, 0.52], purpose="box-car race",
          overlay=[ov("The box-car race", "callout", 0.1, 1.8, anim="slide", pos=[960, 940])]),
-    shot("me697d7e0", 108.0, 4, focus=[0.5, 0.55]), shot("m8bc3d072", 28.0, 2, focus=[0.5, 0.55]), shot("m9a777326", 14.0, 2, focus=[0.5, 0.55]),
+    shot("mcffc3520", 10.5, 4, focus=[0.5, 0.45]), shot("m8bc3d072", 5.0, 2, speed=1.5, focus=[0.5, 0.38]), shot("mcffc3520", 15.0, 2, focus=[0.5, 0.45]),
     shot("m422f0518", 36.0, 4, **tr("whip", 0.2), sfx=WHIP, purpose="building challenge, timer running"),
     shot("m46682fea", 30.0, 4),
 ])
