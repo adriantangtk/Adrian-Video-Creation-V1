@@ -47,3 +47,4 @@
 {"time": "2026-11-28T19:27:57+00:00", "kind": "scan", "summary": {"new": 1, "changed": 0, "moved": 0, "removed": 0, "duplicate": 0, "unchanged": 0, "skipped": 0}, "new": ["m42e97001"], "changed": [], "removed": []}
 {"time": "2026-11-28T19:28:05+00:00", "kind": "index", "done": 8, "errors": []}
 {"time": "2026-11-28T19:30:10+00:00", "kind": "version", "version": "v004", "note": "v004: two-day film (27-28 Nov), cold open, chapters, Day 2, Padlet wall, grids, light leaks, bilingual subtitles, BANG ending; landscape only"}
+{"time": "2026-11-28T19:58:10+00:00", "kind": "render", "version": "v004", "format": "landscape", "file": "kpj-healthcare-care-in-action-2026-11-27-landscape-v004.mp4"}

@@ -1,0 +1,23 @@
+{
+ "landscape": {
+  "file": "kpj-healthcare-care-in-action-2026-11-27-landscape-v004.mp4",
+  "fps": 30.0,
+  "size": [
+   1920,
+   1080
+  ],
+  "duration": 147.237,
+  "shots": 77,
+  "captions_events": 20,
+  "music": {
+   "id": "care-anthem-v4",
+   "title": "C.A.R.E in Action: two-day film",
+   "artist": "Original composition (cvp compose)",
+   "source": "generated in this project",
+   "license": "Original work composed for this project; no third-party samples or loops; cleared for commercial and social use",
+   "license_verified": true
+  },
+  "rendered": "2026-11-28T19:58:10+00:00",
+  "renderer": "cvp-render-1"
+ }
+}

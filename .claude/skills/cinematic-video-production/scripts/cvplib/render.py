@@ -448,7 +448,9 @@ def cmd_render(a):
     script = (vdir / "drafts" if a.draft else vdir) / f"{fmt}-graph.txt"
     script.write_text(";\n".join(g))
     crf = {"landscape": 19, "vertical": 20}[fmt]
-    maxrate = {"landscape": "6M", "vertical": "6M"}[fmt] if not sb.get("maxrate") else sb["maxrate"]
+    # keep files under ~90 MB (GitHub rejects >100 MB): cap the peak video rate by duration
+    cap = max(2.5, min(6.0, (90 * 8) / max(total, 1) - 0.3))
+    maxrate = sb.get("maxrate") or f"{cap:.1f}M"
     venc = (["-preset", "veryfast", "-crf", "27"] if a.draft else
             ["-preset", "slow", "-crf", str(sb.get("crf", crf)), "-maxrate", maxrate, "-bufsize", "12M"])
     cmd = ["ffmpeg", "-v", "error", "-nostdin", "-y", *inputs, "-filter_complex_script", str(script), "-map", "[vout]", "-map", "[aout]",
