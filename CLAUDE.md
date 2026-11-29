@@ -1,3 +1,11 @@
+# Thriving Talents AI operating system
+
+This repo also hosts the company OS in `ops/` (manual: `ops/README.md`). For company commands (RUN COMPANY,
+CEO BRIEF, STATUS, SALES, OPERATIONS, APPROVALS, STOP ALL, …) use the `company-orchestration` skill.
+- The repo is PUBLIC: company/client data only in `ops/private/` (git-ignored). Never commit it.
+- Every connector call passes the approval gate (`ops/scripts/gate_hook.py`); never try to work around it.
+- Client video work: `cinematic-video-production` skill. Run `python3 -m pytest -q ops/tests` after changing `ops/`.
+
 # Reels studio (Claude Code in the cloud, driven from a phone)
 
 This repository is a video studio. The owner prompts from the Claude app on a phone. Claude Code

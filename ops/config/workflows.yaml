@@ -1,0 +1,74 @@
+# Workflow registry. Every schedule below is a PROPOSAL until management approves it.
+# enabled:false means no scheduled task exists. Enabling = owner approves, then a Claude Code
+# scheduled task (cloud) is created that runs the listed prompt. Pause: set enabled:false and
+# delete the scheduled task, or run `ttos.py stop` (blocks all L2/L3 actions instantly).
+timezone: Asia/Kuala_Lumpur
+workflows:
+  - id: WF-001
+    name: Management morning briefing
+    schedule: "CRON_TZ=Asia/Kuala_Lumpur 47 7 * * 1-5"   # ~07:47, lands before 08:00
+    agent: executive-assistant
+    sop: SOP-DRAFT-EA-001
+    connectors: [google_calendar, zoho_crm, gmail]
+    level: L1
+    outputs: [ops/private/reports/brief-<date>.md]
+    steps: ["fetch Training Days calendar (14d) -> inbox json", "fetch Zoho Deals page 1 -> inbox json", "fetch unread important Gmail (metadata) -> inbox json", "ttos.py run WF-001"]
+    retry: {max: 2, backoff_minutes: 5}
+    notify: owner via session report
+    enabled: false
+    status: tested_manually_awaiting_approval
+  - id: WF-002
+    name: Sales pipeline review
+    schedule: "CRON_TZ=Asia/Kuala_Lumpur 41 8 * * 1-5"
+    agent: sales-bd
+    sop: SOP-DRAFT-SAL-001
+    connectors: [zoho_crm]
+    level: L1
+    outputs: [ops/private/reports/pipeline-<date>.md]
+    enabled: false
+    status: tested_manually_awaiting_approval
+  - id: WF-003
+    name: Operations / event readiness check
+    schedule: "CRON_TZ=Asia/Kuala_Lumpur 53 11 * * 1-5"
+    agent: project-event-ops
+    sop: SOP-DRAFT-OPS-001
+    connectors: [google_calendar, zoho_crm]
+    level: L1
+    outputs: [ops/private/reports/readiness-<date>.md]
+    enabled: false
+    status: tested_manually_awaiting_approval
+  - id: WF-004
+    name: Daily management report
+    schedule: "CRON_TZ=Asia/Kuala_Lumpur 23 17 * * 1-5"
+    agent: coo
+    level: L1
+    enabled: false
+    status: proposed
+  - id: WF-010
+    name: Weekly business review (Friday)
+    schedule: "CRON_TZ=Asia/Kuala_Lumpur 37 15 * * 5"
+    agent: coo
+    level: L1
+    enabled: false
+    status: proposed
+  - id: WF-011
+    name: Monday business planning
+    schedule: "CRON_TZ=Asia/Kuala_Lumpur 43 8 * * 1"
+    agent: coo
+    level: L1
+    enabled: false
+    status: proposed
+  - id: WF-012
+    name: Wednesday marketing & lead generation review
+    schedule: "CRON_TZ=Asia/Kuala_Lumpur 17 10 * * 3"
+    agent: marketing
+    level: L1
+    enabled: false
+    status: proposed_blocked   # no analytics connector (Meta/LinkedIn/GA) connected
+  - id: WF-020
+    name: Monthly management dashboard + SOP/automation review
+    schedule: "CRON_TZ=Asia/Kuala_Lumpur 29 9 1 * *"
+    agent: coo
+    level: L1
+    enabled: false
+    status: proposed

@@ -1,0 +1,22 @@
+# Role-based access: which data classes and connectors each agent may use.
+# Data classes: public < internal < confidential (client) < restricted (finance, HR, credentials)
+# Agents get only what their role needs. Subagent tool lists in .claude/agents/*.md mirror this file;
+# tests/test_ttos.py checks that they agree.
+data_classes: [public, internal, confidential, restricted]
+agents:
+  coo:                 {data: [public, internal, confidential], connectors: [google_calendar, zoho_crm, gmail, google_drive]}
+  executive-assistant: {data: [public, internal, confidential], connectors: [google_calendar, gmail, fireflies]}
+  sop-knowledge:       {data: [public, internal], connectors: [google_drive]}
+  sales-bd:            {data: [public, internal, confidential], connectors: [zoho_crm]}
+  marketing:           {data: [public, internal], connectors: [canva, google_drive]}
+  creative-production: {data: [public, internal, confidential], connectors: [google_drive, heygen, canva], note: "client footage only for its authorised project"}
+  training-ld:         {data: [public, internal, confidential], connectors: [google_drive]}
+  project-event-ops:   {data: [public, internal, confidential], connectors: [google_calendar, zoho_crm]}
+  customer-success:    {data: [public, internal, confidential], connectors: [zoho_crm, gmail]}
+  finance:             {data: [internal, restricted], connectors: [zoho_crm], mode: read_only, note: "accounting system not yet connected"}
+  hr-people:           {data: [internal, restricted], connectors: [google_drive], note: "no hiring/termination/pay decisions"}
+  research-strategy:   {data: [public, internal], connectors: [web]}
+  it-automation:       {data: [public, internal], connectors: [github]}
+  qa-compliance:       {data: [public, internal, confidential], connectors: [], note: "reviews outputs; independent of producing agent"}
+never_readable_by_agents:
+  - "credential / password documents (e.g. portal credential checklists): metadata only, never content"

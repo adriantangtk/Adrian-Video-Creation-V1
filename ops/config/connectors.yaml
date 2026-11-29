@@ -1,0 +1,27 @@
+# Connector registry. "tested" = a real read-only call succeeded in this session (date given).
+# No credentials are stored in this repo; all connectors authenticate through claude.ai OAuth.
+verified_on: 2026-11-29
+connectors:
+  google_drive:     {status: operational, test: "search_files + read_file_content", scope_note: "owner's My Drive + company shared drive", writes: L3}
+  google_calendar:  {status: operational, test: "list_calendars (18) + list_events Training Days", writes: L3}
+  gmail:            {status: operational, test: "list_labels", writes: "send=L3, drafts/labels=L2"}
+  zoho_crm:         {status: operational_licence_check_needed, test: "getOrganization, getModules, getRecords Deals", note: "licence status needs verification (see private discovery report)", writes: L3}
+  calendly:         {status: connected_not_tested}
+  fireflies:        {status: connected_not_tested, use: "meeting summaries for EA"}
+  canva:            {status: connected_not_tested, use: "marketing design (writes L3)"}
+  heygen:           {status: connected_not_tested, use: "creative production (paid, L3)"}
+  hyperframes_mcp:  {status: connected, note: "compose/render disabled for CLI clients; local skills used instead"}
+  airtable:         {status: connected_not_tested, note: "not part of any approved process yet"}
+  lovable:          {status: connected_not_tested, note: "not needed for this system"}
+  openart:          {status: connected_not_tested, note: "paid generation (L3)"}
+  composio:         {status: connected_not_tested, note: "broad multi-app access; L3 on every execute"}
+  spotify:          {status: connected, note: "not a business system"}
+  github:           {status: operational, scope: "this repo + Adrian-Video-Studio (private)"}
+  notion:           {status: connect_incomplete, action: "owner to finish OAuth in claude.ai connectors if Notion is used"}
+  zoom:             {status: connect_incomplete, action: "owner to finish OAuth if Zoom recordings should feed meeting summaries"}
+  miro:             {status: connect_incomplete}
+  slack_ms365_hubspot_salesforce_etc: {status: failed, cause: "sales plugin MCP servers blocked by this environment's network policy (proxy 403)", action: "only needed if the company uses them; Zoho CRM is the CRM in use"}
+  accounting:       {status: unknown, action: "owner to name the accounting system (Xero/SQL/AutoCount/other)"}
+  whatsapp_business: {status: not_available, note: "Drive holds a WhatsApp messaging template folder; no official connector here"}
+  social_analytics: {status: not_connected, note: "Meta/LinkedIn/GA/YouTube/TikTok needed for marketing metrics"}
+local_tools: {python: "3.13", node: "22", ffmpeg: "/usr/bin/ffmpeg", pyyaml: "6.0.3", playwright_chromium: preinstalled}

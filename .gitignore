@@ -6,3 +6,10 @@ projects/*/media/
 exports/.video-only.mp4
 *.tmp
 .DS_Store
+
+# Thriving Talents OS: company/client data and runtime state never go into this (public) repo
+ops/private/
+*.db
+__pycache__/
+*.pyc
+.pytest_cache/

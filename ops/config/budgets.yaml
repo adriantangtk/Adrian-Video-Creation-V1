@@ -1,0 +1,18 @@
+# PROPOSED limits. Status: AWAITING MANAGEMENT APPROVAL. Currency MYR, timezone Asia/Kuala_Lumpur.
+# The engine enforces the agent/retry/runtime limits for workflows it runs (ttos.py run).
+# Paid connector spend is not metered by any API available here; L3 approval on every paid call is the control.
+status: proposed
+agents:
+  max_concurrent_subagents: 3        # parallel only for independent work
+  max_spawn_depth: 1                 # subagents may not spawn subagents
+  max_retries_per_step: 2
+  max_workflow_runtime_minutes: 20
+token_budgets_per_run:               # guidance for agent definitions; not metered by the platform here
+  daily_briefing: 60000
+  sales_pipeline_review: 40000
+  operations_check: 40000
+  weekly_business_review: 120000
+spend:
+  paid_generation_per_call_requires_approval: true   # HeyGen, OpenArt, Canva AI, Lovable
+  monthly_paid_generation_cap_myr: null              # management to set
+  new_subscriptions: prohibited_without_owner_approval

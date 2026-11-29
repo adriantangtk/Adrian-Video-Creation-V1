@@ -1,0 +1,91 @@
+# Central SOP registry. Discovery run 2026-11-29 (Drive title search: SOP, procedure, policy,
+# handbook, checklist, pricing, template, workflow, KPI). Source files stay in Google Drive;
+# agents retrieve only the SOP a task needs.
+# status: approved = management has confirmed it is current; found_unverified = exists, approval/version
+# not confirmed; draft = written by the AI OS, needs management approval; gap = no document found.
+# Agents may EXECUTE only "approved" SOPs. Everything else is reference or a proposal.
+sops:
+  - id: SOP-HRDC-001
+    name: HRD Corp public programme registration & claim (SBL-KHAS)
+    department: Operations / Finance
+    purpose: Steps for client employers to apply for and claim HRDC grants for public programmes
+    source: "Google Drive (shared drive) › 'Public Program Workflow'; a 'Copy of' duplicate also exists"
+    version: unknown
+    last_updated: 2026-04-21
+    owner: unconfirmed
+    status: found_unverified
+    inputs: [quotation/invoice, course outline, trainer profile, HRDC programme no.]
+    outputs: [approved grant ID shared with TT, claim submitted within 6 months]
+    approvals: client employer submits; TT submits course-fee claim
+    notes: "Client-facing guide for one programme; contains a specific programme no. Needs a generic internal version."
+  - id: SOP-HRDC-002
+    name: HRDC automation (T3 attendance, certificates, control sheet)
+    department: Operations
+    source: "My Drive › 'HRDC Automation – Thriving Talents' folder (control sheet, T3 template, certificate template)"
+    last_updated: 2026-11-04
+    owner: unconfirmed
+    status: found_unverified
+    notes: "Existing automation assets; procedure text not found. Candidate for a written SOP."
+  - id: POL-HR-001
+    name: Employee Handbook 2025 (updated 02 Oct 2025)
+    department: HR
+    source: "Shared drive › EMPLOYEE HANDBOOK 2025 (Updated As At 02 October 2025).pdf (two copies)"
+    version: "2025-10-02"
+    status: found_unverified
+    classification: restricted
+    notes: "Not read by the AI OS (HR-restricted). HR agent may read sections on request."
+  - id: POL-ADM-001
+    name: Clean Desk Policy
+    department: Administration
+    source: "Shared drive › Clean Desk Policy (images in several folders)"
+    status: found_unverified
+  - id: TPL-SAL-001
+    name: Workshop & Teambuilding proposal templates (2024 V3)
+    department: Sales
+    source: "Shared drive › Workshop Proposals PPT Template 2024 V3.pptx; Teambuilding Proposals PPT Template 2024 V3.pptx"
+    last_updated: 2024-12-19
+    status: found_unverified
+    notes: "Two years old; confirm current version before agents use it."
+  - id: TPL-MKT-001
+    name: Social media briefing template
+    department: Marketing
+    source: "Shared drive › 📢 Social Media Briefing Template (+ per-programme copies)"
+    status: found_unverified
+  - id: TPL-OPS-001
+    name: Trainer material list / slide template
+    department: Training & Delivery
+    source: "Shared drive › Trainer_Material_List_Template_v2.xlsx; Slide Template.pptx"
+    last_updated: 2026-03-13
+    status: found_unverified
+  - id: TPL-COM-001
+    name: WhatsApp messaging templates
+    department: Sales / Customer Success
+    source: "Shared drive › 'Whatsapp Messaging Template' folder (created 2026-11-27)"
+    status: found_unverified
+  - id: TPL-OPS-002
+    name: Hotel venues deck (Jan 2025)
+    department: Event Operations
+    source: "Shared drive › Hotel Venues (Template Update Jan '25).pptx"
+    status: found_unverified
+  - id: DOC-SAL-002
+    name: Partnership information (public programme partners)
+    department: Business Development
+    source: "Shared drive › 'Partnership Information between Thriving Talents & …' (several versions 2023-2025)"
+    status: found_unverified
+    notes: "Multiple versions; the current one needs confirming. Commercial terms: L3 to share."
+  # ---------------- AI-OS drafts (need approval) ----------------
+  - {id: SOP-DRAFT-EA-001,  name: Daily management briefing,         department: Executive Office, status: draft, source: ops/sops/drafts/SOP-DRAFT-EA-001.md}
+  - {id: SOP-DRAFT-SAL-001, name: Sales pipeline review & CRM hygiene, department: Sales,           status: draft, source: ops/sops/drafts/SOP-DRAFT-SAL-001.md}
+  - {id: SOP-DRAFT-OPS-001, name: Programme readiness check,         department: Event Operations, status: draft, source: ops/sops/drafts/SOP-DRAFT-OPS-001.md}
+  - {id: SOP-DRAFT-GOV-001, name: AI agent approvals & emergency stop, department: Management,     status: draft, source: ops/sops/drafts/SOP-DRAFT-GOV-001.md}
+gaps:   # no document found by title search; verify with management before drafting
+  - Pricing guidelines / rate card and discount authority
+  - Quotation approval limits (who can approve what value)
+  - Lead handling / follow-up SLA
+  - Trainer onboarding, scheduling and confirmation
+  - Venue & vendor booking / event risk assessment
+  - Client complaint, refund and escalation
+  - Post-programme evaluation & testimonial requests
+  - Invoicing, payment follow-up and accounts receivable
+  - Brand guidelines (only a 'Brand Guide — Variant Template' found)
+  - Data protection (PDPA) handling of participant data

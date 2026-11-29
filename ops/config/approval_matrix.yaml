@@ -1,0 +1,39 @@
+# Autonomy & approval matrix. Enforced in the execution layer by ops/scripts/gate_hook.py
+# (a Claude Code PreToolUse hook), not only in prompts.
+#   L1 = autonomous (read / analyse / draft internally)       -> allow + audit log
+#   L2 = SOP-controlled (needs an approved SOP + standing authorisation in workflows.yaml) -> ask unless authorised
+#   L3 = human approval required                              -> ALWAYS "ask": Claude Code shows the owner a prompt
+#   L4 = prohibited without separate authority                -> deny
+# STOP ALL (ops/private/state/STOP) turns every L2/L3 action into deny. L1 reads stay allowed so status can be reported.
+# Rules are matched top-down; first match wins. Patterns are Python regexes on the tool name.
+# Status: AWAITING MANAGEMENT APPROVAL (drafted 2026-11-29). Changing this file is itself a Level 3 action.
+version: 0.1-draft
+default_for_unmatched_mcp: L3          # unknown connector tools are treated as needing approval
+rules:
+  # ---- L4: never ----
+  - {pattern: "mcp__.*__(delete_records_for_table|deleteRecords?|delete_table|delete_base)$", level: L4, reason: "bulk deletion of company data"}
+  - {pattern: "mcp__HeyGen__(cancel_subscription|continue_subscription_cancellation)$", level: L4, reason: "subscription change"}
+  - {pattern: "mcp__Gmail__(trash_thread|trash_message|mark_.*_spam)$", level: L4, reason: "removing company email"}
+  # ---- L3: always ask the owner ----
+  - {pattern: "mcp__Gmail__(send_message|reply|forward)$", level: L3, reason: "external communication"}
+  - {pattern: "mcp__Google_Calendar__(create_event|update_event|delete_event|respond_to_event)$", level: L3, reason: "scheduling with external parties"}
+  - {pattern: "mcp__Google_Drive__(share_file|trash_file|update_file|create_file|copy_file)$", level: L3, reason: "sharing/changing company documents"}
+  - {pattern: "mcp__Zoho_CRM__(create|update|upsert|delete|convert|delink|postAddTags).*", level: L3, reason: "CRM write"}
+  - {pattern: "mcp__Calendly__(meetings-cancel_event|meetings-create_invitee|event_types-create_event_type|event_types-update.*|organizations-.*invitation|shares-create_share|scheduling_links-.*)$", level: L3, reason: "external scheduling"}
+  - {pattern: "mcp__HeyGen__(publish_video_to_social|connect_social_account|create_.*|clone_voice|delete_.*)$", level: L3, reason: "publishing / paid generation / likeness"}
+  - {pattern: "mcp__Canva__(create-.*|edit-design|autofill-design|publish-brand-template|comment-on-design|reply-to-comment|move-item-to-folder|generate-.*|import-.*|upload-asset-from-url|merge-designs|resize-design|copy-design)$", level: L3, reason: "brand asset change / paid generation"}
+  - {pattern: "mcp__OPENART_Director__openart_(generate_.*|run_video_tool|library_delete|library_update|folder_create|project_create)$", level: L3, reason: "paid generation"}
+  - {pattern: "mcp__Lovable__.*", level: L3, reason: "consumes paid credits / deploys public apps"}
+  - {pattern: "mcp__Airtable__(create_.*|update_.*|delete_.*|publish_.*|submit_form|revert_action)$", level: L3, reason: "database write"}
+  - {pattern: "mcp__Composia__(COMPOSIO_MULTI_EXECUTE_TOOL|COMPOSIO_PROXY_EXECUTE|COMPOSIO_REMOTE_BASH_TOOL|COMPOSIO_REMOTE_WORKBENCH|COMPOSIO_MANAGE_CONNECTIONS|COMPOSIO_MANAGE_SKILL)$", level: L3, reason: "can act in any connected app"}
+  - {pattern: "mcp__Fireflies__fireflies_(share_meeting|revoke_meeting_access|update_.*|move_meeting|create_.*|add_transcript_part|confirm_upload)$", level: L3, reason: "meeting data sharing"}
+  - {pattern: "mcp__Spotify__(save_to_library|remove_from_library|generate_playlist)$", level: L3, reason: "personal account change"}
+  - {pattern: "mcp__github__(merge_pull_request|delete_file|create_repository|fork_repository|enable_pr_auto_merge|actions_run_trigger)$", level: L3, reason: "repository change outside the working branch"}
+  - {pattern: "mcp__claude-code-remote__(create_trigger|update_trigger|fire_trigger|delete_trigger|create_session|send_message|update_environment|create_environment)$", level: L3, reason: "starting/changing automation"}
+  # ---- L2: SOP-controlled drafts (internal, reversible) ----
+  - {pattern: "mcp__Gmail__(create_draft|update_draft|delete_draft)$", level: L2, reason: "email draft (not sent)"}
+  - {pattern: "mcp__Gmail__(label_.*|unlabel_.*|create_label|update_label|update_message_labels|apply_sensitive_.*)$", level: L2, reason: "inbox organisation"}
+  # ---- L1: reads ----
+  - {pattern: "mcp__.*__(get|list|search|read|fetch|download|describe|query|analyze|lookup|show|ping|help|bulk_.*status).*", level: L1, reason: "read-only"}
+  - {pattern: "mcp__Zoho_CRM__(getRecords?|getRelated.*|searchRecords|executeCOQLQuery|getModules|getFields|getLayouts?.*|getOrganization|getUsers|getSingleUser|getTags|getTimelines|getVariables?.*|getAllTerritories|getAssignmentRules|getBulkReadJobDetails|getModuleByApiName|getLayoutById|getRelatedLists)$", level: L1, reason: "CRM read"}
+  - {pattern: "mcp__memory__.*", level: L1, reason: "assistant memory"}
