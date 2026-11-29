@@ -1,0 +1,412 @@
+<title>Thriving Talents JARVIS</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a command console used daily
+   IDEA a starship bridge console: one arc core that listens and speaks, protocol keys, live sensor panels
+   PICTURE the animated arc core with state rings (idle, listening, thinking, speaking) beside the live programme timeline
+   COLOUR deep navy-black ground, cyan core, amber caution, red critical
+   TYPE Chakra Petch display + Inter text
+   LAYOUT laptop: left console (core, voice, protocols, transcript), right live panels; phone: core, protocols, panels */
+:root{color-scheme:dark;--bg:#060b12;--bg2:#0b1420;--panel:#0d1826;--line:#1b3047;--ink:#e6f4ff;--mut:#7f97ad;--cy:#3fe0ff;--cy2:#0a8fb8;--amb:#ffb020;--red:#ff4d5e;--ok:#3cf0a0}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)}
+body{color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;background:radial-gradient(1200px 700px at 20% -10%,#0d2a40 0%,transparent 60%),var(--bg)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(63,224,255,.025) 0 1px,transparent 1px 3px)}
+h1,h2,.disp{font-family:"Chakra Petch",Inter,sans-serif;letter-spacing:.01em;margin:0}
+.band{padding-block:20px 40px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1320px;margin:0 auto}
+.hdr{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px;margin-bottom:16px}
+h1{font-size:clamp(26px,3.2vw,36px);font-weight:700}
+h1 b{color:var(--cy)}
+.sys{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:var(--bg2);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--mut)}
+.dot.ok{background:var(--ok);box-shadow:0 0 8px var(--ok)}.dot.warn{background:var(--amb)}.dot.bad{background:var(--red)}
+.grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:16px;align-items:start}
+.panel{background:linear-gradient(180deg,var(--panel),var(--bg2));border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}
+.panel h2{font-size:16px;font-weight:600;color:var(--cy);margin-bottom:10px;display:flex;justify-content:space-between;gap:10px}
+.panel h2 small{font:400 12px Inter;color:var(--mut)}
+.console{position:sticky;top:12px;display:grid;gap:14px}
+.core{position:relative;height:270px;display:grid;place-items:center}
+.core svg{width:250px;height:250px;overflow:visible}
+.ring{transform-origin:125px 125px;fill:none;stroke:var(--cy)}
+.r1{animation:spin 18s linear infinite}.r2{animation:spin 11s linear infinite reverse}.r3{animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orb{transition:fill .3s}
+.core[data-s=listening] .ring{stroke:var(--ok)}.core[data-s=listening] .r2{animation-duration:3s}
+.core[data-s=thinking] .ring{stroke:var(--amb)}.core[data-s=thinking] .r1{animation-duration:2.5s}.core[data-s=thinking] .r2{animation-duration:2s}
+.core[data-s=speaking] .r2{animation-duration:4s}.core[data-s=speaking] .pulse{animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{r:58;opacity:.25}}
+.state{position:absolute;bottom:6px;left:0;right:0;text-align:center;font:600 13px "Chakra Petch";color:var(--mut);letter-spacing:.08em}
+.ask{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px}
+.ask input{font:16px Inter;color:var(--ink);background:#07111b;border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.ask input:focus{outline:2px solid var(--cy2);border-color:var(--cy2)}
+button{font:600 14px Inter;color:var(--ink);background:#0f2234;border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;min-height:44px}
+button:hover{border-color:var(--cy2);background:#123049}
+button:focus-visible{outline:2px solid var(--cy)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.mic{width:48px;padding:0;display:grid;place-items:center;font-size:20px}
+.mic.on{background:var(--ok);color:#03140c;border-color:var(--ok)}
+.toggles{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mut)}
+.toggles label{display:inline-flex;gap:6px;align-items:center}
+.protos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.proto{text-align:left;display:grid;gap:2px;padding:10px 12px}
+.proto b{font:600 14px "Chakra Petch";color:var(--cy)}
+.proto span{font:400 12.5px Inter;color:var(--mut)}
+.proto.run{border-color:var(--amb)}
+.log{max-height:340px;overflow:auto;display:grid;gap:10px;font-size:14px}
+.msg{padding:10px 12px;border-radius:10px;background:#081420;border:1px solid var(--line);white-space:pre-wrap}
+.msg.u{background:#0f2234;justify-self:end;max-width:90%}
+.msg .who{display:block;font:600 11.5px "Chakra Petch";color:var(--cy);letter-spacing:.08em;margin-bottom:2px}
+.msg.u .who{color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(13.5em,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi .l{font-size:12px;color:var(--mut)}
+.kpi .v{font:700 clamp(20px,2.2vw,26px) "Chakra Petch";white-space:nowrap}
+.kpi .n{font-size:12px;color:var(--mut)}
+.right{display:grid;gap:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.tl{display:grid;gap:6px}
+.ev{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;padding:8px 10px;border-radius:10px;background:#081420;border-left:3px solid var(--ok)}
+.ev.w{border-left-color:var(--amb)}.ev.c{border-left-color:var(--red)}
+.ev .d{font:600 13px "Chakra Petch";color:var(--mut);white-space:nowrap}
+.ev .d b{display:block;font-size:18px;color:var(--ink)}
+.ev .t{font-weight:600;font-size:14px}
+.ev .f{font-size:12.5px;color:var(--mut)}
+.ev .f em{font-style:normal;color:var(--amb)}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:13.5px}
+.bar .trk{height:10px;background:#0a1826;border-radius:5px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--cy2),var(--cy))}
+.bar .val{font:600 13px "Chakra Petch";white-space:nowrap}
+.list{display:grid;gap:6px;font-size:13.5px}
+.item{padding:8px 10px;border-radius:8px;background:#081420}
+.item small{display:block;color:var(--mut)}
+.empty{color:var(--mut);font-size:13.5px;padding:8px 0}
+.err{color:var(--amb);font-size:13px}
+.note{font-size:12.5px;color:var(--mut);margin-top:14px}
+.scroll{overflow:auto;max-height:430px}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.console{position:static}.two{grid-template-columns:1fr}}
+@media(max-width:440px){.protos{grid-template-columns:1fr}.core{height:230px}.core svg{width:210px;height:210px}}
+@media(prefers-reduced-motion:reduce){.ring,.pulse{animation:none!important}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="hdr">
+    <h1><b>J.A.R.V.I.S.</b> · Thriving Talents command</h1>
+    <div class="sys">
+      <span class="chip"><i class="dot" id="s-cal"></i>Calendar</span>
+      <span class="chip"><i class="dot" id="s-crm"></i>Zoho CRM</span>
+      <span class="chip"><i class="dot" id="s-mail"></i>Gmail</span>
+      <span class="chip"><i class="dot" id="s-ai"></i>AI core</span>
+      <span class="chip" id="clock">--:-- MYT</span>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="console">
+      <div class="panel">
+        <div class="core" id="core" data-s="idle">
+          <svg viewBox="0 0 250 250" aria-hidden="true">
+            <circle class="ring r3" cx="125" cy="125" r="118" stroke-width="1" stroke-dasharray="2 6" opacity=".6"/>
+            <circle class="ring r1" cx="125" cy="125" r="100" stroke-width="3" stroke-dasharray="70 18 8 18" opacity=".9"/>
+            <circle class="ring r2" cx="125" cy="125" r="82" stroke-width="6" stroke-dasharray="120 40" opacity=".55"/>
+            <circle class="pulse" cx="125" cy="125" r="50" fill="var(--cy)" opacity=".15"/>
+            <circle class="orb" cx="125" cy="125" r="44" fill="#0b2a3c" stroke="var(--cy)" stroke-width="2"/>
+            <circle cx="125" cy="125" r="18" fill="var(--cy)" opacity=".85"/>
+          </svg>
+          <div class="state" id="state">STANDING BY</div>
+        </div>
+        <form class="ask" id="askf">
+          <button type="button" class="mic" id="mic" aria-label="Speak to JARVIS" title="Speak">🎙</button>
+          <input id="q" autocomplete="off" placeholder="Ask JARVIS… e.g. what's at risk this week?">
+          <button type="submit">Ask</button>
+        </form>
+        <div class="toggles" style="margin-top:10px">
+          <label><input type="checkbox" id="speak" checked> Spoken replies</label>
+          <button type="button" id="stopv" style="min-height:32px;padding:4px 10px;font-size:12.5px">Stop voice</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Protocols <small>click to run · read-only</small></h2>
+        <div class="protos" id="protos"></div>
+      </div>
+
+      <div class="panel">
+        <h2>Comms log <small id="logn"></small></h2>
+        <div class="log" id="log"></div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="kpis" id="kpis"></div>
+      <div class="panel">
+        <h2>Programmes · next 14 days <small id="cal-age"></small></h2>
+        <div class="tl scroll" id="tl"><div class="empty">Linking to Google Calendar…</div></div>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <h2>Pipeline by owner <small id="crm-age"></small></h2>
+          <div class="bars" id="owners"><div class="empty">Linking to Zoho CRM…</div></div>
+          <h2 style="margin-top:16px">Largest open deals</h2>
+          <div class="list" id="top"></div>
+        </div>
+        <div class="panel">
+          <h2>Calendar ↔ CRM alerts</h2>
+          <div class="list scroll" id="xc"><div class="empty">Waiting for both feeds…</div></div>
+        </div>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <h2>Stalled deals <small>no update &gt;14 days</small></h2>
+          <div class="list scroll" id="stale"></div>
+        </div>
+        <div class="panel">
+          <h2>Inbox · unread important</h2>
+          <div class="list scroll" id="mail"><div class="empty">Linking to Gmail…</div></div>
+        </div>
+      </div>
+      <p class="note">Live from your connectors each time you open this page; nothing is stored in it. JARVIS reads only: it cannot send, book, edit or delete. Flags are rule-based, so check each one before acting. Scheduled protocols (daily brief at 07:47, pipeline at 08:41, readiness at 11:53) switch on once you approve them in Claude Code.</p>
+    </div>
+  </div>
+</div></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const useCap=n=>window.claude?.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const TZ="Asia/Kuala_Lumpur";
+const ymd=d=>new Intl.DateTimeFormat("en-CA",{timeZone:TZ}).format(d);
+const TODAY=ymd(new Date());
+const addDays=(s,n)=>{const d=new Date(s+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+const dayDiff=(a,b)=>Math.round((Date.parse(a+"T00:00:00Z")-Date.parse(b+"T00:00:00Z"))/864e5);
+const rm=x=>"RM"+Math.round(x||0).toLocaleString("en-MY");
+const rmK=x=>x>=1e6?"RM"+(x/1e6).toFixed(2)+"M":x>=1e3?"RM"+Math.round(x/1e3)+"k":rm(x);
+const OPEN=new Set(["Qualification","Needs Analysis","Value Proposition","Proposal/Price Quote","Negotiation/Review","Highly Confirmed","Deals Postponed"]);
+const WON=new Set(["Closed Won","Deals Servicing","Deals Completed"]);
+const LOST=new Set(["Closed Lost","Closed Lost to Competition"]);
+const S={events:null,deals:null,mail:null,err:{}};
+
+setInterval(()=>{$("clock").textContent=new Intl.DateTimeFormat("en-GB",{timeZone:TZ,hour:"2-digit",minute:"2-digit",weekday:"short"}).format(new Date())+" MYT"},1000);
+
+/* ---------- analysis (same rules as ops/scripts/ttos.py) ---------- */
+function parseEvent(e){
+  const s=e.summary||"",desc=e.description||"",start=(e.start?.date||e.start?.dateTime||"").slice(0,10);
+  let status="unmarked";
+  if(/^\W*(\(C\)|\[C\]|\[confirmed\])/i.test(s)||/\(C\)/.test(s))status="confirmed";
+  else if(/^\W*(\(T\)|\[T\]|\[tentative\])/i.test(s))status="tentative";
+  else if(/^\W*\[P\]/.test(s))status="P";
+  const job=(s.match(/\b(P?\d{7})\b/)||[])[1]||null;
+  const am=/\bAM\s*[:\-]/.test(desc);
+  const tail=s.includes(" - ")?s.split(" - ").pop().trim():"";
+  const flags=[],crit=[];
+  if(status!=="confirmed")crit.push(status==="P"?"status [P]":"not confirmed ("+status+")");
+  if(/\bor\b/i.test(tail))crit.push("trainer undecided");
+  if(!(e.location||"").trim())flags.push("no venue");
+  if(!am)flags.push("no AM");
+  for(const a of e.attendees||[]){const who=(a.email||"").split("@")[0];
+    if(a.responseStatus==="declined")crit.push(who+" declined");
+    else if(a.responseStatus==="needsAction")flags.push(who+" no reply");}
+  if(!(e.attendees||[]).length)flags.push("nobody assigned");
+  const days=dayDiff(start,TODAY);
+  let risk=crit.length*3+flags.length;if(days<=3)risk*=2;
+  return {id:e.id,title:s.trim(),start,days,status,job,flags,crit,risk};
+}
+function readiness(h=14){
+  if(!S.events)return null;
+  const ev=S.events.map(parseEvent).filter(e=>e.days>=0&&e.days<=h);
+  const seen={};
+  for(const e of ev){const k=e.start+"|"+e.title.toLowerCase().replace(/\W+/g," ").trim();
+    if(seen[k]){for(const x of [e,seen[k]])if(!x.flags.includes("possible duplicate")){x.flags.push("possible duplicate");x.risk++}}seen[k]=e;}
+  return ev.sort((a,b)=>a.start.localeCompare(b.start)||b.risk-a.risk);
+}
+function deals(){
+  if(!S.deals)return null;
+  return S.deals.map(d=>({name:d.Deal_Name||"",stage:d.Stage||"",amount:+d.Amount||0,prob:+d.Probability||0,close:d.Closing_Date||null,
+    owner:d.Owner?.name||"—",modified:(d.Modified_Time||"").slice(0,10),created:(d.Created_Time||"").slice(0,10),
+    job:((d.Deal_Name||"").match(/\b(P?\d{7})\b/)||[])[1]||null}));
+}
+function pipeline(){
+  const all=deals();if(!all)return null;
+  const open=all.filter(d=>OPEN.has(d.stage));
+  for(const d of open){d.age=dayDiff(TODAY,d.modified);d.flags=[];
+    if(!d.close)d.flags.push("no closing date");else if(d.close<TODAY)d.flags.push("closing date passed");
+    if(!d.amount)d.flags.push("no amount");if(d.age>14)d.flags.push(d.age+"d without update");}
+  const owners={};for(const d of open){const o=owners[d.owner]||(owners[d.owner]={n:0,v:0,w:0});o.n++;o.v+=d.amount;o.w+=d.amount*d.prob/100}
+  const since=addDays(TODAY,-30);
+  const won=all.filter(d=>WON.has(d.stage)&&d.created>=since);
+  return {all,open,owners,value:open.reduce((s,d)=>s+d.amount,0),weighted:open.reduce((s,d)=>s+d.amount*d.prob/100,0),
+    noClose:open.filter(d=>!d.close).length,stale:open.filter(d=>d.age>14).sort((a,b)=>b.amount-a.amount),
+    top:[...open].sort((a,b)=>b.amount-a.amount).slice(0,6),won30:won.reduce((s,d)=>s+d.amount,0),wonN:won.length};
+}
+function crosscheck(){
+  const ev=readiness(45),all=deals();if(!ev||!all)return null;
+  const by={};for(const d of all)if(d.job)(by[d.job]=by[d.job]||[]).push(d);
+  const out=[];
+  for(const e of ev){if(!e.job)continue;const ds=by[e.job];
+    if(!ds){out.push({e,issue:"job "+e.job+" not found in the CRM deals loaded"});continue}
+    for(const d of ds){
+      if(e.status==="confirmed"&&!WON.has(d.stage))out.push({e,issue:"calendar confirmed, CRM says "+d.stage});
+      if(e.status!=="confirmed"&&(OPEN.has(d.stage)||LOST.has(d.stage)))out.push({e,issue:"date held, CRM "+d.stage+" "+d.prob+"%"});}
+    const mc=e.title.match(/(\d+(?:\.\d)?)\s*Days?/i);
+    if(mc&&ds.some(d=>{const m=d.name.match(/(\d+(?:\.\d)?)\s*Days?/i);return m&&m[1]!==mc[1]}))out.push({e,issue:"duration differs from CRM"});
+  }
+  return out;
+}
+function inbox(){return S.mail}
+
+/* ---------- render ---------- */
+const kpi=(l,v,n)=>`<div class="kpi"><div class="l">${esc(l)}</div><div class="v">${esc(v)}</div><div class="n">${esc(n)}</div></div>`;
+function render(){
+  const r=readiness(14),p=pipeline(),x=crosscheck();
+  const r7=r?r.filter(e=>e.days<=7):null;
+  $("kpis").innerHTML=
+    kpi("Programmes, 7 days",r7?r7.length:"…",r7?r7.filter(e=>e.risk>=3).length+" need attention":"calendar")+
+    kpi("Critical flags",r?r.filter(e=>e.crit.length).length:"…","declined / unconfirmed / no trainer")+
+    kpi("Open pipeline",p?rmK(p.value):"…",p?p.open.length+" deals":"CRM")+
+    kpi("Weighted",p?rmK(p.weighted):"…","CRM stage probability")+
+    kpi("Won, last 30d",p?rmK(p.won30):"…",p?p.wonN+" deals created & won":"CRM")+
+    kpi("Unread important",S.mail?S.mail.length:"…","last 3 days");
+  if(r){$("tl").innerHTML=r.length?r.map(e=>{
+      const cls=e.crit.length?"c":e.risk>=3?"w":"";
+      const dt=new Date(e.start+"T00:00:00Z");
+      const f=[...e.crit.map(c=>`<em>${esc(c)}</em>`),...e.flags.map(esc)].join(" · ")||"ready";
+      return `<div class="ev ${cls}"><div class="d"><b>${dt.getUTCDate()}</b>${dt.toLocaleString("en-GB",{month:"short",weekday:"short",timeZone:"UTC"})}</div><div><div class="t">${esc(e.title)}</div><div class="f">${f}</div></div></div>`}).join("")
+    :`<div class="empty">No programmes in the next 14 days.</div>`}
+  else if(S.err.cal)$("tl").innerHTML=`<div class="err">${esc(S.err.cal)}</div>`;
+  if(p){const mx=Math.max(1,...Object.values(p.owners).map(o=>o.v));
+    $("owners").innerHTML=Object.entries(p.owners).sort((a,b)=>b[1].v-a[1].v).map(([k,o])=>`<div class="bar"><span>${esc(k)}</span><div class="trk"><div class="fill" style="width:${(o.v/mx*100).toFixed(1)}%"></div></div><span class="val">${rmK(o.v)} · ${o.n}</span></div>`).join("")||`<div class="empty">No open deals.</div>`;
+    $("top").innerHTML=p.top.map(d=>`<div class="item">${esc(d.name)}<small>${esc(d.stage)} · ${rm(d.amount)} · ${esc(d.owner)}</small></div>`).join("");
+    $("stale").innerHTML=p.stale.length?p.stale.map(d=>`<div class="item">${esc(d.name)}<small>${esc(d.owner)} · ${rm(d.amount)} · ${d.age} days since last CRM update</small></div>`).join(""):`<div class="empty">No stalled deals.</div>`;}
+  else if(S.err.crm){$("owners").innerHTML=`<div class="err">${esc(S.err.crm)}</div>`}
+  if(x)$("xc").innerHTML=x.length?x.map(i=>`<div class="item">${esc(i.e.title)}<small>${esc(i.e.start)} · ${esc(i.issue)}</small></div>`).join(""):`<div class="empty">Calendar and CRM agree.</div>`;
+  if(S.mail)$("mail").innerHTML=S.mail.length?S.mail.map(m=>`<div class="item">${esc(m.subject||"(no subject)")}<small>${esc(m.sender)}</small></div>`).join(""):`<div class="empty">Inbox zero on important mail.</div>`;
+  else if(S.err.mail)$("mail").innerHTML=`<div class="err">${esc(S.err.mail)}</div>`;
+}
+
+/* ---------- connectors ---------- */
+function errText(server,e){
+  const c=e?.code;
+  if(c==="needs_reauth")return `Reconnect ${server} in claude.ai Settings → Connectors.`;
+  if(c==="server_not_connected"||c==="selection_required")return `Add ${server} in claude.ai Settings → Connectors.`;
+  if(c==="not_in_manifest"||c==="approval_required"||c==="consent_required")return `${server} is not allowed for this page yet. Allow it in the page's Permissions menu.`;
+  if(c==="blocked_by_policy")return `${server} is blocked by your organisation's policy.`;
+  if(c==="server_unavailable")return `${server} is not answering right now; it will retry.`;
+  return `${server}: ${e?.message||"unavailable"}`;
+}
+const setDot=(id,cls)=>{$(id).className="dot "+cls};
+const age=r=>r?.cache?.storedAt?"updated "+new Date(r.cache.storedAt).toLocaleTimeString("en-GB",{timeZone:TZ,hour:"2-digit",minute:"2-digit"}):"live";
+let mcp=null;
+(async()=>{
+  mcp=await useCap("mcp");
+  if(!mcp){for(const[k,s] of [["cal","Calendar"],["crm","Zoho CRM"],["mail","Gmail"]]){S.err[k]="Connectors are not available in this view. Open the page in claude.ai."; setDot("s-"+k,"bad")}render();return}
+  // Calendar: find the "Training Days" calendar, then watch its next 45 days
+  try{
+    const cl=(await mcp.callTool("Google Calendar","list_calendars",{pageSize:100},{cache:{staleTime:36e5,gcTime:864e5}})).payload;
+    const cal=(cl?.calendars||[]).find(c=>/training days/i.test(c.summary||""));
+    if(!cal)throw {code:"tool_error",message:"no calendar named 'Training Days' found"};
+    mcp.watchTool("Google Calendar","list_events",{calendarId:cal.id,startTime:TODAY+"T00:00:00",endTime:addDays(TODAY,45)+"T23:59:00",orderBy:"startTime",pageSize:100},ev=>{
+      if(ev.type==="data"){S.events=ev.result.payload?.events||[];delete S.err.cal;setDot("s-cal","ok");$("cal-age").textContent=age(ev.result)}
+      else{if(!["server_unavailable","rate_limited"].includes(ev.error.code))S.events=null;S.err.cal=errText("Google Calendar",ev.error);setDot("s-cal",S.events?"warn":"bad")}
+      render()},{refetchInterval:3e5});
+  }catch(e){S.err.cal=errText("Google Calendar",e);setDot("s-cal","bad");render()}
+  mcp.watchTool("Zoho CRM","getRecords",{path_variables:{module:"Deals"},query_params:{fields:"Deal_Name,Stage,Amount,Closing_Date,Owner,Modified_Time,Created_Time,Probability",sort_by:"Modified_Time",sort_order:"desc",per_page:200}},ev=>{
+    if(ev.type==="data"){const p=ev.result.payload;S.deals=p?.data?.data||p?.data||[];if(!Array.isArray(S.deals))S.deals=[];delete S.err.crm;setDot("s-crm","ok");$("crm-age").textContent=age(ev.result)+" · "+S.deals.length+" recent deals"}
+    else{if(!["server_unavailable","rate_limited"].includes(ev.error.code))S.deals=null;S.err.crm=errText("Zoho CRM",ev.error);setDot("s-crm",S.deals?"warn":"bad")}
+    render()},{refetchInterval:3e5});
+  mcp.watchTool("Gmail","search_threads",{query:"is:unread is:important newer_than:3d",view:"THREAD_VIEW_SUMMARY",pageSize:15},ev=>{
+    if(ev.type==="data"){const th=ev.result.payload?.threads||[];S.mail=th.map(t=>{const m=(t.messages||[])[0]||{};return {subject:m.subject,sender:m.sender||""}});delete S.err.mail;setDot("s-mail","ok")}
+    else{if(!["server_unavailable","rate_limited"].includes(ev.error.code))S.mail=null;S.err.mail=errText("Gmail",ev.error);setDot("s-mail",S.mail?"warn":"bad")}
+    render()},{refetchInterval:12e4});
+})();
+
+/* ---------- voice + AI core ---------- */
+let sample=null,tts=null,dict=null,listening=false;
+const setState=(s,label)=>{$("core").dataset.s=s;$("state").textContent=label};
+(async()=>{sample=await useCap("sample");setDot("s-ai",sample?"ok":"warn")})();
+(async()=>{tts=await useCap("tts");if(!tts){$("speak").checked=false;$("speak").parentElement.hidden=true;$("stopv").hidden=true;return}
+  tts.onState(({state})=>{if(state==="speaking")setState("speaking","SPEAKING");else if(!listening&&$("core").dataset.s==="speaking")setState("idle","STANDING BY")})})();
+(async()=>{dict=await useCap("dictation");if(!dict){$("mic").hidden=true;return}
+  dict.onPartial(({text})=>{$("q").value=text});
+  dict.onFinal(({text})=>{$("q").value=text});
+  dict.onState(({state})=>{listening=state==="listening";$("mic").classList.toggle("on",listening);
+    if(listening)setState("listening","LISTENING");else{setState("idle","STANDING BY");const v=$("q").value.trim();if(v)ask(v)}})})();
+try{const v=localStorage.getItem("jv-speak");if(v!==null)$("speak").checked=v==="1"}catch(e){}
+$("speak").onchange=()=>{try{localStorage.setItem("jv-speak",$("speak").checked?"1":"0")}catch(e){}};
+$("stopv").onclick=()=>{tts?.stop()};
+$("mic").onclick=()=>{if(!dict)return;if(listening){dict.stop().catch(()=>{});return}
+  $("q").value="";dict.start().catch(e=>{if(e?.code==="not_granted"){$("mic").hidden=true;say("Microphone access was declined, so type to me instead.",false)}})};
+
+const LOG=[];
+function addMsg(who,text){const el=document.createElement("div");el.className="msg"+(who==="You"?" u":"");
+  const w=document.createElement("span");w.className="who";w.textContent=who.toUpperCase();const t=document.createElement("span");t.textContent=text;
+  el.append(w,t);$("log").prepend(el);LOG.push({who,text});$("logn").textContent=LOG.length+" entries";return t}
+async function speakOut(text){if(!tts||!$("speak").checked)return;try{await tts.speak(text.slice(0,1900),{voice:"glassy"})}catch(e){if(e?.code==="not_granted")$("speak").checked=false}}
+function say(text,voice=true){addMsg("JARVIS",text);if(voice)speakOut(text)}
+
+/* data summaries handed to the AI core as tools (small, structured) */
+const TOOLS=[
+ {name:"programme_readiness",description:"Upcoming training programmes from the Training Days calendar with rule-based readiness flags. Input days (1-45).",inputSchema:{type:"object",properties:{days:{type:"number"}}},
+  execute:({days=14}={})=>{const r=readiness(Math.min(45,Math.max(1,days|0||14)));if(!r)throw new Error("calendar not loaded");return r.map(e=>({date:e.start,in_days:e.days,title:e.title,status:e.status,critical:e.crit,flags:e.flags}))}},
+ {name:"pipeline_summary",description:"Open sales pipeline from Zoho CRM (most recently modified deals): totals, by owner, top deals, stalled deals.",inputSchema:{type:"object",properties:{}},
+  execute:()=>{const p=pipeline();if(!p)throw new Error("CRM not loaded");return {open_deals:p.open.length,open_value_myr:Math.round(p.value),weighted_myr:Math.round(p.weighted),no_closing_date:p.noClose,won_last_30d_myr:Math.round(p.won30),
+    by_owner:Object.fromEntries(Object.entries(p.owners).map(([k,o])=>[k,{deals:o.n,value:Math.round(o.v)}])),top:p.top.map(d=>({name:d.name,stage:d.stage,amount:d.amount,owner:d.owner})),stalled:p.stale.slice(0,10).map(d=>({name:d.name,owner:d.owner,amount:d.amount,days_since_update:d.age}))}}},
+ {name:"calendar_crm_alerts",description:"Mismatches between calendar bookings and CRM deal stages.",inputSchema:{type:"object",properties:{}},
+  execute:()=>{const x=crosscheck();if(!x)throw new Error("feeds not loaded");return x.map(i=>({date:i.e.start,event:i.e.title,issue:i.issue}))}},
+ {name:"unread_important_email",description:"Subjects and senders of unread important email from the last 3 days.",inputSchema:{type:"object",properties:{}},
+  execute:()=>{if(!S.mail)throw new Error("Gmail not loaded");return S.mail}},
+];
+const PRE=`You are JARVIS, the AI chief of staff for Thriving Talents, a corporate training and teambuilding company in Malaysia (timezone Asia/Kuala_Lumpur, currency MYR). Today is ${TODAY}. You speak to the managing director.
+Use the tools to get facts; never invent figures, names or dates. If a tool fails, say which source is missing.
+You are read-only: you cannot send email, book, or change records. When something needs doing, say who should do it.
+Answer in plain spoken English, at most 90 words unless asked for detail, no markdown, no bullet symbols. Lead with what matters most. Say "about" for rounded money and use RM.`;
+let hist=[],busy=false;
+async function ask(q,label){
+  q=q.trim();if(!q||busy)return;$("q").value="";
+  addMsg("You",label||q);
+  if(!sample){const t=localAnswer(q);say(t);return}
+  busy=true;setState("thinking","PROCESSING");
+  const out=addMsg("JARVIS","…");
+  try{
+    const msgs=[{role:"user",content:PRE},{role:"assistant",content:"Ready."},...hist.slice(-6),{role:"user",content:q}];
+    const r=await sample(msgs,{tools:TOOLS,modelTier:"default",cache:false,onText:({text})=>{out.textContent=text}});
+    out.textContent=r.text;hist.push({role:"user",content:q},{role:"assistant",content:r.text});
+    setState("idle","STANDING BY");speakOut(r.text);
+  }catch(e){
+    out.textContent=e?.code==="not_granted"?"AI core access was declined. Here is what my own rules say: "+localAnswer(q):e?.code==="rate_limited"?"I'm being rate limited; give me a moment and ask again.":"I couldn't reach the AI core ("+(e?.code||"error")+"). "+localAnswer(q);
+    if(e?.code==="not_granted"){sample=null;setDot("s-ai","warn")}
+    setState("idle","STANDING BY");
+  }finally{busy=false}
+}
+/* deterministic fallback, no AI needed */
+function localAnswer(){
+  const r=readiness(7),p=pipeline();const parts=[];
+  if(r){const c=r.filter(e=>e.crit.length);parts.push(`${r.length} programmes in the next 7 days, ${c.length} with critical flags`+(c[0]?`: first is ${c[0].title} on ${c[0].start}, ${c[0].crit.join(", ")}.`:"."))}
+  if(p)parts.push(`Open pipeline ${rmK(p.value)} across ${p.open.length} deals, ${p.noClose} without a closing date, ${p.stale.length} stalled.`);
+  return parts.join(" ")||"My feeds are still loading.";
+}
+
+/* ---------- protocols ---------- */
+const PROTOS=[
+ {k:"brief",t:"Morning brief",d:"Spoken CEO briefing",q:"Give me my morning brief: this week's programmes and what is at risk, the pipeline headline, any calendar-CRM mismatches and unread important email. End with the top three actions and who owns them."},
+ {k:"ready",t:"Readiness scan",d:"Next 14 days, by risk",q:"Run a readiness scan for the next 14 days. List the programmes with critical issues first, with the date and exactly what is missing."},
+ {k:"pipe",t:"Pipeline review",d:"Totals, owners, top deals",q:"Review the sales pipeline: totals, weighted value, who holds what, the biggest deals and the hygiene problems."},
+ {k:"rec",t:"Reconcile",d:"Calendar vs CRM",q:"List every mismatch between the calendar bookings and the CRM stages, and what should be fixed."},
+ {k:"stale",t:"Revive stalled deals",d:"Draft follow-up angles",q:"For the five largest stalled deals, give each owner one specific follow-up angle and a one-line opener they could send. Mark them as drafts."},
+ {k:"mail",t:"Inbox triage",d:"Unread important mail",q:"Triage my unread important email: what needs me today and what can wait."},
+ {k:"risk",t:"Risk radar",d:"Top 5 business risks now",q:"What are the five biggest operational or revenue risks you can see right now? Be specific and rank them."},
+ {k:"opp",t:"Find opportunities",d:"Revenue & repeat business",q:"From the pipeline and upcoming programmes, where are the best revenue or repeat-business opportunities this month?"},
+];
+$("protos").innerHTML=PROTOS.map(p=>`<button type="button" class="proto" data-k="${p.k}"><b>${esc(p.t)}</b><span>${esc(p.d)}</span></button>`).join("");
+$("protos").onclick=e=>{const b=e.target.closest(".proto");if(!b)return;const p=PROTOS.find(x=>x.k===b.dataset.k);
+  document.querySelectorAll(".proto").forEach(x=>x.classList.toggle("run",x===b));ask(p.q,"▶ "+p.t)};
+$("askf").onsubmit=e=>{e.preventDefault();ask($("q").value)};
+
+render();
+addMsg("JARVIS","Systems online. Tap a protocol, type, or press the microphone and speak. I read your calendar, CRM and inbox live; I can't send or change anything.");
+}
+</script>
