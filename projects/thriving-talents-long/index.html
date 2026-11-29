@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  @font-face { font-family: Inter; font-weight: 500; src: url(fonts/inter-latin-500-normal.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 700; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+  @font-face { font-family: Serif; font-weight: 400; src: url(fonts/newsreader-latin-400-normal.woff2) format("woff2"); }
+  @font-face { font-family: Serif; font-weight: 500; src: url(fonts/newsreader-latin-500-normal.woff2) format("woff2"); }
+  :root { --navy:#0F1B3D; --navy2:#16254F; --gold:#F2B33D; --ink:#FFFFFF; --soft:#DCE3F2; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:#0b1022; }
+  #root { width:100%; height:100%; position:relative; overflow:hidden; font-family:Inter, Arial, sans-serif; color:var(--ink); }
+  /* office camera */
+  #cam { position:absolute; left:0; top:0; width:1672px; height:941px; transform-origin:0 0; will-change:transform; }
+  #cam img { width:1672px; height:941px; display:block; filter: blur(2.5px) saturate(1.04); }
+  #bgshade { position:absolute; inset:0; background: radial-gradient(ellipse at 50% 40%, rgba(0,0,0,0) 40%, rgba(10,14,30,.35) 100%); }
+  /* footage panel: a glass display standing in the room, behind the presenter */
+  #panelwrap { position:absolute; left:60px; top:360px; width:960px; height:540px; perspective:1600px; }
+  #panel { position:absolute; inset:0; border-radius:18px; overflow:hidden; transform: rotateY(6deg); transform-origin:left center;
+    box-shadow: 0 40px 80px rgba(8,10,25,.55), 0 0 0 6px rgba(15,27,61,.92), 0 0 0 7px rgba(242,179,61,.55); background:#0b1022; }
+  #panel video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  #panel .glare { position:absolute; inset:0; background: linear-gradient(115deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 70%, rgba(255,255,255,.07) 100%); pointer-events:none; }
+  #panelglow { position:absolute; left:20px; top:390px; width:1040px; height:540px; border-radius:50%;
+    background: radial-gradient(ellipse, rgba(255,214,150,.28), rgba(255,214,150,0) 70%); filter: blur(30px); }
+  /* presenter */
+  #av { position:absolute; left:0; top:0; width:1080px; height:1920px; transform-origin: 50% 100%; will-change:transform;
+    filter: drop-shadow(-22px 16px 26px rgba(20,12,4,.42)) brightness(1.02) contrast(1.04) saturate(.97) sepia(.07); }
+  #floor { display:none; position:absolute; width:756px; height:90px; border-radius:50%; background: radial-gradient(ellipse, rgba(20,14,6,.55), rgba(20,14,6,0) 70%); filter: blur(14px); }
+  /* scene light that wraps the presenter into the room */
+  #warm { position:absolute; inset:0; mix-blend-mode: soft-light; background: radial-gradient(ellipse at 85% 18%, rgba(255,196,120,.55), rgba(255,196,120,0) 55%), linear-gradient(180deg, rgba(255,232,200,.10), rgba(30,30,60,.12)); }
+  #rays { position:absolute; inset:-20%; mix-blend-mode: screen; opacity:.22;
+    background: repeating-linear-gradient(112deg, rgba(255,220,170,0) 0px, rgba(255,220,170,.35) 60px, rgba(255,220,170,0) 150px, rgba(255,220,170,0) 260px); filter: blur(18px); }
+  .dust { position:absolute; width:6px; height:6px; border-radius:50%; background: rgba(255,236,200,.85); filter: blur(1.5px); }
+  #vign { position:absolute; inset:0; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(5,8,20,.55) 100%); }
+  #capshade { position:absolute; left:0; right:0; bottom:0; height:820px; background: linear-gradient(180deg, rgba(8,12,28,0), rgba(8,12,28,.62)); }
+  /* type */
+  .serif { font-family: Serif, Georgia, serif; }
+  .lbl { position:absolute; left:60px; top:262px; max-width:960px; display:flex; align-items:center; gap:18px;
+    padding:16px 26px; background: rgba(15,27,61,.86); border-left:6px solid var(--gold); border-radius:6px; box-shadow:0 18px 40px rgba(5,8,20,.35); }
+  .lbl .n { font-family: Serif, serif; font-style: italic; color: var(--gold); font-size:56px; line-height:1; }
+  .lbl .tx { font-weight:700; letter-spacing:.06em; font-size:36px; line-height:1.15; }
+  .cap { position:absolute; left:60px; width:960px; top:1300px; display:flex; justify-content:center; }
+  .cap div { background: rgba(10,16,36,.78); padding:14px 24px; border-radius:14px; text-align:center;
+    font-weight:700; font-size:54px; line-height:1.18; letter-spacing:-.01em; box-shadow:0 12px 30px rgba(0,0,0,.3); }
+  .cap .k { color: var(--gold); }
+  .chip { position:absolute; padding:14px 24px; background: rgba(15,27,61,.88); border:1.5px solid rgba(242,179,61,.6); border-radius:999px;
+    font-weight:700; font-size:32px; letter-spacing:.05em; white-space:nowrap; box-shadow:0 14px 34px rgba(5,8,20,.35); }
+  .chip b { color: var(--gold); font-weight:700; }
+  .card { position:absolute; background: rgba(15,27,61,.9); border-top:5px solid var(--gold); border-radius:10px; padding:26px 28px;
+    box-shadow:0 24px 50px rgba(5,8,20,.4); }
+  .card .big { font-family: Serif, serif; font-weight:500; color: var(--gold); font-size:96px; line-height:1; }
+  .card .sm { margin-top:10px; font-weight:700; letter-spacing:.08em; font-size:26px; color: var(--soft); }
+  .award { position:absolute; display:flex; align-items:center; gap:22px; padding:22px 30px; border-radius:12px;
+    background: linear-gradient(135deg, #F7C75A, #D99A1E); color:#1a1405; box-shadow:0 24px 50px rgba(5,8,20,.45); }
+  .award .t1 { font-family: Serif, serif; font-weight:500; font-size:46px; line-height:1; }
+  .award .t2 { font-weight:700; font-size:24px; letter-spacing:.06em; margin-top:8px; }
+  .step { position:absolute; display:flex; align-items:center; gap:22px; padding:18px 26px; width:640px; border-radius:10px;
+    background: rgba(15,27,61,.86); border:1.5px solid rgba(255,255,255,.12); box-shadow:0 16px 36px rgba(5,8,20,.35); }
+  .step .n { font-family: Serif, serif; font-style: italic; color: var(--gold); font-size:46px; width:58px; }
+  .step .tx { font-weight:700; letter-spacing:.06em; font-size:32px; }
+  .step.on { background: rgba(242,179,61,.95); color:#1a1405; border-color: rgba(242,179,61,1); }
+  .step.on .n { color:#1a1405; }
+  #what { position:absolute; left:70px; top:290px; }
+  #what .row { font-weight:700; letter-spacing:.06em; font-size:34px; padding:10px 0; border-bottom:1px solid rgba(242,179,61,.5); }
+  #what .row i { font-family: Serif, serif; color: var(--gold); margin-right:16px; font-size:1.25em; }
+  #whathead { font-family: Serif, serif; font-size:64px; margin-bottom:12px; }
+  #endcard { position:absolute; left:90px; top:290px; width:900px; padding:34px 30px; border-radius:18px;
+    background: rgba(15,27,61,.92); box-shadow:0 30px 60px rgba(5,8,20,.5); text-align:center; }
+  #endcard img { width:560px; display:block; margin:0 auto 18px; }
+  #endcard .url { display:inline-block; background: var(--gold); color:#0F1B3D; font-weight:700; font-size:58px; padding:12px 34px; border-radius:999px; }
+  #endcard .wa { margin-top:20px; font-weight:700; font-size:46px; }
+  #endcard .credit { margin-top:18px; font-size:18px; color: rgba(220,227,242,.65); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="94.99" data-fps="30" data-width="1080" data-height="1920">
+  <div id="cam"><img src="img/office.png" alt=""></div>
+  <div id="bgshade"></div>
+  <div id="panelglow"></div>
+  <div id="panelwrap"><div id="panel">
+      <video class="clip pv" src="media/s4.mp4" muted playsinline data-start="17.94" data-duration="3.05" data-track-index="30"></video>
+      <video class="clip pv" src="media/s9.mp4" muted playsinline data-start="20.99" data-duration="2.25" data-track-index="31"></video>
+      <video class="clip pv" src="media/s6.mp4" muted playsinline data-start="23.24" data-duration="2.26" data-track-index="30"></video>
+      <video class="clip pv" src="media/s2.mp4" muted playsinline data-start="25.50" data-duration="3.05" data-track-index="30"></video>
+      <video class="clip pv" src="media/s7.mp4" muted playsinline data-start="28.55" data-duration="4.65" data-track-index="31"></video>
+      <video class="clip pv" src="media/s1.mp4" muted playsinline data-start="33.20" data-duration="1.98" data-track-index="30"></video>
+      <video class="clip pv" src="media/s3.mp4" muted playsinline data-start="35.18" data-duration="3.05" data-track-index="30"></video>
+      <video class="clip pv" src="media/s6.mp4" muted playsinline data-start="38.23" data-duration="4.43" data-track-index="31"></video>
+      <video class="clip pv" src="media/s8.mp4" muted playsinline data-start="42.66" data-duration="3.85" data-track-index="30"></video>
+      <video class="clip pv" src="media/s1.mp4" muted playsinline data-start="46.51" data-duration="2.75" data-track-index="31"></video>
+      <video class="clip pv" src="media/s5.mp4" muted playsinline data-start="49.26" data-duration="0.12" data-track-index="30"></video>
+      <video class="clip pv" src="media/s5.mp4" muted playsinline data-start="64.22" data-duration="3.85" data-track-index="30"></video>
+      <video class="clip pv" src="media/s7.mp4" muted playsinline data-start="68.07" data-duration="3.53" data-track-index="31"></video>
+      <div class="glare"></div>
+  </div></div>
+  <div id="floor"></div>
+  <video id="av" class="clip" src="media/avatar.webm" muted playsinline data-start="0" data-duration="91.49" data-track-index="20"></video>
+  <div id="warm"></div>
+  <div id="rays"></div>
+  <div class="dust" id="d0"></div>
+  <div class="dust" id="d1"></div>
+  <div class="dust" id="d2"></div>
+  <div class="dust" id="d3"></div>
+  <div class="dust" id="d4"></div>
+  <div class="dust" id="d5"></div>
+  <div class="dust" id="d6"></div>
+  <div class="dust" id="d7"></div>
+  <div class="dust" id="d8"></div>
+  <div class="dust" id="d9"></div>
+  <div class="dust" id="d10"></div>
+  <div class="dust" id="d11"></div>
+  <div class="dust" id="d12"></div>
+  <div class="dust" id="d13"></div>
+  <div class="dust" id="d14"></div>
+  <div class="dust" id="d15"></div>
+  <div class="dust" id="d16"></div>
+  <div class="dust" id="d17"></div>
+  <div class="dust" id="d18"></div>
+  <div class="dust" id="d19"></div>
+  <div class="dust" id="d20"></div>
+  <div class="dust" id="d21"></div>
+  <div class="dust" id="d22"></div>
+  <div class="dust" id="d23"></div>
+  <div class="dust" id="d24"></div>
+  <div class="dust" id="d25"></div>
+  <div id="vign"></div>
+  <div id="capshade"></div>
+    <div class="lbl clip" id="lbl-s1" data-start="17.94" data-duration="7.56" data-track-index="40"><span class="n">01</span><span class="tx">LEADERSHIP DEVELOPMENT</span></div>
+    <div class="lbl clip" id="lbl-s2" data-start="25.50" data-duration="9.68" data-track-index="40"><span class="n">02</span><span class="tx">TEAM BUILDING</span></div>
+    <div class="lbl clip" id="lbl-s3" data-start="35.18" data-duration="7.48" data-track-index="40"><span class="n">03</span><span class="tx">CORPORATE TRAINING</span></div>
+    <div class="lbl clip" id="lbl-s4" data-start="42.66" data-duration="6.72" data-track-index="40"><span class="n">04</span><span class="tx">SALES &amp; BUSINESS DEVELOPMENT</span></div>
+    <div class="lbl clip" id="lbl-hands" data-start="64.22" data-duration="7.38" data-track-index="40"><span class="tx">HANDS-ON, EVERY SESSION</span></div>
+  <div id="what" class="clip" data-start="16.62" data-duration="1.32" data-track-index="41">
+    <div id="whathead" class="serif">Here's what we do</div>
+    <div class="row"><i>01</i>LEADERSHIP DEVELOPMENT</div><div class="row"><i>02</i>TEAM BUILDING</div>
+    <div class="row"><i>03</i>CORPORATE TRAINING</div><div class="row"><i>04</i>SALES &amp; BUSINESS DEVELOPMENT</div>
+  </div>
+  <div class="chip clip" id="ch1" style="left:60px;top:290px" data-start="6.04" data-duration="10.58" data-track-index="42">AWARD-WINNING CORPORATE TRAINING</div>
+  <div class="chip clip" id="ch2" style="left:60px;top:385px" data-start="6.04" data-duration="10.58" data-track-index="43"><b>SINCE</b> 2012</div>
+  <div class="chip clip" id="ch3" style="left:330px;top:385px" data-start="6.04" data-duration="10.58" data-track-index="44"><b>43+</b> COUNTRIES</div>
+  <div class="chip clip" id="ch4" style="left:60px;top:480px" data-start="6.04" data-duration="10.58" data-track-index="45">LOCAL ENTERPRISES &amp; FORTUNE 500</div>
+  <div class="clip" id="steps" data-start="49.38" data-duration="14.84" data-track-index="46">
+    <div class="lbl" style="position:absolute"><span class="tx">HOW WE SERVE YOU</span></div>
+    <div class="step" id="st0" style="left:60px;top:360px"><span class="n">01</span><span class="tx">CONVERSATION</span></div>
+    <div class="step" id="st1" style="left:60px;top:472px"><span class="n">02</span><span class="tx">TAILORED PROGRAMME</span></div>
+    <div class="step" id="st2" style="left:60px;top:584px"><span class="n">03</span><span class="tx">SUCCESS DEFINED UPFRONT</span></div>
+    <div class="step" id="st3" style="left:60px;top:696px"><span class="n">04</span><span class="tx">HRDC CLAIMABLE</span></div>
+  </div>
+  <div class="clip" id="handchips" data-start="64.22" data-duration="7.38" data-track-index="47">
+    <div class="chip" id="hc0" style="left:60px;top:740px">BUSINESS SIMULATIONS</div>
+    <div class="chip" id="hc1" style="left:60px;top:810px">TEAM CHALLENGES</div>
+    <div class="chip" id="hc2" style="left:60px;top:880px">REAL-WORLD SCENARIOS</div>
+  </div>
+  <div class="clip" id="stats" data-start="71.60" data-duration="9.66" data-track-index="48">
+    <div class="card" id="cd0" style="left:60px;top:262px;width:470px"><div class="big">5,000+</div><div class="sm">TRAINING SESSIONS</div></div>
+    <div class="card" id="cd1" style="left:550px;top:262px;width:470px"><div class="big">60+</div><div class="sm">EXPERT COACHES</div></div>
+    <div class="card" id="cd2" style="left:60px;top:502px;width:470px"><div class="big">43+</div><div class="sm">COUNTRIES</div></div>
+    <div class="card" id="cd3" style="left:550px;top:502px;width:470px"><div class="sm" style="margin:0 0 8px">SINCE</div><div class="big">2012</div></div>
+    <div class="award" id="aw" style="left:60px;top:760px;width:960px"><div><div class="t1">Gold Award</div><div class="t2">BEST SALES TRAINING PROVIDER · HR VENDORS OF THE YEAR 2025</div></div></div>
+  </div>
+  <div id="endcard" class="clip" data-start="84.34" data-duration="10.65" data-track-index="49">
+    <img src="img/logo-key.png" alt="Thriving Talents">
+    <div class="url">thrivingtalents.com</div>
+    <div class="wa">WhatsApp +60 11-5415 7656</div>
+    <div class="credit">Music: “Inspiring Progress” by Soundrider/Dope · CC BY 3.0 · jamendo.com</div>
+  </div>
+    <div class="cap clip" data-start="0.27" data-duration="1.33" data-track-index="50"><div><span>When</span> <span>performance</span> <span>stalls,</span></div></div>
+    <div class="cap clip" data-start="1.60" data-duration="2.00" data-track-index="50"><div><span>it's</span> <span>rarely</span> <span>a</span> <span>strategy</span> <span>problem.</span></div></div>
+    <div class="cap clip" data-start="3.60" data-duration="1.76" data-track-index="50"><div><span>It's</span> <span>a</span> <span class="k">leadership</span> <span>and</span> <span class="k">alignment</span></div></div>
+    <div class="cap clip" data-start="5.36" data-duration="0.68" data-track-index="50"><div><span>problem.</span></div></div>
+    <div class="cap clip" data-start="6.04" data-duration="1.35" data-track-index="50"><div><span>This</span> <span>is</span> <span class="k">Thriving</span> <span class="k">Talents,</span></div></div>
+    <div class="cap clip" data-start="7.39" data-duration="1.37" data-track-index="50"><div><span>an</span> <span class="k">award-winning</span> <span class="k">corporate</span></div></div>
+    <div class="cap clip" data-start="8.76" data-duration="1.28" data-track-index="50"><div><span class="k">training</span> <span>company.</span></div></div>
+    <div class="cap clip" data-start="10.04" data-duration="0.87" data-track-index="50"><div><span>Since</span> <span class="k">2012,</span></div></div>
+    <div class="cap clip" data-start="10.91" data-duration="1.04" data-track-index="50"><div><span>we've</span> <span>partnered</span> <span>with</span> <span>local</span></div></div>
+    <div class="cap clip" data-start="11.95" data-duration="1.11" data-track-index="50"><div><span>enterprises</span> <span>and</span> <span>Fortune</span></div></div>
+    <div class="cap clip" data-start="13.06" data-duration="1.82" data-track-index="50"><div><span>500</span> <span>brands</span> <span>across</span> <span>more</span> <span>than</span></div></div>
+    <div class="cap clip" data-start="14.88" data-duration="1.74" data-track-index="50"><div><span class="k">43</span> <span>countries.</span></div></div>
+    <div class="cap clip" data-start="16.62" data-duration="1.32" data-track-index="50"><div><span>Here's</span> <span>what</span> <span>we</span> <span>do.</span></div></div>
+    <div class="cap clip" data-start="17.94" data-duration="1.00" data-track-index="50"><div><span>One:</span></div></div>
+    <div class="cap clip" data-start="18.94" data-duration="0.68" data-track-index="50"><div><span class="k">Leadership</span> <span class="k">development.</span></div></div>
+    <div class="cap clip" data-start="19.62" data-duration="1.05" data-track-index="50"><div><span>We</span> <span>turn</span> <span>high</span> <span>performers</span></div></div>
+    <div class="cap clip" data-start="20.67" data-duration="1.81" data-track-index="50"><div><span>into</span> <span>leaders</span> <span>who</span> <span>think</span> <span>strategically,</span></div></div>
+    <div class="cap clip" data-start="22.48" data-duration="1.23" data-track-index="50"><div><span>communicate</span> <span>clearly</span> <span>and</span></div></div>
+    <div class="cap clip" data-start="23.71" data-duration="1.79" data-track-index="50"><div><span>lead</span> <span>with</span> <span>confidence.</span></div></div>
+    <div class="cap clip" data-start="25.50" data-duration="0.65" data-track-index="50"><div><span>Two:</span></div></div>
+    <div class="cap clip" data-start="26.15" data-duration="1.03" data-track-index="50"><div><span class="k">Team</span> <span class="k">building.</span></div></div>
+    <div class="cap clip" data-start="27.18" data-duration="1.58" data-track-index="50"><div><span>We</span> <span>design</span> <span>experiences</span> <span>that</span></div></div>
+    <div class="cap clip" data-start="28.76" data-duration="0.55" data-track-index="50"><div><span>build</span> <span>trust,</span></div></div>
+    <div class="cap clip" data-start="29.31" data-duration="1.96" data-track-index="50"><div><span>accountability</span> <span>and</span> <span>collaboration,</span></div></div>
+    <div class="cap clip" data-start="31.27" data-duration="1.17" data-track-index="50"><div><span>so</span> <span>your</span> <span class="k">teams</span> <span>don't</span> <span>just</span></div></div>
+    <div class="cap clip" data-start="32.44" data-duration="0.92" data-track-index="50"><div><span>work</span> <span>together,</span></div></div>
+    <div class="cap clip" data-start="33.36" data-duration="1.82" data-track-index="50"><div><span>they</span> <span>perform</span> <span>together.</span></div></div>
+    <div class="cap clip" data-start="35.18" data-duration="1.00" data-track-index="50"><div><span>Three:</span></div></div>
+    <div class="cap clip" data-start="36.18" data-duration="0.68" data-track-index="50"><div><span class="k">Corporate</span> <span class="k">training.</span></div></div>
+    <div class="cap clip" data-start="36.86" data-duration="1.15" data-track-index="50"><div><span>We</span> <span>align</span> <span>your</span> <span>people,</span></div></div>
+    <div class="cap clip" data-start="38.01" data-duration="1.30" data-track-index="50"><div><span>processes</span> <span>and</span> <span>culture,</span></div></div>
+    <div class="cap clip" data-start="39.31" data-duration="1.36" data-track-index="50"><div><span>so</span> <span>the</span> <span>whole</span> <span>organisation</span></div></div>
+    <div class="cap clip" data-start="40.67" data-duration="1.99" data-track-index="50"><div><span>moves</span> <span>with</span> <span>clarity.</span></div></div>
+    <div class="cap clip" data-start="42.66" data-duration="0.65" data-track-index="50"><div><span>Four:</span></div></div>
+    <div class="cap clip" data-start="43.31" data-duration="1.83" data-track-index="50"><div><span class="k">Sales</span> <span>and</span> <span class="k">business</span> <span class="k">development.</span></div></div>
+    <div class="cap clip" data-start="45.14" data-duration="1.25" data-track-index="50"><div><span>We</span> <span>equip</span> <span>your</span> <span>revenue</span> <span class="k">team</span></div></div>
+    <div class="cap clip" data-start="46.39" data-duration="1.40" data-track-index="50"><div><span>to</span> <span>build</span> <span>stronger</span> <span>pipelines</span></div></div>
+    <div class="cap clip" data-start="47.79" data-duration="1.59" data-track-index="50"><div><span>and</span> <span>close</span> <span>with</span> <span>confidence.</span></div></div>
+    <div class="cap clip" data-start="49.38" data-duration="1.04" data-track-index="50"><div><span>How</span> <span>do</span> <span>we</span> <span>serve</span> <span>you?</span></div></div>
+    <div class="cap clip" data-start="50.42" data-duration="1.61" data-track-index="50"><div><span>It</span> <span>starts</span> <span>with</span> <span>a</span> <span class="k">conversation</span></div></div>
+    <div class="cap clip" data-start="52.03" data-duration="1.44" data-track-index="50"><div><span>about</span> <span>your</span> <span>challenges</span> <span>and</span></div></div>
+    <div class="cap clip" data-start="53.47" data-duration="0.57" data-track-index="50"><div><span>goals.</span></div></div>
+    <div class="cap clip" data-start="54.04" data-duration="1.35" data-track-index="50"><div><span>Then</span> <span>we</span> <span class="k">tailor</span> <span>every</span> <span>programme</span></div></div>
+    <div class="cap clip" data-start="55.39" data-duration="1.05" data-track-index="50"><div><span>to</span> <span>your</span> <span class="k">business,</span></div></div>
+    <div class="cap clip" data-start="56.44" data-duration="1.64" data-track-index="50"><div><span>your</span> <span>culture</span> <span>and</span> <span>your</span> <span>people,</span></div></div>
+    <div class="cap clip" data-start="58.08" data-duration="1.75" data-track-index="50"><div><span>and</span> <span>we</span> <span>define</span> <span class="k">success</span> <span>before</span></div></div>
+    <div class="cap clip" data-start="59.83" data-duration="1.77" data-track-index="50"><div><span>the</span> <span>first</span> <span>session</span> <span>begins.</span></div></div>
+    <div class="cap clip" data-start="61.60" data-duration="2.62" data-track-index="50"><div><span>Our</span> <span class="k">training</span> <span>is</span> <span class="k">HRDC</span> <span>claimable.</span></div></div>
+    <div class="cap clip" data-start="64.22" data-duration="1.60" data-track-index="50"><div><span>Every</span> <span>session</span> <span>is</span> <span class="k">hands-on:</span></div></div>
+    <div class="cap clip" data-start="65.82" data-duration="1.37" data-track-index="50"><div><span class="k">business</span> <span>simulations,</span></div></div>
+    <div class="cap clip" data-start="67.19" data-duration="1.90" data-track-index="50"><div><span class="k">team</span> <span>challenges</span> <span>and</span> <span>real-world</span></div></div>
+    <div class="cap clip" data-start="69.09" data-duration="0.89" data-track-index="50"><div><span>scenarios,</span></div></div>
+    <div class="cap clip" data-start="69.98" data-duration="1.62" data-track-index="50"><div><span>so</span> <span>the</span> <span>learning</span> <span>sticks.</span></div></div>
+    <div class="cap clip" data-start="71.60" data-duration="1.88" data-track-index="50"><div><span>More</span> <span>than</span> <span class="k">5,000</span> <span class="k">training</span></div></div>
+    <div class="cap clip" data-start="73.48" data-duration="0.62" data-track-index="50"><div><span>sessions.</span></div></div>
+    <div class="cap clip" data-start="74.10" data-duration="1.54" data-track-index="50"><div><span>Over</span> <span class="k">60</span> <span>expert</span> <span>coaches.</span></div></div>
+    <div class="cap clip" data-start="75.64" data-duration="1.78" data-track-index="50"><div><span class="k">Gold</span> <span class="k">Award</span> <span>for</span> <span>Best</span> <span class="k">Sales</span></div></div>
+    <div class="cap clip" data-start="77.42" data-duration="1.26" data-track-index="50"><div><span class="k">Training</span> <span>Provider</span> <span>at</span> <span>the</span></div></div>
+    <div class="cap clip" data-start="78.68" data-duration="1.36" data-track-index="50"><div><span>HR</span> <span>Vendors</span> <span>of</span> <span>the</span> <span>Year</span></div></div>
+    <div class="cap clip" data-start="80.04" data-duration="1.22" data-track-index="50"><div><span>2025.</span></div></div>
+    <div class="cap clip" data-start="81.26" data-duration="1.05" data-track-index="50"><div><span>If</span> <span>your</span> <span class="k">team</span> <span>is</span> <span>ready</span></div></div>
+    <div class="cap clip" data-start="82.31" data-duration="0.91" data-track-index="50"><div><span>for</span> <span>its</span> <span>next</span> <span>step,</span></div></div>
+    <div class="cap clip" data-start="83.22" data-duration="1.12" data-track-index="50"><div><span>let's</span> <span>talk.</span></div></div>
+    <div class="cap clip" data-start="84.34" data-duration="2.03" data-track-index="50"><div><span>Visit</span> <span class="k">thrivingtalents.com,</span></div></div>
+    <div class="cap clip" data-start="86.37" data-duration="2.53" data-track-index="50"><div><span>or</span> <span>WhatsApp</span> <span>us</span> <span>at</span> <span>+60</span></div></div>
+    <div class="cap clip" data-start="88.90" data-duration="2.89" data-track-index="50"><div><span>11-5415</span> <span>7656.</span></div></div>
+  <audio id="voice" src="media/voice.wav" data-role="voice" data-start="0" data-volume="1"></audio>
+  <audio id="music" src="media/music.wav" data-start="0" data-duration="94.99" data-volume="0.22"></audio>
+  <audio src="sfx/sx-impact-bass-2.wav" data-start="0.05" data-volume="0.55" data-duration="1.6"></audio>
+  <audio src="sfx/sx-whoosh-soft.wav" data-start="5.59" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-whoosh-soft.wav" data-start="17.49" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-whoosh-soft.wav" data-start="25.05" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-whoosh-soft.wav" data-start="34.73" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-whoosh-soft.wav" data-start="42.21" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-whoosh-soft.wav" data-start="48.93" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-whoosh-soft.wav" data-start="63.77" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-whoosh-soft.wav" data-start="71.15" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-whoosh-soft.wav" data-start="80.81" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-whoosh-cinematic.wav" data-start="83.89" data-volume="0.4" data-duration="1"></audio>
+  <audio src="sfx/sx-pop.wav" data-start="6.34" data-volume="0.3" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop-2.wav" data-start="8.48" data-volume="0.3" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop-3.wav" data-start="10.63" data-volume="0.3" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop-4.wav" data-start="12.78" data-volume="0.3" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop.wav" data-start="51.24" data-volume="0.32" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop-2.wav" data-start="54.40" data-volume="0.32" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop-3.wav" data-start="58.44" data-volume="0.32" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop-4.wav" data-start="62.78" data-volume="0.32" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop.wav" data-start="65.82" data-volume="0.28" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop-2.wav" data-start="67.19" data-volume="0.28" data-duration="0.5"></audio>
+  <audio src="sfx/sx-pop-3.wav" data-start="68.45" data-volume="0.28" data-duration="0.5"></audio>
+  <audio src="sfx/sx-click-soft.wav" data-start="71.60" data-volume="0.35" data-duration="0.4"></audio>
+  <audio src="sfx/sx-click-soft.wav" data-start="74.10" data-volume="0.35" data-duration="0.4"></audio>
+  <audio src="sfx/sx-click-soft.wav" data-start="75.10" data-volume="0.35" data-duration="0.4"></audio>
+  <audio src="sfx/sx-click-soft.wav" data-start="75.70" data-volume="0.35" data-duration="0.4"></audio>
+  <audio src="sfx/sx-impact-bass-2.wav" data-start="75.28" data-volume="0.4" data-duration="1.4"></audio>
+  <audio src="sfx/sx-sparkle.wav" data-start="75.74" data-volume="0.35" data-duration="1.5"></audio>
+  <audio src="sfx/sx-chime.wav" data-start="84.64" data-volume="0.35" data-duration="2"></audio>
+</div>
+<script>
+  const SC = [{"id":"hook","s":0,"e":6.04,"shot":"logo","frame":"close"},{"id":"intro","s":6.04,"e":17.94,"shot":"lobby","frame":"med"},{"id":"s1","s":17.94,"e":25.5,"shot":"glass","frame":"svc"},{"id":"s2","s":25.5,"e":35.18,"shot":"glass2","frame":"svc"},{"id":"s3","s":35.18,"e":42.66,"shot":"glass","frame":"svc"},{"id":"s4","s":42.66,"e":49.38,"shot":"glass2","frame":"svc"},{"id":"serve","s":49.38,"e":64.22,"shot":"navy","frame":"svc"},{"id":"hands","s":64.22,"e":71.6,"shot":"glass","frame":"svc"},{"id":"proof","s":71.6,"e":81.26,"shot":"lobby","frame":"low"},{"id":"cta","s":81.26,"e":84.34,"shot":"logo","frame":"close"},{"id":"end","s":84.34,"e":94.99,"shot":"logo","frame":"low"}];
+  const SHOTS = {"logo":{"cx":300,"cy":520,"z":2.1,"dx":10},"lobby":{"cx":470,"cy":470,"z":2.1,"dx":14},"glass":{"cx":900,"cy":470,"z":2.1,"dx":14},"glass2":{"cx":1080,"cy":470,"z":2.1,"dx":-14},"navy":{"cx":1400,"cy":470,"z":2.1,"dx":-10}};
+  const FR = {"close":{"x":0,"y":840,"scale":1.35},"med":{"x":0,"y":405,"scale":1.1},"svc":{"x":150,"y":330,"scale":0.9},"low":{"x":60,"y":380,"scale":0.88}};
+  const W = 1080, H = 1920;
+  const camXY = s => ({ x: W / 2 - s.cx * s.z, y: H / 2 - s.cy * s.z, scale: s.z });
+  const tl = gsap.timeline({ paused: true });
+  // camera + presenter: move between office positions, slow push-in while holding
+  SC.forEach((sc, i) => {
+    const sh = SHOTS[sc.shot], fr = FR[sc.frame];
+    const mv = i === 0 ? 0 : 0.85;
+    if (i === 0) { tl.set("#cam", camXY(sh), 0); tl.set("#av", fr, 0); }
+    else { tl.to("#cam", { ...camXY(sh), duration: mv, ease: "power2.inOut" }, sc.s - 0.35);
+           tl.to("#av", { ...fr, duration: mv, ease: "power2.inOut" }, sc.s - 0.35); }
+    const hold = Math.max(0.5, sc.e - sc.s - mv);
+    const z = sh.z * 1.035;
+    tl.to("#cam", { ...camXY({ cx: sh.cx + (sh.dx || 12), cy: sh.cy, z }), duration: hold, ease: "none" }, sc.s - 0.35 + mv);
+  });
+  // floor shadow follows the presenter's feet line
+  tl.eventCallback("onUpdate", null);
+  const syncFloor = () => {
+    const av = document.getElementById("av"), f = document.getElementById("floor");
+    const sx = gsap.getProperty(av, "scaleX"), x = gsap.getProperty(av, "x"), y = gsap.getProperty(av, "y");
+    f.style.left = (x + 1080 * 0.15 + 1080 * 0.35 * (1 - sx)) + "px";
+    f.style.top = (y + 1920 - 60) + "px";
+    f.style.transform = "scale(" + sx + ")";
+  };
+  tl.eventCallback("onUpdate", syncFloor);
+  // footage panel in / out per service scene
+  const svc = SC.filter(s => ["s1","s2","s3","s4","hands"].includes(s.id));
+  tl.set("#panelwrap,#panelglow", { autoAlpha: 0 }, 0);
+  svc.forEach((sc, i) => {
+    const prev = svc[i - 1], next = svc[i + 1];
+    if (!prev || Math.abs(prev.e - sc.s) > 0.1) {
+      tl.fromTo("#panelwrap", { autoAlpha: 0, y: 40, scale: .94 }, { autoAlpha: 1, y: 0, scale: 1, duration: .6, ease: "power3.out" }, sc.s - 0.1);
+      tl.to("#panelglow", { autoAlpha: 1, duration: .6 }, sc.s - 0.1);
+    }
+    if (!next || Math.abs(next.s - sc.e) > 0.1) {
+      tl.to("#panelwrap", { autoAlpha: 0, y: 30, scale: .96, duration: .4, ease: "power2.in" }, sc.e - 0.4);
+      tl.to("#panelglow", { autoAlpha: 0, duration: .4 }, sc.e - 0.4);
+    }
+  });
+  document.querySelectorAll("#panel video").forEach(v => tl.fromTo(v, { opacity: 0 }, { opacity: 1, duration: .25 }, +v.dataset.start));
+  // labels, captions, chips
+  document.querySelectorAll(".lbl.clip").forEach(el => tl.fromTo(el, { autoAlpha: 0, x: -40 }, { autoAlpha: 1, x: 0, duration: .45, ease: "power3.out" }, +el.dataset.start + .1));
+  document.querySelectorAll(".cap").forEach(el => tl.fromTo(el.firstChild, { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: .16, ease: "power2.out" }, +el.dataset.start));
+  ["#ch1","#ch2","#ch3","#ch4"].forEach((s, i) => tl.fromTo(s, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: .4, ease: "back.out(1.6)" }, 6.04 + 0.3 + i * 2.15));
+  tl.fromTo("#whathead", { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: .35 }, 16.62);
+  tl.fromTo("#what .row", { autoAlpha: 0, x: -30 }, { autoAlpha: 1, x: 0, duration: .3, stagger: .12 }, 16.82);
+  tl.fromTo("#steps .lbl", { autoAlpha: 0, x: -30 }, { autoAlpha: 1, x: 0, duration: .4 }, 49.48);
+  const stepT = [51.24, 54.40, 58.44, 62.78];
+  stepT.forEach((st, i) => {
+    tl.fromTo("#st" + i, { autoAlpha: 0, x: -40 }, { autoAlpha: 1, x: 0, duration: .4, ease: "power3.out" }, Math.max(49.68, st - 0.5) );
+    tl.call(() => {}, null, st);
+    tl.set("#st" + i, { className: "step on" }, st);
+    if (i > 0) tl.set("#st" + (i - 1), { className: "step" }, st);
+  });
+  [65.82, 67.19, 68.45].forEach((st, i) => tl.fromTo("#hc" + i, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: .4, ease: "back.out(1.6)" }, st));
+  const cardT = [71.60, 74.10, 75.10, 75.70];
+  cardT.forEach((st, i) => tl.fromTo("#cd" + i, { autoAlpha: 0, y: 30, scale: .9 }, { autoAlpha: 1, y: 0, scale: 1, duration: .45, ease: "back.out(1.5)" }, st));
+  tl.fromTo("#aw", { autoAlpha: 0, y: 30, scale: .9 }, { autoAlpha: 1, y: 0, scale: 1, duration: .5, ease: "back.out(1.5)" }, 75.64);
+  tl.fromTo("#endcard", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: .6, ease: "power3.out" }, 84.34);
+  // atmosphere: drifting dust in the sun, breathing light
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 26; i++) {
+    const x0 = rnd() * W, y0 = rnd() * H, sz = 3 + rnd() * 6;
+    tl.set("#d" + i, { x: x0, y: y0, width: sz, height: sz, opacity: .15 + rnd() * .45 }, 0);
+    tl.to("#d" + i, { x: x0 + (rnd() - .3) * 260, y: y0 - 120 - rnd() * 260, duration: 94.99, ease: "none" }, 0);
+  }
+  tl.fromTo("#rays", { x: -60 }, { x: 60, duration: 94.99, ease: "sine.inOut" }, 0);
+  tl.fromTo("#rays", { opacity: .16 }, { opacity: .28, duration: 6, yoyo: true, repeat: 15, ease: "sine.inOut" }, 0);
+  tl.to("#av", { opacity: 0, duration: .3 }, 91.49);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+  syncFloor();
+</script>
+</body>
+</html>
