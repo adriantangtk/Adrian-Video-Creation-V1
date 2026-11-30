@@ -1,112 +1,468 @@
 {
-  "ms": {
-    "htmlLang": "ms",
-    "labels": {
-      "s1": ["01", "PEMBANGUNAN KEPIMPINAN"],
-      "s2": ["02", "PEMBINAAN PASUKAN"],
-      "s3": ["03", "LATIHAN KORPORAT"],
-      "s4": ["04", "JUALAN & PEMBANGUNAN PERNIAGAAN"],
-      "hands": ["", "PRAKTIKAL, SETIAP SESI"]
-    },
-    "whatHead": "Apa yang kami lakukan",
-    "whatRows": ["PEMBANGUNAN KEPIMPINAN", "PEMBINAAN PASUKAN", "LATIHAN KORPORAT", "JUALAN & PEMBANGUNAN PERNIAGAAN"],
-    "chips": ["LATIHAN KORPORAT PEMENANG ANUGERAH", "<b>SEJAK</b> 2012", "<b>43+</b> NEGARA", "SYARIKAT TEMPATAN &amp; FORTUNE 500"],
-    "serveHead": "CARA KAMI MEMBANTU ANDA",
-    "steps": ["PERBINCANGAN", "PROGRAM DISESUAIKAN", "KEJAYAAN DITETAPKAN AWAL", "BOLEH DITUNTUT HRDC"],
-    "handChips": ["SIMULASI PERNIAGAAN", "CABARAN BERPASUKAN", "SENARIO DUNIA SEBENAR"],
-    "cards": [["5,000+", "SESI LATIHAN"], ["60+", "JURULATIH PAKAR"], ["43+", "NEGARA"], ["2012", "SEJAK"]],
-    "award": ["Anugerah Emas", "PENYEDIA LATIHAN JUALAN TERBAIK · HR VENDORS OF THE YEAR 2025"],
-    "credit": "Muzik: “Inspiring Progress” oleh Soundrider/Dope · CC BY 3.0 · jamendo.com",
-    "caps": [
-      ["When performance stalls, it's rarely a strategy problem.", "Apabila prestasi terbantut, puncanya jarang sekali strategi."],
-      ["It's a leadership and alignment problem.", "Ia masalah kepimpinan dan keselarasan."],
-      ["This is Thriving Talents,", "Inilah Thriving Talents,"],
-      ["an award-winning corporate training company.", "syarikat latihan korporat yang memenangi anugerah."],
-      ["Since 2012, we've partnered with local enterprises", "Sejak 2012, kami telah bekerjasama dengan syarikat tempatan"],
-      ["and Fortune 500 brands across more than 43 countries.", "dan jenama Fortune 500 di lebih 43 negara."],
-      ["Here's what we do.", "Inilah yang kami lakukan."],
-      ["One: Leadership development.", "Satu: Pembangunan kepimpinan."],
-      ["We turn high performers into leaders", "Kami membentuk pekerja berprestasi tinggi menjadi pemimpin"],
-      ["who think strategically, communicate clearly and lead with confidence.", "yang berfikir secara strategik, berkomunikasi dengan jelas dan memimpin dengan yakin."],
-      ["Two: Team building.", "Dua: Pembinaan pasukan."],
-      ["We design experiences that build trust, accountability and collaboration,", "Kami mereka pengalaman yang membina kepercayaan, akauntabiliti dan kerjasama,"],
-      ["so your teams don't just work together, they perform together.", "supaya pasukan anda bukan sahaja bekerja bersama, malah cemerlang bersama."],
-      ["Three: Corporate training.", "Tiga: Latihan korporat."],
-      ["We align your people, processes and culture,", "Kami menyelaraskan warga kerja, proses dan budaya anda,"],
-      ["so the whole organisation moves with clarity.", "supaya seluruh organisasi bergerak dengan hala tuju yang jelas."],
-      ["Four: Sales and business development.", "Empat: Jualan dan pembangunan perniagaan."],
-      ["We equip your revenue team", "Kami melengkapkan pasukan jualan anda"],
-      ["to build stronger pipelines and close with confidence.", "untuk membina saluran jualan yang lebih kukuh dan menutup jualan dengan yakin."],
-      ["How do we serve you?", "Bagaimana kami membantu anda?"],
-      ["It starts with a conversation about your challenges and goals.", "Ia bermula dengan perbincangan tentang cabaran dan matlamat anda."],
-      ["Then we tailor every programme to your business,", "Kemudian kami menyesuaikan setiap program dengan perniagaan anda,"],
-      ["your culture and your people,", "budaya anda dan warga kerja anda,"],
-      ["and we define success before the first session begins.", "dan kami menetapkan ukuran kejayaan sebelum sesi pertama bermula."],
-      ["Our training is HRDC claimable.", "Latihan kami boleh dituntut di bawah HRDC."],
-      ["Every session is hands-on:", "Setiap sesi adalah praktikal:"],
-      ["business simulations, team challenges", "simulasi perniagaan, cabaran berpasukan"],
-      ["and real-world scenarios, so the learning sticks.", "dan senario dunia sebenar, supaya pembelajaran kekal diingati."],
-      ["More than 5,000 training sessions.", "Lebih 5,000 sesi latihan."],
-      ["Over 60 expert coaches.", "Lebih 60 jurulatih pakar."],
-      ["Gold Award for Best Sales Training Provider", "Anugerah Emas untuk Penyedia Latihan Jualan Terbaik"],
-      ["at the HR Vendors of the Year 2025.", "di HR Vendors of the Year 2025."],
-      ["If your team is ready for its next step, let's talk.", "Jika pasukan anda bersedia untuk langkah seterusnya, mari berbincang."],
-      ["Visit thrivingtalents.com, or WhatsApp us at +60 11-5415 7656.", "Layari thrivingtalents.com, atau WhatsApp kami di +60 11-5415 7656."]
-    ]
+ "ms": {
+  "htmlLang": "ms",
+  "labels": {
+   "s1": [
+    "01",
+    "PEMBANGUNAN KEPIMPINAN"
+   ],
+   "s2": [
+    "02",
+    "PEMBINAAN PASUKAN"
+   ],
+   "s3": [
+    "03",
+    "LATIHAN KORPORAT"
+   ],
+   "s4": [
+    "04",
+    "JUALAN & PEMBANGUNAN PERNIAGAAN"
+   ],
+   "hands": [
+    "",
+    "PRAKTIKAL, SETIAP SESI"
+   ]
   },
-  "zh": {
-    "htmlLang": "zh-Hans",
-    "labels": {
-      "s1": ["01", "领导力发展"],
-      "s2": ["02", "团队建设"],
-      "s3": ["03", "企业培训"],
-      "s4": ["04", "销售与业务拓展"],
-      "hands": ["", "每堂课都注重实操"]
-    },
-    "whatHead": "我们的服务",
-    "whatRows": ["领导力发展", "团队建设", "企业培训", "销售与业务拓展"],
-    "chips": ["屡获殊荣的企业培训", "<b>始于</b> 2012", "<b>43+</b> 个国家", "本地企业与财富 500 强"],
-    "serveHead": "我们如何为您服务",
-    "steps": ["深入沟通", "量身定制课程", "事先明确成功标准", "可申请 HRDC 津贴"],
-    "handChips": ["商业模拟", "团队挑战", "真实场景演练"],
-    "cards": [["5,000+", "培训场次"], ["60+", "专业导师"], ["43+", "个国家"], ["2012", "始于"]],
-    "award": ["金奖", "最佳销售培训机构 · HR VENDORS OF THE YEAR 2025"],
-    "credit": "音乐：“Inspiring Progress”，Soundrider/Dope · CC BY 3.0 · jamendo.com",
-    "caps": [
-      ["When performance stalls, it's rarely a strategy problem.", "当业绩停滞不前，问题很少出在战略上。"],
-      ["It's a leadership and alignment problem.", "真正的问题在于领导力与团队协同。"],
-      ["This is Thriving Talents,", "这里是 Thriving Talents，"],
-      ["an award-winning corporate training company.", "一家屡获殊荣的企业培训公司。"],
-      ["Since 2012, we've partnered with local enterprises", "自 2012 年起，我们与本地企业"],
-      ["and Fortune 500 brands across more than 43 countries.", "以及财富 500 强品牌合作，足迹遍及 43 个以上国家。"],
-      ["Here's what we do.", "我们的服务包括："],
-      ["One: Leadership development.", "第一：领导力发展。"],
-      ["We turn high performers into leaders", "我们把表现优秀的员工培养成领导者，"],
-      ["who think strategically, communicate clearly and lead with confidence.", "让他们具备战略思维、沟通清晰，并自信地带领团队。"],
-      ["Two: Team building.", "第二：团队建设。"],
-      ["We design experiences that build trust, accountability and collaboration,", "我们设计的体验能建立信任、责任感与协作精神，"],
-      ["so your teams don't just work together, they perform together.", "让您的团队不只是一起工作，更能一起创造佳绩。"],
-      ["Three: Corporate training.", "第三：企业培训。"],
-      ["We align your people, processes and culture,", "我们协调您的人才、流程与文化，"],
-      ["so the whole organisation moves with clarity.", "让整个组织方向清晰、步调一致。"],
-      ["Four: Sales and business development.", "第四：销售与业务拓展。"],
-      ["We equip your revenue team", "我们为您的销售团队提供方法与工具，"],
-      ["to build stronger pipelines and close with confidence.", "建立更稳健的销售渠道，并自信地成交。"],
-      ["How do we serve you?", "我们如何为您服务？"],
-      ["It starts with a conversation about your challenges and goals.", "一切从了解您的挑战与目标开始。"],
-      ["Then we tailor every programme to your business,", "接着，我们根据您的业务、"],
-      ["your culture and your people,", "文化与团队，量身定制每一个课程，"],
-      ["and we define success before the first session begins.", "并在第一堂课开始前明确成功的标准。"],
-      ["Our training is HRDC claimable.", "我们的培训可申请 HRDC 津贴。"],
-      ["Every session is hands-on:", "每一堂课都注重实操："],
-      ["business simulations, team challenges", "商业模拟、团队挑战，"],
-      ["and real-world scenarios, so the learning sticks.", "以及真实场景演练，让学习真正落地。"],
-      ["More than 5,000 training sessions.", "超过 5,000 场培训。"],
-      ["Over 60 expert coaches.", "超过 60 位专业导师。"],
-      ["Gold Award for Best Sales Training Provider", "荣获最佳销售培训机构金奖，"],
-      ["at the HR Vendors of the Year 2025.", "HR Vendors of the Year 2025。"],
-      ["If your team is ready for its next step, let's talk.", "如果您的团队已准备好迈出下一步，欢迎与我们联系。"],
-      ["Visit thrivingtalents.com, or WhatsApp us at +60 11-5415 7656.", "请访问 thrivingtalents.com，或 WhatsApp 我们：+60 11-5415 7656。"]
-    ]
+  "whatHead": "Apa yang kami lakukan",
+  "whatRows": [
+   "PEMBANGUNAN KEPIMPINAN",
+   "PEMBINAAN PASUKAN",
+   "LATIHAN KORPORAT",
+   "JUALAN & PEMBANGUNAN PERNIAGAAN"
+  ],
+  "chips": [
+   "LATIHAN KORPORAT PEMENANG ANUGERAH",
+   "<b>SEJAK</b> 2012",
+   "<b>43+</b> NEGARA",
+   "SYARIKAT TEMPATAN &amp; FORTUNE 500"
+  ],
+  "serveHead": "CARA KAMI MEMBANTU ANDA",
+  "steps": [
+   "PERBINCANGAN",
+   "PROGRAM DISESUAIKAN",
+   "KEJAYAAN DITETAPKAN AWAL",
+   "BOLEH DITUNTUT HRDC"
+  ],
+  "handChips": [
+   "SIMULASI PERNIAGAAN",
+   "CABARAN BERPASUKAN",
+   "SENARIO DUNIA SEBENAR"
+  ],
+  "cards": [
+   [
+    "5,000+",
+    "SESI LATIHAN"
+   ],
+   [
+    "60+",
+    "JURULATIH PAKAR"
+   ],
+   [
+    "43+",
+    "NEGARA"
+   ],
+   [
+    "2012",
+    "SEJAK"
+   ]
+  ],
+  "award": [
+   "Anugerah Emas",
+   "PENYEDIA LATIHAN JUALAN TERBAIK · HR VENDORS OF THE YEAR 2025"
+  ],
+  "credit": "Muzik: “Inspiring Progress” oleh Soundrider/Dope · CC BY 3.0 · jamendo.com",
+  "caps": [
+   [
+    "When performance stalls, it's rarely a strategy problem.",
+    "Apabila prestasi terbantut, puncanya jarang sekali strategi."
+   ],
+   [
+    "It's a leadership and alignment problem.",
+    "Ia masalah kepimpinan dan keselarasan."
+   ],
+   [
+    "This is Thriving Talents,",
+    "Inilah Thriving Talents,"
+   ],
+   [
+    "an award-winning corporate training company.",
+    "syarikat latihan korporat yang memenangi anugerah."
+   ],
+   [
+    "Since 2012, we've partnered with local enterprises",
+    "Sejak 2012, kami telah bekerjasama dengan syarikat tempatan"
+   ],
+   [
+    "and Fortune 500 brands across more than 43 countries.",
+    "dan jenama Fortune 500 di lebih 43 negara."
+   ],
+   [
+    "Here's what we do.",
+    "Inilah yang kami lakukan."
+   ],
+   [
+    "One: Leadership development.",
+    "Satu: Pembangunan kepimpinan."
+   ],
+   [
+    "We turn high performers into leaders",
+    "Kami membentuk pekerja berprestasi tinggi menjadi pemimpin"
+   ],
+   [
+    "who think strategically, communicate clearly and lead with confidence.",
+    "yang berfikir secara strategik, berkomunikasi dengan jelas dan memimpin dengan yakin."
+   ],
+   [
+    "Two: Team building.",
+    "Dua: Pembinaan pasukan."
+   ],
+   [
+    "We design experiences that build trust, accountability and collaboration,",
+    "Kami mereka pengalaman yang membina kepercayaan, akauntabiliti dan kerjasama,"
+   ],
+   [
+    "so your teams don't just work together, they perform together.",
+    "supaya pasukan anda bukan sahaja bekerja bersama, malah cemerlang bersama."
+   ],
+   [
+    "Three: Corporate training.",
+    "Tiga: Latihan korporat."
+   ],
+   [
+    "We align your people, processes and culture,",
+    "Kami menyelaraskan warga kerja, proses dan budaya anda,"
+   ],
+   [
+    "so the whole organisation moves with clarity.",
+    "supaya seluruh organisasi bergerak dengan hala tuju yang jelas."
+   ],
+   [
+    "Four: Sales and business development.",
+    "Empat: Jualan dan pembangunan perniagaan."
+   ],
+   [
+    "We equip your revenue team",
+    "Kami melengkapkan pasukan jualan anda"
+   ],
+   [
+    "to build stronger pipelines and close with confidence.",
+    "untuk membina saluran jualan yang lebih kukuh dan menutup jualan dengan yakin."
+   ],
+   [
+    "How do we serve you?",
+    "Bagaimana kami membantu anda?"
+   ],
+   [
+    "It starts with a conversation about your challenges and goals.",
+    "Ia bermula dengan perbincangan tentang cabaran dan matlamat anda."
+   ],
+   [
+    "Then we tailor every programme to your business,",
+    "Kemudian kami menyesuaikan setiap program dengan perniagaan anda,"
+   ],
+   [
+    "your culture and your people,",
+    "budaya anda dan warga kerja anda,"
+   ],
+   [
+    "and we define success before the first session begins.",
+    "dan kami menetapkan ukuran kejayaan sebelum sesi pertama bermula."
+   ],
+   [
+    "Our training is HRDC claimable.",
+    "Latihan kami boleh dituntut di bawah HRDC."
+   ],
+   [
+    "Every session is hands-on:",
+    "Setiap sesi adalah praktikal:"
+   ],
+   [
+    "business simulations, team challenges",
+    "simulasi perniagaan, cabaran berpasukan"
+   ],
+   [
+    "and real-world scenarios, so the learning sticks.",
+    "dan senario dunia sebenar, supaya pembelajaran kekal diingati."
+   ],
+   [
+    "More than 5,000 training sessions.",
+    "Lebih 5,000 sesi latihan."
+   ],
+   [
+    "Over 60 expert coaches.",
+    "Lebih 60 jurulatih pakar."
+   ],
+   [
+    "Gold Award for Best Sales Training Provider",
+    "Anugerah Emas untuk Penyedia Latihan Jualan Terbaik"
+   ],
+   [
+    "at the HR Vendors of the Year 2025.",
+    "di HR Vendors of the Year 2025."
+   ],
+   [
+    "If your team is ready for its next step, let's talk.",
+    "Jika pasukan anda bersedia untuk langkah seterusnya, mari berbincang."
+   ],
+   [
+    "Visit thrivingtalents.com, or WhatsApp us at +60 11-5415 7656.",
+    "Layari thrivingtalents.com, atau WhatsApp kami di +60 11-5415 7656."
+   ]
+  ],
+  "anchors": {
+   "intro": "Inilah Thriving",
+   "what": "Inilah yang",
+   "s1": "Satu:",
+   "s2": "Dua:",
+   "s3": "Tiga:",
+   "s4": "Empat:",
+   "serve": "Bagaimana kami",
+   "conv": "perbincangan",
+   "tailor": "menyesuaikan",
+   "define": "menetapkan",
+   "hrdc": "HRDC",
+   "hands": "Setiap sesi",
+   "sim": "simulasi",
+   "chal": "cabaran berpasukan",
+   "real": "senario",
+   "proof": "Lebih 5,000",
+   "coach": "Lebih 60",
+   "gold": "Anugerah Emas",
+   "cta": "Jika pasukan",
+   "visit": "Layari"
   }
+ },
+ "zh": {
+  "htmlLang": "zh-Hans",
+  "labels": {
+   "s1": [
+    "01",
+    "领导力发展"
+   ],
+   "s2": [
+    "02",
+    "团队建设"
+   ],
+   "s3": [
+    "03",
+    "企业培训"
+   ],
+   "s4": [
+    "04",
+    "销售与业务拓展"
+   ],
+   "hands": [
+    "",
+    "每堂课都注重实操"
+   ]
+  },
+  "whatHead": "我们的服务",
+  "whatRows": [
+   "领导力发展",
+   "团队建设",
+   "企业培训",
+   "销售与业务拓展"
+  ],
+  "chips": [
+   "屡获殊荣的企业培训",
+   "<b>始于</b> 2012",
+   "<b>43+</b> 个国家",
+   "本地企业与财富 500 强"
+  ],
+  "serveHead": "我们如何为您服务",
+  "steps": [
+   "深入沟通",
+   "量身定制课程",
+   "事先明确成功标准",
+   "可申请 HRDC 津贴"
+  ],
+  "handChips": [
+   "商业模拟",
+   "团队挑战",
+   "真实场景演练"
+  ],
+  "cards": [
+   [
+    "5,000+",
+    "培训场次"
+   ],
+   [
+    "60+",
+    "专业导师"
+   ],
+   [
+    "43+",
+    "个国家"
+   ],
+   [
+    "2012",
+    "始于"
+   ]
+  ],
+  "award": [
+   "金奖",
+   "最佳销售培训机构 · HR VENDORS OF THE YEAR 2025"
+  ],
+  "credit": "音乐：“Inspiring Progress”，Soundrider/Dope · CC BY 3.0 · jamendo.com",
+  "caps": [
+   [
+    "When performance stalls, it's rarely a strategy problem.",
+    "当业绩停滞不前，问题很少出在战略上。"
+   ],
+   [
+    "It's a leadership and alignment problem.",
+    "真正的问题在于领导力与团队协同。"
+   ],
+   [
+    "This is Thriving Talents,",
+    "这里是 Thriving Talents，"
+   ],
+   [
+    "an award-winning corporate training company.",
+    "一家屡获殊荣的企业培训公司。"
+   ],
+   [
+    "Since 2012, we've partnered with local enterprises",
+    "自 2012 年起，我们与本地企业"
+   ],
+   [
+    "and Fortune 500 brands across more than 43 countries.",
+    "以及财富 500 强品牌合作，足迹遍及 43 个以上国家。"
+   ],
+   [
+    "Here's what we do.",
+    "我们的服务包括："
+   ],
+   [
+    "One: Leadership development.",
+    "第一：领导力发展。"
+   ],
+   [
+    "We turn high performers into leaders",
+    "我们把表现优秀的员工培养成领导者，"
+   ],
+   [
+    "who think strategically, communicate clearly and lead with confidence.",
+    "让他们具备战略思维、沟通清晰，并自信地带领团队。"
+   ],
+   [
+    "Two: Team building.",
+    "第二：团队建设。"
+   ],
+   [
+    "We design experiences that build trust, accountability and collaboration,",
+    "我们设计的体验能建立信任、责任感与协作精神，"
+   ],
+   [
+    "so your teams don't just work together, they perform together.",
+    "让您的团队不只是一起工作，更能一起创造佳绩。"
+   ],
+   [
+    "Three: Corporate training.",
+    "第三：企业培训。"
+   ],
+   [
+    "We align your people, processes and culture,",
+    "我们协调您的人才、流程与文化，"
+   ],
+   [
+    "so the whole organisation moves with clarity.",
+    "让整个组织方向清晰、步调一致。"
+   ],
+   [
+    "Four: Sales and business development.",
+    "第四：销售与业务拓展。"
+   ],
+   [
+    "We equip your revenue team",
+    "我们为您的销售团队提供方法与工具，"
+   ],
+   [
+    "to build stronger pipelines and close with confidence.",
+    "建立更稳健的销售渠道，并自信地成交。"
+   ],
+   [
+    "How do we serve you?",
+    "我们如何为您服务？"
+   ],
+   [
+    "It starts with a conversation about your challenges and goals.",
+    "一切从了解您的挑战与目标开始。"
+   ],
+   [
+    "Then we tailor every programme to your business,",
+    "接着，我们根据您的业务、"
+   ],
+   [
+    "your culture and your people,",
+    "文化与团队，量身定制每一个课程，"
+   ],
+   [
+    "and we define success before the first session begins.",
+    "并在第一堂课开始前明确成功的标准。"
+   ],
+   [
+    "Our training is HRDC claimable.",
+    "我们的培训可申请 HRDC 津贴。"
+   ],
+   [
+    "Every session is hands-on:",
+    "每一堂课都注重实操："
+   ],
+   [
+    "business simulations, team challenges",
+    "商业模拟、团队挑战，"
+   ],
+   [
+    "and real-world scenarios, so the learning sticks.",
+    "以及真实场景演练，让学习真正落地。"
+   ],
+   [
+    "More than 5,000 training sessions.",
+    "超过 5,000 场培训。"
+   ],
+   [
+    "Over 60 expert coaches.",
+    "超过 60 位专业导师。"
+   ],
+   [
+    "Gold Award for Best Sales Training Provider",
+    "荣获最佳销售培训机构金奖，"
+   ],
+   [
+    "at the HR Vendors of the Year 2025.",
+    "HR Vendors of the Year 2025。"
+   ],
+   [
+    "If your team is ready for its next step, let's talk.",
+    "如果您的团队已准备好迈出下一步，欢迎与我们联系。"
+   ],
+   [
+    "Visit thrivingtalents.com, or WhatsApp us at +60 11-5415 7656.",
+    "请访问 thrivingtalents.com，或 WhatsApp 我们：+60 11-5415 7656。"
+   ]
+  ],
+  "anchors": {
+   "intro": "这里是",
+   "what": "我们的服务包括",
+   "s1": "第一",
+   "s2": "第二",
+   "s3": "第三",
+   "s4": "第四",
+   "serve": "我们如何",
+   "conv": "一切从",
+   "tailor": "量身定制",
+   "define": "明确成功",
+   "hrdc": "HRDC",
+   "hands": "每一堂课",
+   "sim": "商业模拟",
+   "chal": "团队挑战",
+   "real": "真实场景",
+   "proof": "超过5000",
+   "coach": "超过60",
+   "gold": "荣获",
+   "cta": "如果您的",
+   "visit": "请访问"
+  }
+ }
 }

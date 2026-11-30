@@ -19,7 +19,14 @@ const words = JSON.parse(fs.readFileSync(path.join(here, 'media/words.json'), 'u
 const norm = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 const find = (w, from = 0) => { const i = words.findIndex((x, k) => k >= from && norm(x.text) === w); if (i < 0) throw new Error('anchor ' + w); return i; };
 const T = i => words[i].start;
-const voiceEnd = words[words.length - 1].end + 0.35;
+// dubbed versions: timing comes from HeyGen's subtitle cues (media/cues.json in the language folder)
+const cuesPath = path.join(outDir, 'media/cues.json');
+const DUB = !!(I && I.anchors && fs.existsSync(cuesPath));
+const cues = DUB ? JSON.parse(fs.readFileSync(cuesPath, 'utf8')) : null;
+let full = '', map = [];
+if (DUB) cues.forEach(c => { const tx = c.text.replace(/\s+/g, ' ').trim() + ' '; for (let k = 0; k < tx.length; k++) map.push(c.s + (c.e - c.s) * k / tx.length); full += tx; });
+const atPhrase = (ph, from) => { const i = full.indexOf(ph, from); if (i < 0) throw new Error('dub anchor ' + ph); return i; };
+const voiceEnd = (DUB ? cues[cues.length - 1].e : words[words.length - 1].end) + 0.35;
 const HOLD = 3.2;
 const total = +(voiceEnd + HOLD).toFixed(2);
 const f2 = n => (+n).toFixed(2);
@@ -34,7 +41,12 @@ a.define = find('define', a.tailor); a.hrdc = find('hrdc', a.define);
 a.hands = find('every', a.hrdc); a.sim = find('business', a.hands); a.chal = find('team', a.sim); a.real = find('realworld', a.chal);
 a.proof = find('more', a.real); a.coach = find('over', a.proof); a.gold = find('gold', a.coach);
 a.cta = find('if', a.gold); a.visit = find('visit', a.cta);
-const t = k => T(a[k]);
+let t = k => T(a[k]);
+if (DUB) {
+  const A = {}; let pos = 0;
+  for (const [k, ph] of Object.entries(I.anchors)) { pos = atPhrase(ph, pos); A[k] = map[pos]; }
+  t = k => A[k];
+}
 
 // scenes: shot = office camera position, frame = avatar framing, clips = event footage on the panel
 const scenes = [
@@ -78,7 +90,25 @@ words.forEach((w, i) => {
 if (cur.length) groups.push(cur);
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 let caps;
-if (I) {
+if (DUB) {
+  // captions straight from the dubbed subtitle cues, long cues split at punctuation
+  const maxLen = LANG === 'zh' ? 24 : 62;
+  const parts = [];
+  cues.forEach(c => {
+    const tx = c.text.replace(/\s+/g, ' ').trim();
+    if (tx.length <= maxLen) { parts.push({ s: c.s, e: c.e, tx }); return; }
+    const bits = tx.split(/(?<=[，。：；、,.:;?？])\s*/).filter(Boolean);
+    const merged = []; bits.forEach(b => { if (merged.length && (merged[merged.length - 1] + b).length <= maxLen) merged[merged.length - 1] += (LANG === 'zh' ? '' : ' ') + b; else merged.push(b); });
+    let acc = 0; const tot = merged.reduce((n, b) => n + b.length, 0);
+    merged.forEach(b => { const s0 = c.s + (c.e - c.s) * acc / tot; acc += b.length; parts.push({ s: s0, e: c.s + (c.e - c.s) * acc / tot, tx: b }); });
+  });
+  const hi = s => esc(s).replace(/(Thriving Talents|thrivingtalents\.com|HRDC|Fortune 500|\+60 11-5415 7656|\d[\d,]*\+?)/g, '<span class="k">$1</span>');
+  caps = parts.map((g, i) => {
+    const e = Math.min(parts[i + 1] ? parts[i + 1].s : g.e + 0.4, voiceEnd);
+    return `    <div class="cap clip" data-start="${f2(g.s)}" data-duration="${f2(Math.max(0.25, e - g.s))}" data-track-index="50"><div>${hi(g.tx)}</div></div>`;
+  }).join('\n');
+  caps.__n = parts.length;
+} else if (I) {
   // translated captions: one per script clause, timed by the English words of that clause
   let wi = 0; const segs = [];
   I.caps.forEach(([en, tx]) => { const n = en.split(/\s+/).length; segs.push({ s: words[wi].start, last: words[wi + n - 1].end, tx }); wi += n; });
@@ -93,7 +123,7 @@ if (I) {
   const inner = g.map(w => `<span${KEY.test(w.text) ? ' class="k"' : ''}>${esc(w.text)}</span>`).join(' ');
   return `    <div class="cap clip" data-start="${f2(s)}" data-duration="${f2(Math.max(0.25, e - s))}" data-track-index="50"><div>${inner}</div></div>`;
 }).join('\n');
-const capCount = I ? I.caps.length : groups.length;
+const capCount = (caps.match(/class="cap clip"/g) || []).length;
 
 // ---- labels / cards -------------------------------------------------------
 const labels = scenes.filter(sc => sc.label).map(sc =>

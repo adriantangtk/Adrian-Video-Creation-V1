@@ -46,7 +46,7 @@
   .lbl .tx { font-weight:700; letter-spacing:.06em; font-size:34px; line-height:1.15; }
   .cap { position:absolute; left:80px; width:1080px; top:905px; display:flex; justify-content:center; }
   .cap div { background: rgba(10,16,36,.78); padding:12px 22px; border-radius:14px; text-align:center;
-    font-weight:700; font-size:44px; line-height:1.18; letter-spacing:-.01em; box-shadow:0 12px 30px rgba(0,0,0,.3); }
+    font-weight:700; font-size:44px; line-height:1.18; letter-spacing:-.01em; text-wrap:balance; box-shadow:0 12px 30px rgba(0,0,0,.3); }
   .cap .k { color: var(--gold); }
   .chip { position:absolute; padding:14px 24px; background: rgba(15,27,61,.88); border:1.5px solid rgba(242,179,61,.6); border-radius:999px;
     font-weight:700; font-size:28px; letter-spacing:.05em; white-space:nowrap; box-shadow:0 14px 34px rgba(5,8,20,.35); }
@@ -150,10 +150,10 @@
     <div class="step" id="st2" style="left:100px;top:460px"><span class="n">03</span><span class="tx">SUCCESS DEFINED UPFRONT</span></div>
     <div class="step" id="st3" style="left:100px;top:565px"><span class="n">04</span><span class="tx">HRDC CLAIMABLE</span></div>
   </div>
-  <div class="clip" id="handchips" data-start="64.22" data-duration="7.38" data-track-index="47">
-    <div class="chip" id="hc0" style="left:80px;top:810px">BUSINESS SIMULATIONS</div>
-    <div class="chip" id="hc1" style="left:440px;top:810px">TEAM CHALLENGES</div>
-    <div class="chip" id="hc2" style="left:760px;top:810px">REAL-WORLD SCENARIOS</div>
+  <div class="clip" id="handchips" style="position:absolute;left:80px;top:810px;display:flex;gap:16px" data-start="64.22" data-duration="7.38" data-track-index="47">
+    <div class="chip" id="hc0" style="position:relative">BUSINESS SIMULATIONS</div>
+    <div class="chip" id="hc1" style="position:relative">TEAM CHALLENGES</div>
+    <div class="chip" id="hc2" style="position:relative">REAL-WORLD SCENARIOS</div>
   </div>
   <div class="clip" id="stats" data-start="71.60" data-duration="9.66" data-track-index="48">
     <div class="card" id="cd0" style="left:100px;top:170px;width:350px"><div class="big">5,000+</div><div class="sm">TRAINING SESSIONS</div></div>
