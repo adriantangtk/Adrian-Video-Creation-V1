@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-Hans" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  @font-face { font-family: Inter; font-weight: 500; src: url(fonts/inter-latin-500-normal.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 700; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+  @font-face { font-family: NotoSC; font-weight: 700; src: url(fonts/noto-sans-sc-700-subset.woff2) format("woff2"); }
+  @font-face { font-family: Serif; font-weight: 400; src: url(fonts/newsreader-latin-400-normal.woff2) format("woff2"); }
+  @font-face { font-family: Serif; font-weight: 500; src: url(fonts/newsreader-latin-500-normal.woff2) format("woff2"); }
+  :root { --navy:#0F1B3D; --navy2:#16254F; --gold:#F2B33D; --ink:#FFFFFF; --soft:#DCE3F2; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1920px; height:1080px; overflow:hidden; background:#0b1022; }
+  #root { width:100%; height:100%; position:relative; overflow:hidden; font-family:Inter, NotoSC, Arial, sans-serif; color:var(--ink); }
+  /* office camera */
+  #cam { position:absolute; left:0; top:0; width:1672px; height:941px; transform-origin:0 0; will-change:transform; }
+  #cam img { width:1672px; height:941px; display:block; filter: blur(2px) saturate(1.04); }
+  #bgshade { position:absolute; inset:0; background: radial-gradient(ellipse at 50% 40%, rgba(0,0,0,0) 40%, rgba(10,14,30,.35) 100%); }
+  /* footage panel: a glass display standing in the room, behind the presenter */
+  #panelwrap { opacity:0; visibility:hidden; position:absolute; left:80px; top:170px; width:1060px; height:596.25px; perspective:1600px; }
+  #panel { position:absolute; inset:0; border-radius:18px; overflow:hidden; transform: rotateY(8deg); transform-origin:left center;
+    box-shadow: 0 40px 80px rgba(8,10,25,.55), 0 0 0 6px rgba(15,27,61,.92), 0 0 0 7px rgba(242,179,61,.55); background:#0b1022; }
+  #panel video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  #panel .glare { position:absolute; inset:0; background: linear-gradient(115deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 70%, rgba(255,255,255,.07) 100%); pointer-events:none; }
+  #panelglow { opacity:0; visibility:hidden; position:absolute; left:40px; top:200px; width:1140px; height:596.25px; border-radius:50%;
+    background: radial-gradient(ellipse, rgba(255,214,150,.28), rgba(255,214,150,0) 70%); filter: blur(30px); }
+  /* presenter */
+  #av { position:absolute; left:0; top:0; width:1080px; height:1920px; transform-origin: 50% 100%; will-change:transform;
+    filter: drop-shadow(-20px 14px 22px rgba(20,12,4,.42)) brightness(1.02) contrast(1.04) saturate(.97) sepia(.07); }
+  #floor { display:none; position:absolute; width:756px; height:90px; border-radius:50%; background: radial-gradient(ellipse, rgba(20,14,6,.55), rgba(20,14,6,0) 70%); filter: blur(14px); }
+  /* scene light that wraps the presenter into the room */
+  #warm { position:absolute; inset:0; mix-blend-mode: soft-light; background: radial-gradient(ellipse at 78% 20%, rgba(255,196,120,.55), rgba(255,196,120,0) 55%), linear-gradient(180deg, rgba(255,232,200,.10), rgba(30,30,60,.12)); }
+  #rays { position:absolute; inset:-20%; mix-blend-mode: screen; opacity:.22;
+    background: repeating-linear-gradient(104deg, rgba(255,220,170,0) 0px, rgba(255,220,170,.35) 60px, rgba(255,220,170,0) 150px, rgba(255,220,170,0) 260px); filter: blur(18px); }
+  .dust { position:absolute; width:6px; height:6px; border-radius:50%; background: rgba(255,236,200,.85); filter: blur(1.5px); }
+  #vign { position:absolute; inset:0; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(5,8,20,.55) 100%); }
+  #capshade { position:absolute; left:0; right:0; bottom:0; height:360px; background: linear-gradient(180deg, rgba(8,12,28,0), rgba(8,12,28,.62)); }
+  /* type */
+  .serif { font-family: Serif, Georgia, serif; }
+  .lbl { position:absolute; left:80px; top:66px; max-width:1100px; display:flex; align-items:center; gap:18px;
+    padding:16px 26px; background: rgba(15,27,61,.86); border-left:6px solid var(--gold); border-radius:6px; box-shadow:0 18px 40px rgba(5,8,20,.35); }
+  .lbl .n { font-family: Serif, serif; font-style: italic; color: var(--gold); font-size:52px; line-height:1; }
+  .lbl .tx { font-weight:700; letter-spacing:.06em; font-size:34px; line-height:1.15; }
+  .cap { position:absolute; left:80px; width:1080px; top:905px; display:flex; justify-content:center; }
+  .cap div { background: rgba(10,16,36,.78); padding:12px 22px; border-radius:14px; text-align:center;
+    font-weight:700; font-size:44px; line-height:1.18; letter-spacing:-.01em; text-wrap:balance; box-shadow:0 12px 30px rgba(0,0,0,.3); }
+  .cap .k { color: var(--gold); }
+  .chip { position:absolute; padding:14px 24px; background: rgba(15,27,61,.88); border:1.5px solid rgba(242,179,61,.6); border-radius:999px;
+    font-weight:700; font-size:28px; letter-spacing:.05em; white-space:nowrap; box-shadow:0 14px 34px rgba(5,8,20,.35); }
+  .chip b { color: var(--gold); font-weight:700; }
+  .card { position:absolute; background: rgba(15,27,61,.9); border-top:5px solid var(--gold); border-radius:10px; padding:22px 26px;
+    box-shadow:0 24px 50px rgba(5,8,20,.4); }
+  .card .big { font-family: Serif, serif; font-weight:500; color: var(--gold); font-size:84px; line-height:1; }
+  .card .sm { margin-top:10px; font-weight:700; letter-spacing:.08em; font-size:22px; color: var(--soft); }
+  .award { position:absolute; display:flex; align-items:center; gap:22px; padding:22px 30px; border-radius:12px;
+    background: linear-gradient(135deg, #F7C75A, #D99A1E); color:#1a1405; box-shadow:0 24px 50px rgba(5,8,20,.45); }
+  .award .t1 { font-family: Serif, serif; font-weight:500; font-size:40px; line-height:1; }
+  .award .t2 { font-weight:700; font-size:21px; letter-spacing:.06em; margin-top:8px; }
+  .step { position:absolute; display:flex; align-items:center; gap:22px; padding:18px 26px; width:760px; border-radius:10px;
+    background: rgba(15,27,61,.86); border:1.5px solid rgba(255,255,255,.12); box-shadow:0 16px 36px rgba(5,8,20,.35); }
+  .step .n { font-family: Serif, serif; font-style: italic; color: var(--gold); font-size:40px; width:58px; }
+  .step .tx { font-weight:700; letter-spacing:.06em; font-size:28px; }
+  .step.on { background: rgba(242,179,61,.95); color:#1a1405; border-color: rgba(242,179,61,1); }
+  .step.on .n { color:#1a1405; }
+  #what { position:absolute; left:100px; top:190px; }
+  #what .row { font-weight:700; letter-spacing:.06em; font-size:30px; padding:10px 0; border-bottom:1px solid rgba(242,179,61,.5); }
+  #what .row i { font-family: Serif, serif; color: var(--gold); margin-right:16px; font-size:1.25em; }
+  #whathead { font-family: Serif, serif; font-size:56px; margin-bottom:12px; }
+  #endcard { position:absolute; left:110px; top:210px; width:900px; padding:34px 36px; border-radius:18px;
+    background: rgba(15,27,61,.92); box-shadow:0 30px 60px rgba(5,8,20,.5); text-align:center; }
+  #endcard img { width:520px; display:block; margin:0 auto 18px; }
+  #endcard .url { display:inline-block; background: var(--gold); color:#0F1B3D; font-weight:700; font-size:52px; padding:12px 34px; border-radius:999px; }
+  #endcard .wa { margin-top:20px; font-weight:700; font-size:40px; }
+  #endcard .credit { margin-top:18px; font-size:16px; color: rgba(220,227,242,.65); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="94.99" data-fps="30" data-width="1920" data-height="1080">
+  <div id="cam"><img src="img/office.png" alt=""></div>
+  <div id="bgshade"></div>
+  <div id="panelglow"></div>
+  <div id="panelwrap"><div id="panel">
+      <video id="pv1" class="clip pv" src="media/s4.mp4" muted playsinline data-start="17.94" data-duration="3.05" data-track-index="30"></video>
+      <video id="pv2" class="clip pv" src="media/s9.mp4" muted playsinline data-start="20.99" data-duration="2.25" data-track-index="31"></video>
+      <video id="pv3" class="clip pv" src="media/s6.mp4" muted playsinline data-start="23.24" data-duration="2.26" data-track-index="30"></video>
+      <video id="pv4" class="clip pv" src="media/s2.mp4" muted playsinline data-start="25.50" data-duration="3.05" data-track-index="30"></video>
+      <video id="pv5" class="clip pv" src="media/s7.mp4" muted playsinline data-start="28.55" data-duration="4.65" data-track-index="31"></video>
+      <video id="pv6" class="clip pv" src="media/s1.mp4" muted playsinline data-start="33.20" data-duration="1.98" data-track-index="30"></video>
+      <video id="pv7" class="clip pv" src="media/s3.mp4" muted playsinline data-start="35.18" data-duration="3.05" data-track-index="30"></video>
+      <video id="pv8" class="clip pv" src="media/s6.mp4" muted playsinline data-start="38.23" data-duration="4.43" data-track-index="31"></video>
+      <video id="pv9" class="clip pv" src="media/s8.mp4" muted playsinline data-start="42.66" data-duration="3.85" data-track-index="30"></video>
+      <video id="pv10" class="clip pv" src="media/s1.mp4" muted playsinline data-start="46.51" data-duration="2.75" data-track-index="31"></video>
+      <video id="pv11" class="clip pv" src="media/s5.mp4" muted playsinline data-start="49.26" data-duration="0.12" data-track-index="30"></video>
+      <video id="pv12" class="clip pv" src="media/s5.mp4" muted playsinline data-start="64.22" data-duration="3.85" data-track-index="30"></video>
+      <video id="pv13" class="clip pv" src="media/s7.mp4" muted playsinline data-start="68.07" data-duration="3.53" data-track-index="31"></video>
+      <div class="glare"></div>
+  </div></div>
+  <div id="floor"></div>
+  <video id="av" class="clip" src="media/avatar.webm" muted playsinline data-start="0" data-duration="91.49" data-track-index="20"></video>
+  <div id="warm"></div>
+  <div id="rays"></div>
+  <div class="dust" id="d0"></div>
+  <div class="dust" id="d1"></div>
+  <div class="dust" id="d2"></div>
+  <div class="dust" id="d3"></div>
+  <div class="dust" id="d4"></div>
+  <div class="dust" id="d5"></div>
+  <div class="dust" id="d6"></div>
+  <div class="dust" id="d7"></div>
+  <div class="dust" id="d8"></div>
+  <div class="dust" id="d9"></div>
+  <div class="dust" id="d10"></div>
+  <div class="dust" id="d11"></div>
+  <div class="dust" id="d12"></div>
+  <div class="dust" id="d13"></div>
+  <div class="dust" id="d14"></div>
+  <div class="dust" id="d15"></div>
+  <div class="dust" id="d16"></div>
+  <div class="dust" id="d17"></div>
+  <div class="dust" id="d18"></div>
+  <div class="dust" id="d19"></div>
+  <div class="dust" id="d20"></div>
+  <div class="dust" id="d21"></div>
+  <div class="dust" id="d22"></div>
+  <div class="dust" id="d23"></div>
+  <div class="dust" id="d24"></div>
+  <div class="dust" id="d25"></div>
+  <div id="vign"></div>
+  <div id="capshade"></div>
+    <div class="lbl clip" id="lbl-s1" data-start="17.94" data-duration="7.56" data-track-index="40"><span class="n">01</span><span class="tx">领导力发展</span></div>
+    <div class="lbl clip" id="lbl-s2" data-start="25.50" data-duration="9.68" data-track-index="40"><span class="n">02</span><span class="tx">团队建设</span></div>
+    <div class="lbl clip" id="lbl-s3" data-start="35.18" data-duration="7.48" data-track-index="40"><span class="n">03</span><span class="tx">企业培训</span></div>
+    <div class="lbl clip" id="lbl-s4" data-start="42.66" data-duration="6.72" data-track-index="40"><span class="n">04</span><span class="tx">销售与业务拓展</span></div>
+    <div class="lbl clip" id="lbl-hands" data-start="64.22" data-duration="7.38" data-track-index="40"><span class="tx">每堂课都注重实操</span></div>
+  <div id="what" class="clip" data-start="16.62" data-duration="1.32" data-track-index="41">
+    <div id="whathead" class="serif">我们的服务</div>
+    <div class="row"><i>01</i>领导力发展</div><div class="row"><i>02</i>团队建设</div><div class="row"><i>03</i>企业培训</div><div class="row"><i>04</i>销售与业务拓展</div>
+  </div>
+  <div class="chip clip" id="ch1" style="left:100px;top:560px" data-start="6.04" data-duration="10.58" data-track-index="42">屡获殊荣的企业培训</div>
+  <div class="chip clip" id="ch2" style="left:100px;top:650px" data-start="6.04" data-duration="10.58" data-track-index="43"><b>始于</b> 2012</div>
+  <div class="chip clip" id="ch3" style="left:330px;top:650px" data-start="6.04" data-duration="10.58" data-track-index="44"><b>43+</b> 个国家</div>
+  <div class="chip clip" id="ch4" style="left:100px;top:740px" data-start="6.04" data-duration="10.58" data-track-index="45">本地企业与财富 500 强</div>
+  <div class="clip" id="steps" data-start="49.38" data-duration="14.84" data-track-index="46">
+    <div class="lbl" style="position:absolute"><span class="tx">我们如何为您服务</span></div>
+    <div class="step" id="st0" style="left:100px;top:250px"><span class="n">01</span><span class="tx">深入沟通</span></div>
+    <div class="step" id="st1" style="left:100px;top:355px"><span class="n">02</span><span class="tx">量身定制课程</span></div>
+    <div class="step" id="st2" style="left:100px;top:460px"><span class="n">03</span><span class="tx">事先明确成功标准</span></div>
+    <div class="step" id="st3" style="left:100px;top:565px"><span class="n">04</span><span class="tx">可申请 HRDC 津贴</span></div>
+  </div>
+  <div class="clip" id="handchips" style="position:absolute;left:80px;top:810px;display:flex;gap:16px" data-start="64.22" data-duration="7.38" data-track-index="47">
+    <div class="chip" id="hc0" style="position:relative">商业模拟</div>
+    <div class="chip" id="hc1" style="position:relative">团队挑战</div>
+    <div class="chip" id="hc2" style="position:relative">真实场景演练</div>
+  </div>
+  <div class="clip" id="stats" data-start="71.60" data-duration="9.66" data-track-index="48">
+    <div class="card" id="cd0" style="left:100px;top:170px;width:350px"><div class="big">5,000+</div><div class="sm">培训场次</div></div>
+    <div class="card" id="cd1" style="left:480px;top:170px;width:350px"><div class="big">60+</div><div class="sm">专业导师</div></div>
+    <div class="card" id="cd2" style="left:100px;top:410px;width:350px"><div class="big">43+</div><div class="sm">个国家</div></div>
+    <div class="card" id="cd3" style="left:480px;top:410px;width:350px"><div class="sm" style="margin:0 0 8px">始于</div><div class="big">2012</div></div>
+    <div class="award" id="aw" style="left:100px;top:670px;width:900px"><div><div class="t1">金奖</div><div class="t2">最佳销售培训机构 · HR VENDORS OF THE YEAR 2025</div></div></div>
+  </div>
+  <div id="endcard" class="clip" data-start="84.34" data-duration="10.65" data-track-index="49">
+    <img src="img/logo-key.png" alt="Thriving Talents">
+    <div class="url">thrivingtalents.com</div>
+    <div class="wa">WhatsApp +60 11-5415 7656</div>
+    <div class="credit">音乐：“Inspiring Progress”，Soundrider/Dope · CC BY 3.0 · jamendo.com</div>
+  </div>
+    <div class="cap clip" data-start="0.27" data-duration="3.33" data-track-index="50"><div>当业绩停滞不前，问题很少出在战略上。</div></div>
+    <div class="cap clip" data-start="3.60" data-duration="2.44" data-track-index="50"><div>真正的问题在于领导力与团队协同。</div></div>
+    <div class="cap clip" data-start="6.04" data-duration="1.35" data-track-index="50"><div>这里是 <span class="k">Thriving Talents</span>，</div></div>
+    <div class="cap clip" data-start="7.39" data-duration="2.65" data-track-index="50"><div>一家屡获殊荣的企业培训公司。</div></div>
+    <div class="cap clip" data-start="10.04" data-duration="2.44" data-track-index="50"><div>自 <span class="k">2012</span> 年起，我们与本地企业</div></div>
+    <div class="cap clip" data-start="12.48" data-duration="4.14" data-track-index="50"><div>以及财富 <span class="k">500</span> 强品牌合作，足迹遍及 <span class="k">43</span> 个以上国家。</div></div>
+    <div class="cap clip" data-start="16.62" data-duration="1.32" data-track-index="50"><div>我们的服务包括：</div></div>
+    <div class="cap clip" data-start="17.94" data-duration="1.68" data-track-index="50"><div>第一：领导力发展。</div></div>
+    <div class="cap clip" data-start="19.62" data-duration="1.63" data-track-index="50"><div>我们把表现优秀的员工培养成领导者，</div></div>
+    <div class="cap clip" data-start="21.25" data-duration="4.25" data-track-index="50"><div>让他们具备战略思维、沟通清晰，并自信地带领团队。</div></div>
+    <div class="cap clip" data-start="25.50" data-duration="1.68" data-track-index="50"><div>第二：团队建设。</div></div>
+    <div class="cap clip" data-start="27.18" data-duration="4.09" data-track-index="50"><div>我们设计的体验能建立信任、责任感与协作精神，</div></div>
+    <div class="cap clip" data-start="31.27" data-duration="3.91" data-track-index="50"><div>让您的团队不只是一起工作，更能一起创造佳绩。</div></div>
+    <div class="cap clip" data-start="35.18" data-duration="1.68" data-track-index="50"><div>第三：企业培训。</div></div>
+    <div class="cap clip" data-start="36.86" data-duration="2.45" data-track-index="50"><div>我们协调您的人才、流程与文化，</div></div>
+    <div class="cap clip" data-start="39.31" data-duration="3.35" data-track-index="50"><div>让整个组织方向清晰、步调一致。</div></div>
+    <div class="cap clip" data-start="42.66" data-duration="2.48" data-track-index="50"><div>第四：销售与业务拓展。</div></div>
+    <div class="cap clip" data-start="45.14" data-duration="1.25" data-track-index="50"><div>我们为您的销售团队提供方法与工具，</div></div>
+    <div class="cap clip" data-start="46.39" data-duration="2.99" data-track-index="50"><div>建立更稳健的销售渠道，并自信地成交。</div></div>
+    <div class="cap clip" data-start="49.38" data-duration="1.04" data-track-index="50"><div>我们如何为您服务？</div></div>
+    <div class="cap clip" data-start="50.42" data-duration="3.62" data-track-index="50"><div>一切从了解您的挑战与目标开始。</div></div>
+    <div class="cap clip" data-start="54.04" data-duration="2.40" data-track-index="50"><div>接着，我们根据您的业务、</div></div>
+    <div class="cap clip" data-start="56.44" data-duration="1.64" data-track-index="50"><div>文化与团队，量身定制每一个课程，</div></div>
+    <div class="cap clip" data-start="58.08" data-duration="3.52" data-track-index="50"><div>并在第一堂课开始前明确成功的标准。</div></div>
+    <div class="cap clip" data-start="61.60" data-duration="2.62" data-track-index="50"><div>我们的培训可申请 <span class="k">HRDC</span> 津贴。</div></div>
+    <div class="cap clip" data-start="64.22" data-duration="1.60" data-track-index="50"><div>每一堂课都注重实操：</div></div>
+    <div class="cap clip" data-start="65.82" data-duration="2.43" data-track-index="50"><div>商业模拟、团队挑战，</div></div>
+    <div class="cap clip" data-start="68.25" data-duration="3.35" data-track-index="50"><div>以及真实场景演练，让学习真正落地。</div></div>
+    <div class="cap clip" data-start="71.60" data-duration="2.50" data-track-index="50"><div>超过 <span class="k">5,000</span> 场培训。</div></div>
+    <div class="cap clip" data-start="74.10" data-duration="1.54" data-track-index="50"><div>超过 <span class="k">60</span> 位专业导师。</div></div>
+    <div class="cap clip" data-start="75.64" data-duration="2.66" data-track-index="50"><div>荣获最佳销售培训机构金奖，</div></div>
+    <div class="cap clip" data-start="78.30" data-duration="2.96" data-track-index="50"><div>HR Vendors of the Year <span class="k">2025</span>。</div></div>
+    <div class="cap clip" data-start="81.26" data-duration="3.08" data-track-index="50"><div>如果您的团队已准备好迈出下一步，欢迎与我们联系。</div></div>
+    <div class="cap clip" data-start="84.34" data-duration="7.45" data-track-index="50"><div>请访问 <span class="k">thrivingtalents.com</span>，或 WhatsApp 我们：<span class="k">+60 11-5415 7656</span>。</div></div>
+  <audio id="voice" src="media/voice.wav" data-role="voice" data-start="0" data-volume="1"></audio>
+  <audio id="music" src="media/music.wav" data-start="0" data-duration="94.99" data-volume="0.22"></audio>
+  <audio id="fx1" src="sfx/sx-impact-bass-2.wav" data-start="0.05" data-volume="0.55" data-duration="1.6"></audio>
+  <audio id="fx2" src="sfx/sx-whoosh-soft.wav" data-start="5.59" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx3" src="sfx/sx-whoosh-soft.wav" data-start="17.49" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx4" src="sfx/sx-whoosh-soft.wav" data-start="25.05" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx5" src="sfx/sx-whoosh-soft.wav" data-start="34.73" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx6" src="sfx/sx-whoosh-soft.wav" data-start="42.21" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx7" src="sfx/sx-whoosh-soft.wav" data-start="48.93" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx8" src="sfx/sx-whoosh-soft.wav" data-start="63.77" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx9" src="sfx/sx-whoosh-soft.wav" data-start="71.15" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx10" src="sfx/sx-whoosh-soft.wav" data-start="80.81" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx11" src="sfx/sx-whoosh-cinematic.wav" data-start="83.89" data-volume="0.4" data-duration="1"></audio>
+  <audio id="fx12" src="sfx/sx-pop.wav" data-start="6.34" data-volume="0.3" data-duration="0.5"></audio>
+  <audio id="fx13" src="sfx/sx-pop-2.wav" data-start="8.48" data-volume="0.3" data-duration="0.5"></audio>
+  <audio id="fx14" src="sfx/sx-pop-3.wav" data-start="10.63" data-volume="0.3" data-duration="0.5"></audio>
+  <audio id="fx15" src="sfx/sx-pop-4.wav" data-start="12.78" data-volume="0.3" data-duration="0.5"></audio>
+  <audio id="fx16" src="sfx/sx-pop.wav" data-start="51.24" data-volume="0.32" data-duration="0.5"></audio>
+  <audio id="fx17" src="sfx/sx-pop-2.wav" data-start="54.40" data-volume="0.32" data-duration="0.5"></audio>
+  <audio id="fx18" src="sfx/sx-pop-3.wav" data-start="58.44" data-volume="0.32" data-duration="0.5"></audio>
+  <audio id="fx19" src="sfx/sx-pop-4.wav" data-start="62.78" data-volume="0.32" data-duration="0.5"></audio>
+  <audio id="fx20" src="sfx/sx-pop.wav" data-start="65.82" data-volume="0.28" data-duration="0.5"></audio>
+  <audio id="fx21" src="sfx/sx-pop-2.wav" data-start="67.19" data-volume="0.28" data-duration="0.5"></audio>
+  <audio id="fx22" src="sfx/sx-pop-3.wav" data-start="68.45" data-volume="0.28" data-duration="0.5"></audio>
+  <audio id="fx23" src="sfx/sx-click-soft.wav" data-start="71.60" data-volume="0.35" data-duration="0.4"></audio>
+  <audio id="fx24" src="sfx/sx-click-soft.wav" data-start="74.10" data-volume="0.35" data-duration="0.4"></audio>
+  <audio id="fx25" src="sfx/sx-click-soft.wav" data-start="75.10" data-volume="0.35" data-duration="0.4"></audio>
+  <audio id="fx26" src="sfx/sx-click-soft.wav" data-start="75.70" data-volume="0.35" data-duration="0.4"></audio>
+  <audio id="fx27" src="sfx/sx-impact-bass-2.wav" data-start="75.28" data-volume="0.4" data-duration="1.4"></audio>
+  <audio id="fx28" src="sfx/sx-sparkle.wav" data-start="75.74" data-volume="0.35" data-duration="1.5"></audio>
+  <audio id="fx29" src="sfx/sx-chime.wav" data-start="84.64" data-volume="0.35" data-duration="2"></audio>
+</div>
+<script>
+  const SC = [{"id":"hook","s":0,"e":6.04,"shot":"logo","frame":"close"},{"id":"intro","s":6.04,"e":17.94,"shot":"lobby","frame":"med"},{"id":"s1","s":17.94,"e":25.5,"shot":"glass","frame":"svc"},{"id":"s2","s":25.5,"e":35.18,"shot":"glass2","frame":"svc"},{"id":"s3","s":35.18,"e":42.66,"shot":"glass","frame":"svc"},{"id":"s4","s":42.66,"e":49.38,"shot":"glass2","frame":"svc"},{"id":"serve","s":49.38,"e":64.22,"shot":"navy","frame":"svc"},{"id":"hands","s":64.22,"e":71.6,"shot":"glass","frame":"svc"},{"id":"proof","s":71.6,"e":81.26,"shot":"lobby","frame":"low"},{"id":"cta","s":81.26,"e":84.34,"shot":"logo","frame":"close"},{"id":"end","s":84.34,"e":94.99,"shot":"logo","frame":"low"}];
+  const SHOTS = {"logo":{"cx":760,"cy":450,"z":1.3,"dx":10},"lobby":{"cx":860,"cy":450,"z":1.3,"dx":14},"glass":{"cx":1000,"cy":450,"z":1.5,"dx":14},"glass2":{"cx":900,"cy":450,"z":1.45,"dx":-14},"navy":{"cx":1030,"cy":450,"z":1.5,"dx":-10}};
+  const FR = {"close":{"x":860,"y":-592,"scale":0.8},"med":{"x":910,"y":-826,"scale":0.62},"svc":{"x":1020,"y":-806,"scale":0.6},"low":{"x":1020,"y":-806,"scale":0.6}};
+  const W = 1920, H = 1080;
+  const camXY = s => ({ x: W / 2 - s.cx * s.z, y: H / 2 - s.cy * s.z, scale: s.z });
+  const tl = gsap.timeline({ paused: true });
+  // camera + presenter: move between office positions, slow push-in while holding
+  SC.forEach((sc, i) => {
+    const sh = SHOTS[sc.shot], fr = FR[sc.frame];
+    const mv = i === 0 ? 0 : 0.85;
+    if (i === 0) { tl.set("#cam", camXY(sh), 0); tl.set("#av", fr, 0); }
+    else { tl.to("#cam", { ...camXY(sh), duration: mv, ease: "power2.inOut" }, sc.s - 0.35);
+           tl.to("#av", { ...fr, duration: mv, ease: "power2.inOut" }, sc.s - 0.35); }
+    const hold = Math.max(0.5, sc.e - sc.s - mv);
+    const z = sh.z * 1.035;
+    tl.to("#cam", { ...camXY({ cx: sh.cx + (sh.dx || 12), cy: sh.cy, z }), duration: hold, ease: "none" }, sc.s - 0.35 + mv);
+  });
+  // floor shadow follows the presenter's feet line
+  tl.eventCallback("onUpdate", null);
+  const syncFloor = () => {
+    const av = document.getElementById("av"), f = document.getElementById("floor");
+    const sx = gsap.getProperty(av, "scaleX"), x = gsap.getProperty(av, "x"), y = gsap.getProperty(av, "y");
+    f.style.left = (x + 1080 * 0.15 + 1080 * 0.35 * (1 - sx)) + "px";
+    f.style.top = (y + 1920 - 60) + "px";
+    f.style.transform = "scale(" + sx + ")";
+  };
+  tl.eventCallback("onUpdate", syncFloor);
+  // footage panel in / out per service scene
+  const svc = SC.filter(s => ["s1","s2","s3","s4","hands"].includes(s.id));
+  svc.forEach((sc, i) => {
+    const prev = svc[i - 1], next = svc[i + 1];
+    if (!prev || Math.abs(prev.e - sc.s) > 0.1) {
+      tl.fromTo("#panelwrap", { autoAlpha: 0, y: 40, scale: .94 }, { autoAlpha: 1, y: 0, scale: 1, duration: .6, ease: "power3.out" }, sc.s - 0.1);
+      tl.to("#panelglow", { autoAlpha: 1, duration: .6 }, sc.s - 0.1);
+    }
+    if (!next || Math.abs(next.s - sc.e) > 0.1) {
+      tl.to("#panelwrap", { autoAlpha: 0, y: 30, scale: .96, duration: .4, ease: "power2.in" }, sc.e - 0.4);
+      tl.to("#panelglow", { autoAlpha: 0, duration: .4 }, sc.e - 0.4);
+    }
+  });
+  document.querySelectorAll("#panel video").forEach(v => tl.fromTo(v, { opacity: 0 }, { opacity: 1, duration: .25 }, +v.dataset.start));
+  // labels, captions, chips
+  document.querySelectorAll(".lbl.clip").forEach(el => tl.fromTo(el, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: .45, ease: "power3.out" }, +el.dataset.start + .1));
+  document.querySelectorAll(".cap").forEach(el => tl.fromTo(el.firstChild, { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: .16, ease: "power2.out" }, +el.dataset.start));
+  ["#ch1","#ch2","#ch3","#ch4"].forEach((s, i) => tl.fromTo(s, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .4, ease: "back.out(1.6)" }, 6.04 + 0.3 + i * 2.15));
+  tl.fromTo("#whathead", { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: .35 }, 16.62);
+  tl.fromTo("#what .row", { autoAlpha: 0, x: -30 }, { autoAlpha: 1, x: 0, duration: .3, stagger: .12 }, 16.82);
+  tl.fromTo("#steps .lbl", { autoAlpha: 0, x: -30 }, { autoAlpha: 1, x: 0, duration: .4 }, 49.48);
+  const stepT = [51.24, 54.40, 58.44, 62.78];
+  stepT.forEach((st, i) => {
+    tl.fromTo("#st" + i, { autoAlpha: 0, x: -40 }, { autoAlpha: 1, x: 0, duration: .4, ease: "power3.out" }, Math.max(49.68, st - 0.5) );
+    tl.call(() => {}, null, st);
+    tl.set("#st" + i, { className: "step on" }, st);
+    if (i > 0) tl.set("#st" + (i - 1), { className: "step" }, st);
+  });
+  [65.82, 67.19, 68.45].forEach((st, i) => tl.fromTo("#hc" + i, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: .4, ease: "back.out(1.6)" }, st));
+  const cardT = [71.60, 74.10, 75.10, 75.70];
+  cardT.forEach((st, i) => tl.fromTo("#cd" + i, { autoAlpha: 0, y: 30, scale: .9 }, { autoAlpha: 1, y: 0, scale: 1, duration: .45, ease: "back.out(1.5)" }, st));
+  tl.fromTo("#aw", { autoAlpha: 0, y: 30, scale: .9 }, { autoAlpha: 1, y: 0, scale: 1, duration: .5, ease: "back.out(1.5)" }, 75.64);
+  tl.fromTo("#endcard", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .6, ease: "power3.out" }, 84.34);
+  // atmosphere: drifting dust in the sun, breathing light
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 26; i++) {
+    const x0 = rnd() * W, y0 = rnd() * H, sz = 3 + rnd() * 6;
+    tl.set("#d" + i, { x: x0, y: y0, width: sz, height: sz, opacity: .15 + rnd() * .45 }, 0);
+    tl.to("#d" + i, { x: x0 + (rnd() - .3) * 260, y: y0 - 120 - rnd() * 260, duration: 94.99, ease: "none" }, 0);
+  }
+  tl.fromTo("#rays", { x: -60 }, { x: 60, duration: 94.99, ease: "sine.inOut" }, 0);
+  tl.fromTo("#rays", { opacity: .16 }, { opacity: .28, immediateRender: false, duration: 6, yoyo: true, repeat: 15, ease: "sine.inOut" }, 0);
+  tl.to("#av", { opacity: 0, duration: .3 }, 91.49);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+  syncFloor();
+</script>
+</body>
+</html>

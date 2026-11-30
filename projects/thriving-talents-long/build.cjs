@@ -9,7 +9,10 @@ const L = process.argv[2] === 'h' ? 'h' : 'v';
 const V = L === 'v';
 const W = V ? 1080 : 1920, H = V ? 1920 : 1080;
 const here = __dirname;
-const outDir = V ? here : path.join(here, '..', 'thriving-talents-long-16x9');
+const LANG = process.argv[3] || 'en';
+const I = LANG === 'en' ? null : JSON.parse(fs.readFileSync(path.join(here, 'i18n.json'), 'utf8'))[LANG];
+const outDir = V ? here : path.join(here, '..', 'thriving-talents-long-16x9' + (LANG === 'en' ? '' : '-' + LANG));
+const tr = (k, en) => (I && I[k] !== undefined ? I[k] : en);
 const cfg = JSON.parse(fs.readFileSync(path.join(here, 'layout.json'), 'utf8'))[L];
 
 const words = JSON.parse(fs.readFileSync(path.join(here, 'media/words.json'), 'utf8'));
@@ -48,6 +51,8 @@ const scenes = [
   { id: 'end', s: t('visit'), e: total, shot: 'logo', frame: 'low' },
 ];
 
+if (I) scenes.forEach(x => { if (x.label && I.labels[x.id]) x.label = I.labels[x.id]; });
+
 // ---- clip instances on the footage panel ---------------------------------
 const clipLen = { s1: 2.8, s2: 3.1, s3: 3.1, s4: 3.1, s5: 3.9, s6: 6.3, s7: 4.7, s8: 3.9, s9: 2.3 };
 let vids = '';
@@ -56,7 +61,7 @@ scenes.filter(sc => sc.clips).forEach(sc => {
   while (cur < sc.e - 0.05) {
     const c = sc.clips[k % sc.clips.length];
     const d = Math.min(clipLen[c] - 0.05, sc.e - cur);
-    vids += `      <video class="clip pv" src="media/${c}.mp4" muted playsinline data-start="${f2(cur)}" data-duration="${f2(d)}" data-track-index="${30 + (k % 2)}"></video>\n`;
+    vids += `      <video id="pv${vids.split('<video').length}" class="clip pv" src="media/${c}.mp4" muted playsinline data-start="${f2(cur)}" data-duration="${f2(d)}" data-track-index="${30 + (k % 2)}"></video>\n`;
     cur += d; k++;
   }
 });
@@ -72,21 +77,34 @@ words.forEach((w, i) => {
 });
 if (cur.length) groups.push(cur);
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const caps = groups.map((g, i) => {
+let caps;
+if (I) {
+  // translated captions: one per script clause, timed by the English words of that clause
+  let wi = 0; const segs = [];
+  I.caps.forEach(([en, tx]) => { const n = en.split(/\s+/).length; segs.push({ s: words[wi].start, last: words[wi + n - 1].end, tx }); wi += n; });
+  if (wi !== words.length) throw new Error(`caption clauses cover ${wi} of ${words.length} words`);
+  const hi = s => esc(s).replace(/(Thriving Talents|thrivingtalents\.com|HRDC|Fortune 500|\+60 11-5415 7656|\d[\d,]*\+?)/g, '<span class="k">$1</span>');
+  caps = segs.map((g, i) => {
+    const e = Math.min(segs[i + 1] ? segs[i + 1].s : g.last + 0.4, voiceEnd);
+    return `    <div class="cap clip" data-start="${f2(g.s)}" data-duration="${f2(Math.max(0.25, e - g.s))}" data-track-index="50"><div>${hi(g.tx)}</div></div>`;
+  }).join('\n');
+} else caps = groups.map((g, i) => {
   const s = g[0].start, e = Math.min(groups[i + 1] ? groups[i + 1][0].start : g[g.length - 1].end + 0.4, voiceEnd);
   const inner = g.map(w => `<span${KEY.test(w.text) ? ' class="k"' : ''}>${esc(w.text)}</span>`).join(' ');
   return `    <div class="cap clip" data-start="${f2(s)}" data-duration="${f2(Math.max(0.25, e - s))}" data-track-index="50"><div>${inner}</div></div>`;
 }).join('\n');
+const capCount = I ? I.caps.length : groups.length;
 
 // ---- labels / cards -------------------------------------------------------
 const labels = scenes.filter(sc => sc.label).map(sc =>
   `    <div class="lbl clip" id="lbl-${sc.id}" data-start="${f2(sc.s)}" data-duration="${f2(sc.e - sc.s)}" data-track-index="40">${sc.label[0] ? `<span class="n">${sc.label[0]}</span>` : ''}<span class="tx">${esc(sc.label[1])}</span></div>`).join('\n');
 
 const sc = id => scenes.find(x => x.id === id);
+const CH = ['AWARD-WINNING CORPORATE TRAINING', '<b>SINCE</b> 2012', '<b>43+</b> COUNTRIES', 'LOCAL ENTERPRISES &amp; FORTUNE 500'];
 const intro = sc('intro'), serve = sc('serve'), proof = sc('proof'), hands = sc('hands'), end = sc('end'), what = { s: t('what'), e: t('s1') };
 
 const html = `<!doctype html>
-<html lang="en" data-resolution="${V ? 'portrait' : 'landscape'}">
+<html lang="${I ? I.htmlLang : 'en'}" data-resolution="${V ? 'portrait' : 'landscape'}">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=${W}, height=${H}" />
@@ -95,23 +113,24 @@ const html = `<!doctype html>
   @font-face { font-family: Inter; font-weight: 500; src: url(fonts/inter-latin-500-normal.woff2) format("woff2"); }
   @font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
   @font-face { font-family: Inter; font-weight: 700; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+  ${LANG === 'zh' ? '@font-face { font-family: NotoSC; font-weight: 700; src: url(fonts/noto-sans-sc-700-subset.woff2) format("woff2"); }' : ''}
   @font-face { font-family: Serif; font-weight: 400; src: url(fonts/newsreader-latin-400-normal.woff2) format("woff2"); }
   @font-face { font-family: Serif; font-weight: 500; src: url(fonts/newsreader-latin-500-normal.woff2) format("woff2"); }
   :root { --navy:#0F1B3D; --navy2:#16254F; --gold:#F2B33D; --ink:#FFFFFF; --soft:#DCE3F2; }
   * { margin:0; padding:0; box-sizing:border-box; }
   html, body { width:${W}px; height:${H}px; overflow:hidden; background:#0b1022; }
-  #root { width:100%; height:100%; position:relative; overflow:hidden; font-family:Inter, Arial, sans-serif; color:var(--ink); }
+  #root { width:100%; height:100%; position:relative; overflow:hidden; font-family:${LANG === "zh" ? "Inter, NotoSC" : "Inter"}, Arial, sans-serif; color:var(--ink); }
   /* office camera */
   #cam { position:absolute; left:0; top:0; width:1672px; height:941px; transform-origin:0 0; will-change:transform; }
   #cam img { width:1672px; height:941px; display:block; filter: blur(${cfg.bgBlur}px) saturate(1.04); }
   #bgshade { position:absolute; inset:0; background: radial-gradient(ellipse at 50% 40%, rgba(0,0,0,0) 40%, rgba(10,14,30,.35) 100%); }
   /* footage panel: a glass display standing in the room, behind the presenter */
-  #panelwrap { position:absolute; left:${cfg.panel.x}px; top:${cfg.panel.y}px; width:${cfg.panel.w}px; height:${cfg.panel.w * 9 / 16}px; perspective:1600px; }
+  #panelwrap { opacity:0; visibility:hidden; position:absolute; left:${cfg.panel.x}px; top:${cfg.panel.y}px; width:${cfg.panel.w}px; height:${cfg.panel.w * 9 / 16}px; perspective:1600px; }
   #panel { position:absolute; inset:0; border-radius:18px; overflow:hidden; transform: rotateY(${cfg.panel.ry}deg); transform-origin:${cfg.panel.ry > 0 ? 'left' : 'right'} center;
     box-shadow: 0 40px 80px rgba(8,10,25,.55), 0 0 0 6px rgba(15,27,61,.92), 0 0 0 7px rgba(242,179,61,.55); background:#0b1022; }
   #panel video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
   #panel .glare { position:absolute; inset:0; background: linear-gradient(115deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 70%, rgba(255,255,255,.07) 100%); pointer-events:none; }
-  #panelglow { position:absolute; left:${cfg.panel.x - 40}px; top:${cfg.panel.y + 30}px; width:${cfg.panel.w + 80}px; height:${cfg.panel.w * 9 / 16}px; border-radius:50%;
+  #panelglow { opacity:0; visibility:hidden; position:absolute; left:${cfg.panel.x - 40}px; top:${cfg.panel.y + 30}px; width:${cfg.panel.w + 80}px; height:${cfg.panel.w * 9 / 16}px; border-radius:50%;
     background: radial-gradient(ellipse, rgba(255,214,150,.28), rgba(255,214,150,0) 70%); filter: blur(30px); }
   /* presenter */
   #av { position:absolute; left:0; top:0; width:${cfg.av.w}px; height:${cfg.av.h}px; transform-origin: 50% 100%; will-change:transform;
@@ -132,7 +151,7 @@ const html = `<!doctype html>
   .lbl .tx { font-weight:700; letter-spacing:.06em; font-size:${V ? 36 : 34}px; line-height:1.15; }
   .cap { position:absolute; left:${cfg.cap.x}px; width:${cfg.cap.w}px; top:${cfg.cap.y}px; display:flex; justify-content:center; }
   .cap div { background: rgba(10,16,36,.78); padding:${V ? '14px 24px' : '12px 22px'}; border-radius:14px; text-align:center;
-    font-weight:700; font-size:${V ? 54 : 44}px; line-height:1.18; letter-spacing:-.01em; box-shadow:0 12px 30px rgba(0,0,0,.3); }
+    font-weight:700; font-size:${V ? 54 : 44}px; line-height:1.18; letter-spacing:-.01em; text-wrap:balance; box-shadow:0 12px 30px rgba(0,0,0,.3); }
   .cap .k { color: var(--gold); }
   .chip { position:absolute; padding:14px 24px; background: rgba(15,27,61,.88); border:1.5px solid rgba(242,179,61,.6); border-radius:999px;
     font-weight:700; font-size:${V ? 32 : 28}px; letter-spacing:.05em; white-space:nowrap; box-shadow:0 14px 34px rgba(5,8,20,.35); }
@@ -180,33 +199,32 @@ ${Array.from({ length: 26 }, (_, i) => `  <div class="dust" id="d${i}"></div>`).
   <div id="capshade"></div>
 ${labels}
   <div id="what" class="clip" data-start="${f2(what.s)}" data-duration="${f2(what.e - what.s)}" data-track-index="41">
-    <div id="whathead" class="serif">Here's what we do</div>
-    <div class="row"><i>01</i>LEADERSHIP DEVELOPMENT</div><div class="row"><i>02</i>TEAM BUILDING</div>
-    <div class="row"><i>03</i>CORPORATE TRAINING</div><div class="row"><i>04</i>SALES &amp; BUSINESS DEVELOPMENT</div>
+    <div id="whathead" class="serif">${esc(tr('whatHead', "Here's what we do"))}</div>
+    ${tr('whatRows', ['LEADERSHIP DEVELOPMENT', 'TEAM BUILDING', 'CORPORATE TRAINING', 'SALES & BUSINESS DEVELOPMENT']).map((r, i) => `<div class="row"><i>0${i + 1}</i>${esc(r)}</div>`).join('')}
   </div>
-  <div class="chip clip" id="ch1" style="left:${cfg.chips[0][0]}px;top:${cfg.chips[0][1]}px" data-start="${f2(intro.s)}" data-duration="${f2(t('what') - intro.s)}" data-track-index="42">AWARD-WINNING CORPORATE TRAINING</div>
-  <div class="chip clip" id="ch2" style="left:${cfg.chips[1][0]}px;top:${cfg.chips[1][1]}px" data-start="${f2(intro.s)}" data-duration="${f2(t('what') - intro.s)}" data-track-index="43"><b>SINCE</b> 2012</div>
-  <div class="chip clip" id="ch3" style="left:${cfg.chips[2][0]}px;top:${cfg.chips[2][1]}px" data-start="${f2(intro.s)}" data-duration="${f2(t('what') - intro.s)}" data-track-index="44"><b>43+</b> COUNTRIES</div>
-  <div class="chip clip" id="ch4" style="left:${cfg.chips[3][0]}px;top:${cfg.chips[3][1]}px" data-start="${f2(intro.s)}" data-duration="${f2(t('what') - intro.s)}" data-track-index="45">LOCAL ENTERPRISES &amp; FORTUNE 500</div>
+  <div class="chip clip" id="ch1" style="left:${cfg.chips[0][0]}px;top:${cfg.chips[0][1]}px" data-start="${f2(intro.s)}" data-duration="${f2(t('what') - intro.s)}" data-track-index="42">${tr('chips', CH)[0]}</div>
+  <div class="chip clip" id="ch2" style="left:${cfg.chips[1][0]}px;top:${cfg.chips[1][1]}px" data-start="${f2(intro.s)}" data-duration="${f2(t('what') - intro.s)}" data-track-index="43">${tr('chips', CH)[1]}</div>
+  <div class="chip clip" id="ch3" style="left:${cfg.chips[2][0]}px;top:${cfg.chips[2][1]}px" data-start="${f2(intro.s)}" data-duration="${f2(t('what') - intro.s)}" data-track-index="44">${tr('chips', CH)[2]}</div>
+  <div class="chip clip" id="ch4" style="left:${cfg.chips[3][0]}px;top:${cfg.chips[3][1]}px" data-start="${f2(intro.s)}" data-duration="${f2(t('what') - intro.s)}" data-track-index="45">${tr('chips', CH)[3]}</div>
   <div class="clip" id="steps" data-start="${f2(serve.s)}" data-duration="${f2(serve.e - serve.s)}" data-track-index="46">
-    <div class="lbl" style="position:absolute"><span class="tx">HOW WE SERVE YOU</span></div>
-${['CONVERSATION', 'TAILORED PROGRAMME', 'SUCCESS DEFINED UPFRONT', 'HRDC CLAIMABLE'].map((s, i) =>
+    <div class="lbl" style="position:absolute"><span class="tx">${esc(tr('serveHead', 'HOW WE SERVE YOU'))}</span></div>
+${tr('steps', ['CONVERSATION', 'TAILORED PROGRAMME', 'SUCCESS DEFINED UPFRONT', 'HRDC CLAIMABLE']).map((s, i) =>
     `    <div class="step" id="st${i}" style="left:${cfg.steps.x}px;top:${cfg.steps.y + i * cfg.steps.gap}px"><span class="n">0${i + 1}</span><span class="tx">${s}</span></div>`).join('\n')}
   </div>
-  <div class="clip" id="handchips" data-start="${f2(hands.s)}" data-duration="${f2(hands.e - hands.s)}" data-track-index="47">
-${['BUSINESS SIMULATIONS', 'TEAM CHALLENGES', 'REAL-WORLD SCENARIOS'].map((s, i) =>
-    `    <div class="chip" id="hc${i}" style="left:${cfg.hchips[i][0]}px;top:${cfg.hchips[i][1]}px">${s}</div>`).join('\n')}
+  <div class="clip" id="handchips" ${V ? '' : `style="position:absolute;left:${cfg.hchips[0][0]}px;top:${cfg.hchips[0][1]}px;display:flex;gap:16px"`} data-start="${f2(hands.s)}" data-duration="${f2(hands.e - hands.s)}" data-track-index="47">
+${tr('handChips', ['BUSINESS SIMULATIONS', 'TEAM CHALLENGES', 'REAL-WORLD SCENARIOS']).map((s, i) =>
+    `    <div class="chip" id="hc${i}" style="${V ? `left:${cfg.hchips[i][0]}px;top:${cfg.hchips[i][1]}px` : 'position:relative'}">${s}</div>`).join('\n')}
   </div>
   <div class="clip" id="stats" data-start="${f2(proof.s)}" data-duration="${f2(proof.e - proof.s)}" data-track-index="48">
-${[['5,000+', 'TRAINING SESSIONS'], ['60+', 'EXPERT COACHES'], ['43+', 'COUNTRIES'], ['2012', 'SINCE']].map(([b, s], i) =>
-    `    <div class="card" id="cd${i}" style="left:${cfg.cards.x + (i % 2) * cfg.cards.dx}px;top:${cfg.cards.y + Math.floor(i / 2) * cfg.cards.dy}px;width:${cfg.cards.w}px">${i === 3 ? `<div class="sm" style="margin:0 0 8px">SINCE</div><div class="big">2012</div>` : `<div class="big">${b}</div><div class="sm">${s}</div>`}</div>`).join('\n')}
-    <div class="award" id="aw" style="left:${cfg.award.x}px;top:${cfg.award.y}px;width:${cfg.award.w}px"><div><div class="t1">Gold Award</div><div class="t2">BEST SALES TRAINING PROVIDER · HR VENDORS OF THE YEAR 2025</div></div></div>
+${tr('cards', [['5,000+', 'TRAINING SESSIONS'], ['60+', 'EXPERT COACHES'], ['43+', 'COUNTRIES'], ['2012', 'SINCE']]).map(([b, s], i) =>
+    `    <div class="card" id="cd${i}" style="left:${cfg.cards.x + (i % 2) * cfg.cards.dx}px;top:${cfg.cards.y + Math.floor(i / 2) * cfg.cards.dy}px;width:${cfg.cards.w}px">${i === 3 ? `<div class="sm" style="margin:0 0 8px">${s}</div><div class="big">${b}</div>` : `<div class="big">${b}</div><div class="sm">${s}</div>`}</div>`).join('\n')}
+    <div class="award" id="aw" style="left:${cfg.award.x}px;top:${cfg.award.y}px;width:${cfg.award.w}px"><div><div class="t1">${tr('award', ['Gold Award'])[0]}</div><div class="t2">${tr('award', [0, 'BEST SALES TRAINING PROVIDER · HR VENDORS OF THE YEAR 2025'])[1]}</div></div></div>
   </div>
   <div id="endcard" class="clip" data-start="${f2(end.s)}" data-duration="${f2(end.e - end.s)}" data-track-index="49">
     <img src="img/logo-key.png" alt="Thriving Talents">
     <div class="url">thrivingtalents.com</div>
     <div class="wa">WhatsApp +60 11-5415 7656</div>
-    <div class="credit">Music: “Inspiring Progress” by Soundrider/Dope · CC BY 3.0 · jamendo.com</div>
+    <div class="credit">${tr('credit', 'Music: “Inspiring Progress” by Soundrider/Dope · CC BY 3.0 · jamendo.com')}</div>
   </div>
 ${caps}
   <audio id="voice" src="media/voice.wav" data-role="voice" data-start="0" data-volume="1"></audio>
@@ -243,7 +261,6 @@ SFX_HERE
   tl.eventCallback("onUpdate", syncFloor);
   // footage panel in / out per service scene
   const svc = SC.filter(s => ["s1","s2","s3","s4","hands"].includes(s.id));
-  tl.set("#panelwrap,#panelglow", { autoAlpha: 0 }, 0);
   svc.forEach((sc, i) => {
     const prev = svc[i - 1], next = svc[i + 1];
     if (!prev || Math.abs(prev.e - sc.s) > 0.1) {
@@ -257,9 +274,9 @@ SFX_HERE
   });
   document.querySelectorAll("#panel video").forEach(v => tl.fromTo(v, { opacity: 0 }, { opacity: 1, duration: .25 }, +v.dataset.start));
   // labels, captions, chips
-  document.querySelectorAll(".lbl.clip").forEach(el => tl.fromTo(el, { autoAlpha: 0, x: -40 }, { autoAlpha: 1, x: 0, duration: .45, ease: "power3.out" }, +el.dataset.start + .1));
+  document.querySelectorAll(".lbl.clip").forEach(el => tl.fromTo(el, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: .45, ease: "power3.out" }, +el.dataset.start + .1));
   document.querySelectorAll(".cap").forEach(el => tl.fromTo(el.firstChild, { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: .16, ease: "power2.out" }, +el.dataset.start));
-  ["#ch1","#ch2","#ch3","#ch4"].forEach((s, i) => tl.fromTo(s, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: .4, ease: "back.out(1.6)" }, ${f2(intro.s)} + 0.3 + i * ${f2(Math.max(0.5, (t('what') - intro.s - 2) / 4))}));
+  ["#ch1","#ch2","#ch3","#ch4"].forEach((s, i) => tl.fromTo(s, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .4, ease: "back.out(1.6)" }, ${f2(intro.s)} + 0.3 + i * ${f2(Math.max(0.5, (t('what') - intro.s - 2) / 4))}));
   tl.fromTo("#whathead", { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: .35 }, ${f2(what.s)});
   tl.fromTo("#what .row", { autoAlpha: 0, x: -30 }, { autoAlpha: 1, x: 0, duration: .3, stagger: .12 }, ${f2(what.s + 0.2)});
   tl.fromTo("#steps .lbl", { autoAlpha: 0, x: -30 }, { autoAlpha: 1, x: 0, duration: .4 }, ${f2(serve.s + 0.1)});
@@ -274,7 +291,7 @@ SFX_HERE
   const cardT = [${f2(t('proof'))}, ${f2(t('coach'))}, ${f2(t('coach') + 1.0)}, ${f2(t('coach') + 1.6)}];
   cardT.forEach((st, i) => tl.fromTo("#cd" + i, { autoAlpha: 0, y: 30, scale: .9 }, { autoAlpha: 1, y: 0, scale: 1, duration: .45, ease: "back.out(1.5)" }, st));
   tl.fromTo("#aw", { autoAlpha: 0, y: 30, scale: .9 }, { autoAlpha: 1, y: 0, scale: 1, duration: .5, ease: "back.out(1.5)" }, ${f2(t('gold'))});
-  tl.fromTo("#endcard", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: .6, ease: "power3.out" }, ${f2(end.s)});
+  tl.fromTo("#endcard", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .6, ease: "power3.out" }, ${f2(end.s)});
   // atmosphere: drifting dust in the sun, breathing light
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   for (let i = 0; i < 26; i++) {
@@ -283,7 +300,7 @@ SFX_HERE
     tl.to("#d" + i, { x: x0 + (rnd() - .3) * 260, y: y0 - 120 - rnd() * 260, duration: ${total}, ease: "none" }, 0);
   }
   tl.fromTo("#rays", { x: -60 }, { x: 60, duration: ${total}, ease: "sine.inOut" }, 0);
-  tl.fromTo("#rays", { opacity: .16 }, { opacity: .28, duration: 6, yoyo: true, repeat: ${Math.floor(total / 6)}, ease: "sine.inOut" }, 0);
+  tl.fromTo("#rays", { opacity: .16 }, { opacity: .28, immediateRender: false, duration: 6, yoyo: true, repeat: ${Math.floor(total / 6)}, ease: "sine.inOut" }, 0);
   tl.to("#av", { opacity: 0, duration: .3 }, ${f2(voiceEnd - 0.3)});
   window.__timelines = window.__timelines || {};
   window.__timelines["main"] = tl;
@@ -296,7 +313,7 @@ SFX_HERE
 
 // sound design: one list
 const sfx = [];
-const add = (f, at, v, d) => sfx.push(`  <audio src="sfx/${f}" data-start="${f2(Math.max(0, at))}" data-volume="${v}" data-duration="${d}"></audio>`);
+const add = (f, at, v, d) => sfx.push(`  <audio id="fx${sfx.length + 1}" src="sfx/${f}" data-start="${f2(Math.max(0, at))}" data-volume="${v}" data-duration="${d}"></audio>`);
 add('sx-impact-bass-2.wav', 0.05, 0.55, 1.6);
 scenes.slice(1).forEach(x => add(x.id === 'end' ? 'sx-whoosh-cinematic.wav' : 'sx-whoosh-soft.wav', x.s - 0.45, 0.4, 1.0));
 ['sx-pop.wav', 'sx-pop-2.wav', 'sx-pop-3.wav', 'sx-pop-4.wav'].forEach((f, i) => add(f, intro.s + 0.3 + i * Math.max(0.5, (t('what') - intro.s - 2) / 4), 0.3, 0.5));
@@ -310,5 +327,5 @@ add('sx-chime.wav', end.s + 0.3, 0.35, 2.0);
 
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'index.html'), html.replace('SFX_HERE', sfx.join('\n')));
-console.log(`${L}: ${W}x${H}, ${total}s, ${scenes.length} scenes, ${groups.length} captions ->`, path.relative(here, path.join(outDir, 'index.html')) || 'index.html');
+console.log(`${L}/${LANG}: ${W}x${H}, ${total}s, ${scenes.length} scenes, ${capCount} captions ->`, path.relative(here, path.join(outDir, 'index.html')) || 'index.html');
 scenes.forEach(x => console.log(`  ${x.id.padEnd(6)} ${f2(x.s)}-${f2(x.e)}`));
