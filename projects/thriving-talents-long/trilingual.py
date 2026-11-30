@@ -28,6 +28,7 @@ order = ['en', 'ms', 'zh']
 plan, t = [], 0.0
 for k, sid in enumerate(ids):
     lang = order[k % 3]
+    if sid == 'end': lang = plan[-1]['lang']  # call to action + end card form one closing scene (English)
     _, s, e = S[lang][k]
     a = 0.0 if k == 0 else s - LEAD
     b = e if k == len(ids) - 1 else S[lang][k + 1][1] - LEAD
