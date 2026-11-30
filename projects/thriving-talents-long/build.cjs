@@ -23,9 +23,17 @@ const T = i => words[i].start;
 const cuesPath = path.join(outDir, 'media/cues.json');
 const DUB = !!(I && I.anchors && fs.existsSync(cuesPath));
 const cues = DUB ? JSON.parse(fs.readFileSync(cuesPath, 'utf8')) : null;
-let full = '', map = [];
-if (DUB) cues.forEach(c => { const tx = c.text.replace(/\s+/g, ' ').trim() + ' '; for (let k = 0; k < tx.length; k++) map.push(c.s + (c.e - c.s) * k / tx.length); full += tx; });
-const atPhrase = (ph, from) => { const i = full.indexOf(ph, from); if (i < 0) throw new Error('dub anchor ' + ph); return i; };
+// timing per character: HeyGen cue text (whitespace removed) matches the narration we sent
+let NAR = '', tAt = null;
+if (DUB) {
+  NAR = I.narration.replace(/\s*\n\s*/g, ' ').trim();
+  const ct = []; cues.forEach(c => { const tx = c.text.replace(/\s+/g, ''); for (let k = 0; k < tx.length; k++) ct.push(c.s + (c.e - c.s) * k / tx.length); });
+  const narNS = NAR.replace(/\s+/g, ''), cueNS = cues.map(c => c.text.replace(/\s+/g, '')).join('');
+  if (narNS !== cueNS) console.warn(`warning: subtitle text differs from narration (${cueNS.length} vs ${narNS.length} chars); timing scaled`);
+  const nsBefore = []; let n = 0; for (const ch of NAR) { nsBefore.push(n); if (!/\s/.test(ch)) n++; }
+  tAt = i => { const k = Math.min(ct.length - 1, Math.round(nsBefore[Math.min(i, NAR.length - 1)] * ct.length / narNS.length)); return ct[k]; };
+}
+const atPhrase = (ph, from) => { const i = NAR.indexOf(ph, from); if (i < 0) throw new Error('dub anchor ' + ph); return i; };
 const voiceEnd = (DUB ? cues[cues.length - 1].e : words[words.length - 1].end) + 0.35;
 const HOLD = 3.2;
 const total = +(voiceEnd + HOLD).toFixed(2);
@@ -44,7 +52,7 @@ a.cta = find('if', a.gold); a.visit = find('visit', a.cta);
 let t = k => T(a[k]);
 if (DUB) {
   const A = {}; let pos = 0;
-  for (const [k, ph] of Object.entries(I.anchors)) { pos = atPhrase(ph, pos); A[k] = map[pos]; }
+  for (const [k, ph] of Object.entries(I.anchors)) { pos = atPhrase(ph, pos); A[k] = tAt(pos); }
   t = k => A[k];
 }
 
@@ -92,16 +100,13 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 let caps;
 if (DUB) {
   // captions straight from the dubbed subtitle cues, long cues split at punctuation
-  const maxLen = LANG === 'zh' ? 24 : 62;
-  const parts = [];
-  cues.forEach(c => {
-    const tx = c.text.replace(/\s+/g, ' ').trim();
-    if (tx.length <= maxLen) { parts.push({ s: c.s, e: c.e, tx }); return; }
-    const bits = tx.split(/(?<=[，。：；、,.:;?？])\s*/).filter(Boolean);
-    const merged = []; bits.forEach(b => { if (merged.length && (merged[merged.length - 1] + b).length <= maxLen) merged[merged.length - 1] += (LANG === 'zh' ? '' : ' ') + b; else merged.push(b); });
-    let acc = 0; const tot = merged.reduce((n, b) => n + b.length, 0);
-    merged.forEach(b => { const s0 = c.s + (c.e - c.s) * acc / tot; acc += b.length; parts.push({ s: s0, e: c.s + (c.e - c.s) * acc / tot, tx: b }); });
-  });
+  const maxLen = LANG === 'zh' ? 24 : 48;
+  const clauses = []; const re = /[^，。：；？！,.:;?!]+[，。：；？！,.:;?!]*/g; let m;
+  while ((m = re.exec(NAR))) { const txt = m[0].trim(); if (txt && !/^\d/.test(txt) || !clauses.length) clauses.push({ i: m.index + m[0].indexOf(txt), tx: txt }); else clauses[clauses.length - 1].tx += m[0]; }
+  // glue clauses that split numbers/urls (e.g. "5,000", "thrivingtalents.com") and merge short ones
+  const glued = []; clauses.forEach(c => { const prev = glued[glued.length - 1]; if (prev && (/[\d]$/.test(prev.tx.replace(/[,.]$/, '')) && /^\d/.test(c.tx) || /\.$/.test(prev.tx) && /^com/.test(c.tx))) prev.tx += c.tx; else glued.push({ ...c }); });
+  const merged = []; glued.forEach(c => { const prev = merged[merged.length - 1]; if (prev && (prev.tx + c.tx).length <= maxLen && !/[。？！.?!]$/.test(prev.tx)) prev.tx += (LANG === 'zh' ? '' : ' ') + c.tx; else merged.push({ ...c }); });
+  const parts = merged.map((c, k) => ({ s: tAt(c.i), e: merged[k + 1] ? tAt(merged[k + 1].i) : voiceEnd - 0.35, tx: c.tx }));
   const hi = s => esc(s).replace(/(Thriving Talents|thrivingtalents\.com|HRDC|Fortune 500|\+60 11-5415 7656|\d[\d,]*\+?)/g, '<span class="k">$1</span>');
   caps = parts.map((g, i) => {
     const e = Math.min(parts[i + 1] ? parts[i + 1].s : g.e + 0.4, voiceEnd);
