@@ -18,11 +18,11 @@
       "title": "The Milk Goblin",
       "topic": "Hunger cues and responsive feeding",
       "age_phase": "0-3m (newborn variant)",
-      "status": "SCRIPT DRAFT",
+      "status": "VIDEO DRAFT",
       "blockers": [
-        "Research page verification blocked",
-        "Gate A cast",
-        "Gate B script/budget"
+        "Research page verification blocked (network)",
+        "music licence check",
+        "owner review"
       ]
     },
     {
