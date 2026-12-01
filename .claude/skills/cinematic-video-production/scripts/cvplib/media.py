@@ -310,7 +310,9 @@ def _drop_hallucinations(words):
         span = max(0.01, seg["e"] - seg["s"])
         n = len(seg["text"].split())
         bracket = re.fullmatch(r"\s*[\[(].*[\])]\s*", seg["text"]) is not None
-        if bracket or (txt in HALLUCINATIONS and (n / span < 1.2 or span > 3)):
+        stock = any(x in txt for x in ("sari kata oleh", "mediacorp", "terima kasih kerana menonton", "thanks for watching", "like and subscribe"))
+        loop = n >= 8 and len(set(seg["text"].lower().split())) <= 3  # 'jalan jalan jalan' style loops are kept only if short
+        if bracket or stock or (txt in HALLUCINATIONS and (n / span < 1.2 or span > 3)):
             dropped.append(seg["text"])
         else:
             kept += [w for w in words if seg["s"] <= w["s"] <= seg["e"]]

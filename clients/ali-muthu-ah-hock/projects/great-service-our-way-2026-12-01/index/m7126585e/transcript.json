@@ -1,35 +1,55 @@
 {
- "model": "small",
+ "model": "medium",
  "words": [
   {
-   "w": "Terima",
-   "s": 0.13,
-   "e": 4.73
+   "w": "Sari",
+   "s": 0.02,
+   "e": 0.09
   },
   {
-   "w": "kasih",
-   "s": 4.73,
-   "e": 8.67
+   "w": "kata",
+   "s": 0.11,
+   "e": 0.18
   },
   {
-   "w": "kerana",
-   "s": 8.67,
-   "e": 13.4
+   "w": "oleh",
+   "s": 0.18,
+   "e": 0.28
   },
   {
-   "w": "menonton!",
-   "s": 13.4,
-   "e": 22.08
+   "w": "Anwar",
+   "s": 0.28,
+   "e": 0.4
+  },
+  {
+   "w": "Hashim",
+   "s": 0.4,
+   "e": 0.55
+  },
+  {
+   "w": "Mediacorp",
+   "s": 0.55,
+   "e": 0.76
+  },
+  {
+   "w": "Pte",
+   "s": 0.76,
+   "e": 0.82
+  },
+  {
+   "w": "Ltd",
+   "s": 0.83,
+   "e": 1.0
   }
  ],
  "segments": [
   {
-   "s": 0.13,
-   "e": 22.08,
-   "text": "Terima kasih kerana menonton!"
+   "s": 0.02,
+   "e": 1.0,
+   "text": "Sari kata oleh Anwar Hashim Mediacorp Pte Ltd"
   }
  ],
- "made": "2026-12-01T13:09:25+00:00",
+ "made": "2026-12-01T13:40:19+00:00",
  "dropped_as_hallucination": [],
  "note": "machine transcript: verify names and quotes before use"
 }

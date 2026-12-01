@@ -108,7 +108,22 @@ def reverb(x, seconds=2.2, seed=7, wet=0.25):
     return np.stack([x * (1 - wet) + wet * outs[0] * 3, x * (1 - wet) + wet * outs[1] * 3])
 
 
-def render_track(plan, bpm, seed=1, tail_s=2.5):
+ORDERS = {"anthem": [0, 1, 2, 3], "pop": [2, 3, 0, 1], "rise": [1, 2, 3, 0]}  # vi-IV-I-V, I-V-vi-IV, IV-I-V-vi
+
+
+def render_track(plan, bpm, seed=1, tail_s=2.5, progression="anthem", transpose=0):
+    import numpy as np
+    global PROG, MOTIF
+    base_prog, base_motif = PROG, MOTIF
+    PROG = [{"bass": base_prog[i]["bass"] + transpose, "pad": [n + transpose for n in base_prog[i]["pad"]]} for i in ORDERS[progression]]
+    MOTIF = [(b, bt, n + transpose, d) for (b, bt, n, d) in base_motif]
+    try:
+        return _render_track(plan, bpm, seed, tail_s)
+    finally:
+        PROG, MOTIF = base_prog, base_motif
+
+
+def _render_track(plan, bpm, seed=1, tail_s=2.5):
     import numpy as np
     rng = _rng(seed)
     beat = 60.0 / bpm
@@ -287,7 +302,8 @@ def cmd_compose(a):
     bpm = float(plan.get("bpm", 120))
     secs = plan["sections"]
     tid = slug(a.id)
-    mix, sections, beats, music_len = render_track(secs, bpm, plan.get("seed", 1), plan.get("tail", 2.5))
+    mix, sections, beats, music_len = render_track(secs, bpm, plan.get("seed", 1), plan.get("tail", 2.5),
+                                                   plan.get("progression", "anthem"), int(plan.get("transpose", 0)))
     cache = pr.cache / "music"
     cache.mkdir(parents=True, exist_ok=True)
     raw = cache / f"{tid}.raw.wav"

@@ -1,0 +1,30 @@
+{
+ "model": "medium",
+ "words": [
+  {
+   "w": "Tiga",
+   "s": 0.11,
+   "e": 0.46
+  },
+  {
+   "w": "reddit",
+   "s": 0.46,
+   "e": 1.16
+  },
+  {
+   "w": "sama.",
+   "s": 1.16,
+   "e": 2.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.11,
+   "e": 2.0,
+   "text": "Tiga reddit sama."
+  }
+ ],
+ "made": "2026-12-01T13:40:33+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

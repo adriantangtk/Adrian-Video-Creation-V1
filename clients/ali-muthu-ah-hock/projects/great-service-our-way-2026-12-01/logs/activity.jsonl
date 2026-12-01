@@ -11,3 +11,12 @@
 {"time": "2026-12-01T13:12:54+00:00", "kind": "index", "done": 5, "errors": []}
 {"time": "2026-12-01T13:13:56+00:00", "kind": "version", "version": "v001", "note": "v001: day highlight, GREAT method, bilingual, original score; landscape only"}
 {"time": "2026-12-01T13:26:38+00:00", "kind": "render", "version": "v001", "format": "landscape", "file": "ali-muthu-ah-hock-great-service-our-way-2026-12-01-landscape-v001.mp4"}
+{"time": "2026-12-01T13:38:25+00:00", "kind": "scan", "summary": {"new": 1, "changed": 0, "moved": 0, "removed": 0, "duplicate": 0, "unchanged": 0, "skipped": 0}, "new": ["mdb3a8d5c"], "changed": [], "removed": []}
+{"time": "2026-12-01T13:38:46+00:00", "kind": "scan", "summary": {"new": 1, "changed": 0, "moved": 0, "removed": 0, "duplicate": 0, "unchanged": 0, "skipped": 0}, "new": ["m67d2d700"], "changed": [], "removed": []}
+{"time": "2026-12-01T13:39:09+00:00", "kind": "scan", "summary": {"new": 1, "changed": 0, "moved": 0, "removed": 0, "duplicate": 0, "unchanged": 0, "skipped": 0}, "new": ["mbf87bd89"], "changed": [], "removed": []}
+{"time": "2026-12-01T13:39:34+00:00", "kind": "scan", "summary": {"new": 1, "changed": 0, "moved": 0, "removed": 0, "duplicate": 0, "unchanged": 0, "skipped": 0}, "new": ["m306e183c"], "changed": [], "removed": []}
+{"time": "2026-12-01T13:39:40+00:00", "kind": "index", "done": 4, "errors": []}
+{"time": "2026-12-01T13:44:08+00:00", "kind": "transcribe", "done": 10, "model": "medium"}
+{"time": "2026-12-01T13:45:54+00:00", "kind": "version", "version": "v002", "note": "v002: audible speaking moments (voice clean-up, deep ducking), bilingual captions, Served Twice infographic, icebreaker section, new 116 BPM score"}
+{"time": "2026-12-01T13:53:54+00:00", "kind": "render", "version": "v002", "format": "landscape", "file": "ali-muthu-ah-hock-great-service-our-way-2026-12-01-landscape-v002.mp4"}
+{"time": "2026-12-01T13:59:21+00:00", "kind": "render", "version": "v002", "format": "landscape", "file": "ali-muthu-ah-hock-great-service-our-way-2026-12-01-landscape-v002.mp4"}

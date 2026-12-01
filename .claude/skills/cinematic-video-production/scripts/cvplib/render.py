@@ -64,7 +64,7 @@ def _shot(pr, s, fmt, fps, draft, man):
     has_audio = "audio" in ix["probe"] and not photo and s.get("audio", "source") != "mute"
     gain = s.get("audio_gain_db", 0 if _has_speech(pr, s) else -8)
     key = dict(r=RENDERER, sha=e.get("sha256"), s={k: s.get(k) for k in ("in", "out", "dur", "speed", "zoom", "zoom_to", "focus",
-               "focus_to", "grade", "audio", "motion_blur")}, gain=gain, W=W, H=H, fps=fps, draft=draft)
+               "focus_to", "grade", "audio", "motion_blur", "voice_fx")}, gain=gain, W=W, H=H, fps=fps, draft=draft)
     out = pr.cache / "shots" / f"{short_hash(key)}.mkv"
     if out.exists():
         return out, N / fps
@@ -98,7 +98,11 @@ def _shot(pr, s, fmt, fps, draft, man):
     else:
         cmd += ["-ss", f"{s['in']:.3f}", "-t", f"{(s['out'] - s['in']) + 0.25:.3f}", "-i", str(src)]
     if has_audio:
-        af = f"[0:a]asetpts=PTS-STARTPTS,{_atempo(speed)},volume={gain}dB,aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{N / fps:.4f}[a]"
+        voice = ""
+        if s.get("voice_fx"):  # phone speech over room noise: rumble cut, denoise, presence, levelling
+            voice = ("highpass=f=110,lowpass=f=7500,afftdn=nf=-28,equalizer=f=2800:t=q:w=1.2:g=4,"
+                     "dynaudnorm=f=120:g=11:p=0.9:m=12,") if s["voice_fx"] is True else s["voice_fx"] + ","
+        af = f"[0:a]asetpts=PTS-STARTPTS,{_atempo(speed)},{voice}volume={gain}dB,aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{N / fps:.4f}[a]"
     else:
         cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
         af = f"[1:a]atrim=0:{N / fps:.4f}[a]"

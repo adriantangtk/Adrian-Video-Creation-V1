@@ -1,0 +1,55 @@
+{
+ "model": "medium",
+ "words": [
+  {
+   "w": "Sari",
+   "s": 0.05,
+   "e": 0.2
+  },
+  {
+   "w": "kata",
+   "s": 0.2,
+   "e": 0.4
+  },
+  {
+   "w": "oleh",
+   "s": 0.4,
+   "e": 0.61
+  },
+  {
+   "w": "Anwar",
+   "s": 0.61,
+   "e": 0.86
+  },
+  {
+   "w": "Hashim",
+   "s": 0.86,
+   "e": 1.17
+  },
+  {
+   "w": "Mediacorp",
+   "s": 1.17,
+   "e": 1.62
+  },
+  {
+   "w": "Pte",
+   "s": 1.62,
+   "e": 1.77
+  },
+  {
+   "w": "Ltd",
+   "s": 1.77,
+   "e": 2.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.05,
+   "e": 2.0,
+   "text": "Sari kata oleh Anwar Hashim Mediacorp Pte Ltd"
+  }
+ ],
+ "made": "2026-12-01T13:40:06+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

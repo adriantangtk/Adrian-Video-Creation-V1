@@ -1,0 +1,10 @@
+{
+ "model": "medium",
+ "words": [],
+ "segments": [],
+ "made": "2026-12-01T13:43:42+00:00",
+ "dropped_as_hallucination": [
+  "Terima kasih kerana menonton!"
+ ],
+ "note": "machine transcript: verify names and quotes before use"
+}

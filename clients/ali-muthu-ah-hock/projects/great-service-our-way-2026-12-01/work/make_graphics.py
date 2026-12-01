@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = Path("/home/user/Adrian-Video-Creation-V1")
-B = 60 / 124
+B = 60 / 116  # v002 score tempo
 W, H = 1920, 1080
 GREEN, CREAM, GOLD, INK = "#3E4E31", "#F3EAD3", "#E3C27A", "#1B2215"
 GREAT = [("G", "Greet", "Sambut"), ("R", "Recommend", "Cadang"), ("E", "Enjoy", "Nikmati"), ("A", "Ask", "Tanya"), ("T", "Thank", "Terima kasih")]
@@ -90,6 +90,37 @@ def great():
     return dur, page(dur, css, "\n".join(body), "\n".join(js))
 
 
+SERVED = [("Sit at your table. Read the menu. Write your order.", "Duduk di meja anda. Baca menu. Tulis pesanan anda."),
+          ("Round 1: our volunteers serve you.", "Pusingan 1: sukarelawan kita melayan anda."),
+          ("Round 2: the same order, served again.", "Pusingan 2: pesanan yang sama, dilayan sekali lagi.")]
+
+
+def served():
+    """Verbatim from the facilitator's 'SEE IT' slide (photo m5e6f0d6b)."""
+    dur = 12 * B + 0.5
+    x0 = 150
+    css = f"""
+#k {{ left:{x0}px; top:120px; font-size:26px; }}
+#t {{ left:{x0}px; top:165px; font-size:80px; }}
+#tm {{ position:absolute; left:{x0 + 4}px; top:262px; font-size:34px; font-style:italic; opacity:.85; }}
+.row {{ position:absolute; left:{x0}px; width:1620px; display:flex; align-items:center; gap:34px; padding:22px 30px; border-radius:20px;
+       background:rgba(62,78,49,.82); border:2px solid rgba(227,194,122,.45); }}
+.row b {{ font-size:80px; color:{GOLD}; width:70px; text-align:center; }}
+.row .en {{ font-size:42px; font-weight:700; }}
+.row .ms {{ font-size:30px; font-style:italic; opacity:.85; margin-top:6px; }}
+"""
+    body = [clip(0, dur, '<div id="bg" CLIPATTR></div>'), clip(1, dur, '<div id="shade" CLIPATTR></div>'),
+            clip(2, dur, '<div id="k" class="kicker" CLIPATTR>The exercise</div>'),
+            clip(3, dur, '<div id="t" class="title" CLIPATTR>Served Twice: <span class="gold">you are the guest</span></div>'),
+            clip(4, dur, '<div id="tm" CLIPATTR>Dilayan Dua Kali: anda adalah pelanggan</div>')]
+    js = ["  tl.from('#k', {opacity:0, y:16, duration:.3}, 0.02);", "  tl.from('#t', {opacity:0, y:40, duration:.45, ease:'expo.out'}, B);",
+          "  tl.from('#tm', {opacity:0, duration:.4}, B*2);"]
+    for i, (en, ms) in enumerate(SERVED):
+        body.append(clip(5 + i, dur, f'<div id="r{i}" class="row" style="top:{370 + i * 190}px" CLIPATTR><b>{i + 1}</b><div><div class="en">{en}</div><div class="ms">{ms}</div></div></div>'))
+        js.append(f"  tl.from('#r{i}', {{opacity:0, x:-60, duration:.45, ease:'power3.out'}}, B*{3 + i * 2});")
+    return dur, page(dur, css, "\n".join(body), "\n".join(js))
+
+
 def end():
     dur = 12 * B + 1.2
     css = """
@@ -124,7 +155,7 @@ def end():
 
 
 if __name__ == "__main__":
-    for name, (dur, html), bg in (("title", title(), "bg-title.jpg"), ("great", great(), "bg-great.jpg"), ("end", end(), "bg-end.jpg")):
+    for name, (dur, html), bg in (("title", title(), "bg-title.jpg"), ("great", great(), "bg-great.jpg"), ("served", served(), "bg-served.jpg"), ("end", end(), "bg-end.jpg")):
         d = ROOT / "graphics" / name
         (d / "vendor").mkdir(parents=True, exist_ok=True); (d / "fonts").mkdir(exist_ok=True)
         shutil.copy(REPO / "kit/vendor/gsap.min.js", d / "vendor/gsap.min.js")

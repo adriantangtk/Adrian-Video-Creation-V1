@@ -26,11 +26,11 @@
   "coverage": "sampled thumbnails/contact sheet (semantic notes are not per-frame)"
  },
  "mc4b6cd40": {
-  "summary": "Role-play scene at whiteboards (Malay dialogue, transcript unreliable)",
+  "summary": "Role-play opener: 'Jadi, kita baru masuk kerja pagi-pagi jam 7, jam 7 atau 8?' (machine transcript, verify)",
   "use": [
    "roleplay"
   ],
-  "annotated": "2026-12-01T13:27:06+00:00",
+  "annotated": "2026-12-01T14:00:01+00:00",
   "coverage": "sampled thumbnails/contact sheet (semantic notes are not per-frame)"
  },
  "m3427e8ad": {
@@ -60,11 +60,11 @@
   "coverage": "sampled thumbnails/contact sheet (semantic notes are not per-frame)"
  },
  "m0c0948d1": {
-  "summary": "Facilitator at the front; 'GREAT Service, Our Way' slide on screen",
+  "summary": "Man in black speaking at the front under the 'GREAT Service, Our Way' slide (not the facilitator); medium-model transcript rewrites colloquial Malay, so not captioned",
   "use": [
    "trainer"
   ],
-  "annotated": "2026-12-01T13:27:06+00:00",
+  "annotated": "2026-12-01T14:00:01+00:00",
   "coverage": "sampled thumbnails/contact sheet (semantic notes are not per-frame)"
  },
  "m17ea4875": {
@@ -84,11 +84,12 @@
   "coverage": "sampled thumbnails/contact sheet (semantic notes are not per-frame)"
  },
  "m4913055c": {
-  "summary": "Standing activities (vertical, 94 s)",
+  "summary": "Icebreaker: everyone walking and greeting; 'Jalan, jalan, jalan…', 'Jumpa setiap orang.', 'Ada energy transfer tak?' (machine transcript, verify)",
   "use": [
-   "broll"
+   "hook",
+   "icebreaker"
   ],
-  "annotated": "2026-12-01T13:27:06+00:00",
+  "annotated": "2026-12-01T14:00:01+00:00",
   "coverage": "sampled thumbnails/contact sheet (semantic notes are not per-frame)"
  },
  "m49e108ec": {
@@ -130,6 +131,19 @@
    "finale"
   ],
   "annotated": "2026-12-01T13:27:06+00:00",
+  "coverage": "sampled thumbnails/contact sheet (semantic notes are not per-frame)"
+ },
+ "m3e590af4": {
+  "summary": "Team presenting at the front under 'What does GREAT not cover?' slide; speech audible, words unclear, not captioned",
+  "annotated": "2026-12-01T14:00:01+00:00",
+  "coverage": "sampled thumbnails/contact sheet (semantic notes are not per-frame)"
+ },
+ "m5e6f0d6b": {
+  "summary": "Photo: 'Served Twice: you are the guest' bilingual exercise slide (source of the Served Twice infographic)",
+  "use": [
+   "fact"
+  ],
+  "annotated": "2026-12-01T14:00:01+00:00",
   "coverage": "sampled thumbnails/contact sheet (semantic notes are not per-frame)"
  }
 }

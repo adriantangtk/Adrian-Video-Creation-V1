@@ -1,5 +1,5 @@
 {
- "model": "small",
+ "model": "medium",
  "words": [
   {
    "w": "Selamat",
@@ -19,7 +19,7 @@
    "text": "Selamat pagi!"
   }
  ],
- "made": "2026-12-01T13:09:17+00:00",
+ "made": "2026-12-01T13:39:56+00:00",
  "dropped_as_hallucination": [],
  "note": "machine transcript: verify names and quotes before use"
 }

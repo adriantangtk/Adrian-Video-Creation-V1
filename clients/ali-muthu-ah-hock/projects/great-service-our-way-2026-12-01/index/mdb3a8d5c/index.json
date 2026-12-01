@@ -1,0 +1,53 @@
+{
+ "probe": {
+  "duration": 4.633333,
+  "size": 1004839,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 139,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 4.633
+  }
+ ],
+ "quality": {
+  "frames_decoded": 139,
+  "luma_mean": 57.0,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 6.1
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "mdb3a8d5c",
+ "name": "amah2-title.mp4",
+ "kind": "video",
+ "sha256": "d6229f4be91ddd1dd673c0f2311f1d0935476f8c4f23b1a9d44ca1b48cd3256b",
+ "indexed": "2026-12-01T13:39:38+00:00"
+}

@@ -1,290 +1,350 @@
 {
- "model": "small",
+ "model": "medium",
  "words": [
   {
-   "w": "ada,",
+   "w": "Adakah",
    "s": 0.13,
-   "e": 2.15
+   "e": 0.54
   },
   {
-   "w": "kamu",
-   "s": 2.15,
-   "e": 2.46
+   "w": "anda",
+   "s": 0.54,
+   "e": 0.89
   },
   {
-   "w": "ada",
-   "s": 2.46,
-   "e": 2.71
+   "w": "telah",
+   "s": 0.9,
+   "e": 1.35
   },
   {
-   "w": "nampak,",
-   "s": 2.71,
-   "e": 3.33
+   "w": "melihat",
+   "s": 1.35,
+   "e": 1.98
   },
   {
-   "w": "macam",
-   "s": 3.33,
-   "e": 3.67
-  },
-  {
-   "w": "saya",
-   "s": 3.67,
-   "e": 3.94
-  },
-  {
-   "w": "cakap",
-   "s": 3.94,
-   "e": 4.27
-  },
-  {
-   "w": "senang",
-   "s": 4.27,
-   "e": 4.7
-  },
-  {
-   "w": "for",
-   "s": 4.83,
-   "e": 5.15
-  },
-  {
-   "w": "quality",
-   "s": 5.15,
-   "e": 6.2
-  },
-  {
-   "w": "telur,",
-   "s": 6.33,
-   "e": 7.05
-  },
-  {
-   "w": "kita",
-   "s": 7.05,
-   "e": 7.54
-  },
-  {
-   "w": "tengok",
-   "s": 7.54,
-   "e": 8.3
-  },
-  {
-   "w": "kita",
-   "s": 8.43,
-   "e": 8.67
-  },
-  {
-   "w": "bagauling",
-   "s": 8.67,
-   "e": 9.5
-  },
-  {
-   "w": "telur,",
-   "s": 9.5,
-   "e": 10.14
-  },
-  {
-   "w": "sebelum",
-   "s": 10.26,
-   "e": 10.62
-  },
-  {
-   "w": "ini",
-   "s": 10.63,
-   "e": 10.86
-  },
-  {
-   "w": "macam-macam",
-   "s": 10.86,
-   "e": 11.69
-  },
-  {
-   "w": "tapi",
-   "s": 11.83,
-   "e": 12.07
-  },
-  {
-   "w": "sekarang",
-   "s": 12.07,
-   "e": 12.81
+   "w": "bahawa",
+   "s": 1.98,
+   "e": 2.51
   },
   {
    "w": "saya",
-   "s": 12.81,
-   "e": 13.17
+   "s": 2.51,
+   "e": 2.88
   },
   {
-   "w": "nampak",
-   "s": 13.17,
-   "e": 13.73
+   "w": "bercakap",
+   "s": 2.88,
+   "e": 3.6
   },
   {
-   "w": "ok",
-   "s": 13.73,
-   "e": 13.91
+   "w": "dengan",
+   "s": 3.6,
+   "e": 4.13
   },
   {
-   "w": "lah",
-   "s": 13.91,
-   "e": 14.18
+   "w": "senang?",
+   "s": 4.14,
+   "e": 4.99
   },
   {
-   "w": "lah",
-   "s": 13.91,
-   "e": 14.18
+   "w": "Kualiti",
+   "s": 5.07,
+   "e": 5.49
+  },
+  {
+   "w": "makanan,",
+   "s": 5.49,
+   "e": 6.12
+  },
+  {
+   "w": "telur,",
+   "s": 6.12,
+   "e": 6.6
+  },
+  {
+   "w": "kita",
+   "s": 6.61,
+   "e": 6.89
   },
   {
    "w": "boleh",
-   "s": 14.18,
-   "e": 14.7
+   "s": 6.96,
+   "e": 7.24
   },
   {
-   "w": "tapi",
-   "s": 14.83,
-   "e": 15.08
+   "w": "melihat.",
+   "s": 7.24,
+   "e": 8.0
+  },
+  {
+   "w": "Kita",
+   "s": 8.13,
+   "e": 8.25
+  },
+  {
+   "w": "boleh",
+   "s": 8.25,
+   "e": 8.56
+  },
+  {
+   "w": "memasak",
+   "s": 8.56,
+   "e": 8.98
+  },
+  {
+   "w": "telur.",
+   "s": 8.98,
+   "e": 9.46
+  },
+  {
+   "w": "Sebelum",
+   "s": 9.46,
+   "e": 9.88
+  },
+  {
+   "w": "Sebelum",
+   "s": 9.46,
+   "e": 9.88
+  },
+  {
+   "w": "ini,",
+   "s": 9.96,
+   "e": 10.18
+  },
+  {
+   "w": "kita",
+   "s": 10.18,
+   "e": 10.42
+  },
+  {
+   "w": "telah",
+   "s": 10.42,
+   "e": 10.73
+  },
+  {
+   "w": "melihat",
+   "s": 10.73,
+   "e": 11.15
+  },
+  {
+   "w": "banyak",
+   "s": 11.15,
+   "e": 11.52
+  },
+  {
+   "w": "hal.",
+   "s": 11.52,
+   "e": 12.0
+  },
+  {
+   "w": "Tetapi",
+   "s": 12.13,
+   "e": 12.42
+  },
+  {
+   "w": "sekarang,",
+   "s": 12.42,
+   "e": 13.13
   },
   {
    "w": "saya",
-   "s": 15.08,
-   "e": 15.46
+   "s": 13.13,
+   "e": 13.41
+  },
+  {
+   "w": "melihat",
+   "s": 13.41,
+   "e": 13.9
+  },
+  {
+   "w": "bahawa",
+   "s": 13.97,
+   "e": 14.31
+  },
+  {
+   "w": "ia",
+   "s": 14.31,
+   "e": 14.46
+  },
+  {
+   "w": "okey.",
+   "s": 14.46,
+   "e": 15.0
+  },
+  {
+   "w": "Saya",
+   "s": 15.13,
+   "e": 15.42
   },
   {
    "w": "harap",
-   "s": 15.46,
-   "e": 15.93
+   "s": 15.42,
+   "e": 15.94
   },
   {
-   "w": "ini",
-   "s": 15.93,
-   "e": 16.21
+   "w": "ia",
+   "s": 15.94,
+   "e": 16.15
   },
   {
-   "w": "boleh",
-   "s": 16.21,
-   "e": 16.7
+   "w": "boleh.",
+   "s": 16.15,
+   "e": 17.0
   },
   {
-   "w": "semalam",
-   "s": 16.83,
-   "e": 18.2
+   "w": "Kita",
+   "s": 17.13,
+   "e": 17.48
+  },
+  {
+   "w": "mesti",
+   "s": 17.48,
+   "e": 18.07
   },
   {
    "w": "terus",
-   "s": 18.33,
-   "e": 19.07
+   "s": 18.07,
+   "e": 18.67
   },
   {
-   "w": "dia",
-   "s": 19.07,
-   "e": 19.6
+   "w": "berjalan.",
+   "s": 18.67,
+   "e": 20.0
   },
   {
-   "w": "lah",
-   "s": 19.6,
-   "e": 19.7
-  },
-  {
-   "w": "jangan",
-   "s": 19.83,
-   "e": 20.48
+   "w": "Jangan",
+   "s": 20.11,
+   "e": 20.66
   },
   {
    "w": "balik",
-   "s": 20.48,
-   "e": 21.15
+   "s": 20.66,
+   "e": 21.21
   },
   {
-   "w": "lagi",
-   "s": 21.15,
-   "e": 21.7
+   "w": "lagi.",
+   "s": 21.21,
+   "e": 22.0
   },
   {
-   "w": "macam",
-   "s": 21.83,
-   "e": 22.02
+   "w": "Seperti",
+   "s": 22.13,
+   "e": 22.35
+  },
+  {
+   "w": "yang",
+   "s": 22.35,
+   "e": 22.55
   },
   {
    "w": "saya",
-   "s": 22.02,
-   "e": 22.28
+   "s": 22.55,
+   "e": 22.74
   },
   {
-   "w": "cakap",
-   "s": 22.28,
-   "e": 22.59
-  },
-  {
-   "w": "kamu",
-   "s": 22.6,
-   "e": 22.86
-  },
-  {
-   "w": "cakap",
-   "s": 22.86,
+   "w": "katakan,",
+   "s": 22.74,
    "e": 23.2
   },
   {
    "w": "kita",
-   "s": 23.33,
-   "e": 23.67
+   "s": 23.2,
+   "e": 23.4
   },
   {
-   "w": "support",
-   "s": 23.67,
+   "w": "perlu",
+   "s": 23.4,
+   "e": 23.65
+  },
+  {
+   "w": "menjual",
+   "s": 23.65,
+   "e": 24.0
+  },
+  {
+   "w": "dan",
+   "s": 24.0,
+   "e": 24.15
+  },
+  {
+   "w": "membeli",
+   "s": 24.15,
    "e": 24.5
   },
   {
-   "w": "kita",
-   "s": 24.63,
-   "e": 24.8
+   "w": "barang.",
+   "s": 24.5,
+   "e": 25.0
   },
   {
-   "w": "biar",
-   "s": 24.8,
-   "e": 25.09
-  },
-  {
-   "w": "balik,",
+   "w": "Makanan",
    "s": 25.1,
-   "e": 25.61
+   "e": 25.67
   },
   {
-   "w": "sekarang",
-   "s": 25.61,
-   "e": 26.08
+   "w": "mesti",
+   "s": 25.67,
+   "e": 26.17
   },
   {
-   "w": "sekarang",
-   "s": 25.61,
-   "e": 26.08
-  },
-  {
-   "w": "semalam",
-   "s": 26.08,
-   "e": 26.48
-  },
-  {
-   "w": "panas",
-   "s": 26.48,
-   "e": 26.8
+   "w": "panas.",
+   "s": 26.17,
+   "e": 27.0
   }
  ],
  "segments": [
   {
    "s": 0.13,
-   "e": 13.91,
-   "text": "ada, kamu ada nampak, macam saya cakap senang for quality telur, kita tengok kita bagauling telur, sebelum ini macam-macam tapi sekarang saya nampak ok"
+   "e": 4.99,
+   "text": "Adakah anda telah melihat bahawa saya bercakap dengan senang?"
   },
   {
-   "s": 13.91,
-   "e": 25.09,
-   "text": "lah lah boleh tapi saya harap ini boleh semalam terus dia lah jangan balik lagi macam saya cakap kamu cakap kita support kita biar"
+   "s": 5.07,
+   "e": 8.0,
+   "text": "Kualiti makanan, telur, kita boleh melihat."
+  },
+  {
+   "s": 8.13,
+   "e": 9.46,
+   "text": "Kita boleh memasak telur."
+  },
+  {
+   "s": 9.46,
+   "e": 12.0,
+   "text": "Sebelum Sebelum ini, kita telah melihat banyak hal."
+  },
+  {
+   "s": 12.13,
+   "e": 15.0,
+   "text": "Tetapi sekarang, saya melihat bahawa ia okey."
+  },
+  {
+   "s": 15.13,
+   "e": 17.0,
+   "text": "Saya harap ia boleh."
+  },
+  {
+   "s": 17.13,
+   "e": 20.0,
+   "text": "Kita mesti terus berjalan."
+  },
+  {
+   "s": 20.11,
+   "e": 22.0,
+   "text": "Jangan balik lagi."
+  },
+  {
+   "s": 22.13,
+   "e": 25.0,
+   "text": "Seperti yang saya katakan, kita perlu menjual dan membeli barang."
   },
   {
    "s": 25.1,
-   "e": 26.8,
-   "text": "balik, sekarang sekarang semalam panas"
+   "e": 27.0,
+   "text": "Makanan mesti panas."
   }
  ],
- "made": "2026-12-01T13:09:37+00:00",
+ "made": "2026-12-01T13:41:09+00:00",
  "dropped_as_hallucination": [],
  "note": "machine transcript: verify names and quotes before use"
 }
