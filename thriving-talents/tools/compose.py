@@ -43,8 +43,8 @@ def main():
     inputs = ["-loop", "1", "-framerate", "30", "-t", f"{dur:.3f}", "-i", str(bg),
               "-c:v", "libvpx-vp9", "-i", str(avatar)]
     # Background still: cover 1080x1920, slow 4% push-in so it never looks frozen.
-    f = [f"[0:v]scale=-2:2000,crop=1080*(1-0.04*t/{dur:.2f})*1.0:1920*(1-0.04*t/{dur:.2f}):"
-         f"(iw-ow)*{fx}:(ih-oh)/2,scale=1080:1920,setsar=1,format=yuv420p[bg0]"]
+    f = [f"[0:v]scale=w=-2:h='trunc(1960*(1+0.04*t/{dur:.2f})/2)*2':eval=frame,"
+         f"crop=1080:1920:(iw-ow)*{fx}:(ih-oh)/2,setsar=1,format=yuv420p[bg0]"]
     last = "bg0"
     for i, s in enumerate(cfg.get("scenes", [])):
         t0 = find_time(words, s["from"])

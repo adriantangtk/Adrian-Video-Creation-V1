@@ -35,5 +35,10 @@
    "from": "Here's what usually happens",
    "to": "There's a simple fix"
   }
- ]
+ ],
+ "avatar": {
+  "scale": 1.08,
+  "x": 40,
+  "y": 420
+ }
 }

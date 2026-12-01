@@ -6,11 +6,11 @@
     "name": "Adrian"
   },
   "host_look": {
-    "id": "75804977c9c24f80b049cc2865d1dfb5",
-    "name": "Adrian in a professional suit (navy suit, Thriving Talents branded office)",
+    "id": "d151a87bc8c44d128856fe7978265940",
+    "name": "Adrian, three-piece navy suit (the avatar used in the HeyGen 'Thriving Talents' folder videos)",
     "type": "photo_avatar",
-    "motion_reference_look_id": "0e2a4300d68c4067baf8fb5132658c96",
-    "why": "QC 2026-12-01: the video-trained Digital Twin (0e2a4300...) was filmed in a sleeveless 'BEER O'CLOCK' tank top and shorts against a home door, which is unsuitable on camera for corporate content. On-camera looks are the suit photo looks from earlier Thriving Talents videos, animated by Avatar 6 with the Digital Twin as motion reference (same avatar group)."
+    "render": "outputFormat webm (transparent), Avatar 6 Turbo, motion reference = Digital Twin 0e2a4300...",
+    "why": "Chosen by Adrian on 2026-12-01."
   },
   "voice": {
     "id": "9201e6956e55410aab05f15f6e0b2f6a",
@@ -41,7 +41,8 @@
   "output": {
     "aspect_ratio": "9:16",
     "resolution": "1080p",
-    "captions": "sidecar SRT (styled captions are added in post-production)"
+    "captions": "sidecar SRT (styled captions are added in post-production)",
+    "format": "webm (transparent) -> tools/compose.py -> tools/post.py"
   },
   "motion": {
     "base_prompt": "Natural, relaxed conversational delivery. Occasional open-hand gestures that match key words, then hands rest. Subtle head nods on emphasis. Warm, genuine smile only at the greeting and the closing line; neutral, attentive expression otherwise. Steady eye contact with the camera. Calm posture, no repetitive gestures.",
@@ -81,28 +82,28 @@
       "framing": "Medium shot with event B-roll"
     }
   },
-  "environment_note": "Each style uses a suit look already photographed in a matching setting (see looks_by_style), so environments change without background removal.",
+  "environment_note": "Adrian stays in the Thriving Talents office (assets/tt-office.png) while speaking; scene clips (HeyGen text_to_video, 9:16 1080p) fade in BEHIND him on the lines they illustrate. Configure in episodes/<id>/post.json: background, avatar placement, scenes.",
   "voice_delivery_note": "HeyGen cannot be told to blink, breathe or gesture on a given word. Natural delivery comes from the script: short sentences, commas and full stops for pauses, an ellipsis for a beat, and one idea per sentence.",
   "looks_by_style": {
     "A": {
-      "id": "75804977c9c24f80b049cc2865d1dfb5",
-      "desc": "navy suit, branded TT office"
+      "id": "d151a87bc8c44d128856fe7978265940",
+      "desc": "three-piece navy suit, transparent; background set in compose.py"
     },
     "B": {
-      "id": "75804977c9c24f80b049cc2865d1dfb5",
-      "desc": "navy suit, branded TT office"
+      "id": "d151a87bc8c44d128856fe7978265940",
+      "desc": "three-piece navy suit, transparent; background set in compose.py"
     },
     "C": {
-      "id": "8022e281ed9d4aaa9109f8345e1a2d66",
-      "desc": "dark suit, open collar, bright office"
+      "id": "d151a87bc8c44d128856fe7978265940",
+      "desc": "three-piece navy suit, transparent; background set in compose.py"
     },
     "D": {
-      "id": "eccee94116444f539ba1c049d24a95f1",
-      "desc": "dark suit and tie, plain warm studio background"
+      "id": "d151a87bc8c44d128856fe7978265940",
+      "desc": "three-piece navy suit, transparent; background set in compose.py"
     },
     "E": {
       "id": "d151a87bc8c44d128856fe7978265940",
-      "desc": "three-piece navy suit, branded TT office"
+      "desc": "three-piece navy suit, transparent; background set in compose.py"
     }
   },
   "digital_twin_do_not_use_on_camera": {
@@ -110,6 +111,8 @@
     "use": "motion reference only, until Adrian records a new professional twin (4 twin slots left on the plan)"
   },
   "cost_observed": {
-    "avatar_6_turbo_digital_twin": "13 credits for 38.8 s (2026-12-01)"
+    "avatar_6_turbo_digital_twin": "13 credits for 38.8 s (2026-12-01)",
+    "avatar_6_turbo_photo_look_transparent": "about 15 credits per 39 s",
+    "text_to_video_8s_1080p": "20 credits"
   }
 }

@@ -97,8 +97,8 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{FONT},66,{BRAND['white']},{BRAND['white']},{BRAND['box']},&H64000000,-1,0,0,0,100,100,0,0,3,18,0,2,80,80,500,1
-Style: Key,{FONT},70,{BRAND['accent']},{BRAND['accent']},{BRAND['box']},&H00000000,-1,0,0,0,100,100,1,0,3,26,0,2,80,80,660,1
+Style: Cap,{FONT},66,{BRAND['white']},{BRAND['white']},{BRAND['box']},&H64000000,-1,0,0,0,100,100,0,0,3,18,0,2,80,80,420,1
+Style: Key,{FONT},70,{BRAND['accent']},{BRAND['accent']},{BRAND['box']},&H00000000,-1,0,0,0,100,100,1,0,3,26,0,2,80,80,560,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
