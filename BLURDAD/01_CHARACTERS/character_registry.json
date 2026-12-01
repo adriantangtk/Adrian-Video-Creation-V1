@@ -9,7 +9,7 @@
       "role": "Lead researcher & reluctant dad; host and narrator",
       "age_phase": "adult (about 30s)",
       "appearance": "Owner's own likeness (authorised by owner): dark tousled hair, dark rectangular glasses",
-      "wardrobe": "Woodland-camo open-front field vest with BLURDAD name patch, olive safari shirt with rolled sleeves, khaki cargo trousers, binoculars on black strap, black watch",
+      "wardrobe": "Olive safari field shirt with BLURDAD name patch, rolled sleeves, khaki cargo trousers, binoculars on black strap, black watch",
       "traits": [
         "curious",
         "confused",
@@ -35,9 +35,9 @@
         "hold baby safely as a supervised caregiver"
       ],
       "generation_tool": "HeyGen photo avatar from approved still (needs owner OK + avatar consent flow) or existing owner avatar",
-      "approved_reference": "references/BD-CHAR-A_camo_v09_2.png (from owner photo BD-CHAR-A_owner_source_v09.jpg)",
-      "version": "v09",
-      "approval_status": "APPROVED by owner 2026-12-01: camo vest v09_2. Earlier sheet-face look kept as unused alternate.",
+      "approved_reference": "references/BD-CHAR-A_explorer_patch_v10_1.png (owner's 'nature explorer' look + patch)",
+      "version": "v10",
+      "approval_status": "APPROVED by owner 2026-12-01: explorer look with patch (v10_1)",
       "voice_settings": {
         "pitchShift": -3.5,
         "expressivenessBoost": 1.0,
@@ -45,13 +45,22 @@
           "[whispers] for suspense",
           "[excited] for reveals",
           "[laughs] sparingly"
-        ]
+        ],
+        "pronunciation_note": "Write the show name as 'Blur Dad' in TTS scripts; 'BLURDAD' as one word was heard as 'Blurred'."
       },
       "voice_direction": "High-energy, wonder-struck wildlife-presenter enthusiasm with hushed suspense beats. Original delivery: no imitation of any real presenter's accent, voice or catchphrases.",
       "heygen": {
-        "avatar_group_id": "15794b0b049d1d3de34ce95052220e96",
-        "active_look_id": "bd5c99fa3912b0239ca9ce139cbd85e3",
-        "alternate_look_id_sheet_face": "15794b0b049d1d3de34ce95052220e96"
+        "avatar_group_id": "e0387f3611fb4a0ba7b2eac86d4a3e2f",
+        "active_look_id": "18780c9940701d2bc263c1be6005c749",
+        "render_settings": {
+          "engine": "heygen-avatar-6 (Pro)",
+          "reference_look_id": "0e2a4300d68c4067baf8fb5132658c96 (owner digital twin, real motion)",
+          "motion_expressiveness": "less"
+        },
+        "retired_looks": {
+          "camo_vest": "bd5c99fa3912b0239ca9ce139cbd85e3",
+          "sheet_face": "15794b0b049d1d3de34ce95052220e96"
+        }
       }
     },
     {
