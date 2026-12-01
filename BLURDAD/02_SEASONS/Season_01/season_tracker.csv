@@ -1,0 +1,21 @@
+episode_id,title,topic,age_phase,arc_block,status,blockers
+S01E01,The Milk Goblin,Hunger cues and responsive feeding,0-3m (newborn variant),Introduce,SCRIPT DRAFT,Research page verification blocked; Gate A cast; Gate B script/budget
+S01E02,The Screaming Siren,Crying as communication,0-3m,Introduce,IDEA,
+S01E03,The Sleep Saboteur,Infant sleep rhythms,0-3m,Introduce,IDEA,Safe-sleep visual review required
+S01E04,The Milk Drunk,Fullness and feeding cues,0-3m,Introduce,IDEA,
+S01E05,The Velcro Baby,Comfort and attachment,0-3m,Introduce,IDEA,
+S01E06,The Hand Eater,Oral sensory exploration,2-4m,Escalate,IDEA,
+S01E07,The Spit-Up Specialist,Spit-up and relevant warning signs,0-4m,Escalate,IDEA,
+S01E08,The Silent Observer,Vision and social attention,0-3m,Escalate,IDEA,
+S01E09,The Human Alarm Clock,Infant sleep variability,0-6m,Escalate,IDEA,Safe-sleep visual review required
+S01E10,The Contact Nap,Comfort and safe sleep,0-4m,Escalate,IDEA,Safe-sleep visual review required
+S01E11,The Drool Factory,Saliva and oral development,3-6m,Broaden,IDEA,
+S01E12,The Tiny Philosopher,Attention and sensory learning,2-5m,Broaden,IDEA,
+S01E13,The Reflex Machine,Early reflexes,0-3m,Broaden,IDEA,
+S01E14,The Tummy-Time Tyrant,Supervised awake tummy time,0-4m,Broaden,IDEA,
+S01E15,The Smile Dealer,Social smiling,1-3m,Broaden,IDEA,
+S01E16,The Grunting Goblin,Infant sounds and appropriate care,0-3m,Deepen,IDEA,
+S01E17,The Temperature Negotiator,Clothing and overheating,0-6m,Deepen,IDEA,
+S01E18,The Toy Inspector,Safe exploration and play,3-6m,Deepen,IDEA,Choking-hazard visual review required
+S01E19,The Dad Recognition Test,Familiar voices and bonding,0-6m,Deepen,IDEA,
+S01E20,The Greatest Discovery,Responsive caregiving and connection,0-6m,Payoff,IDEA,

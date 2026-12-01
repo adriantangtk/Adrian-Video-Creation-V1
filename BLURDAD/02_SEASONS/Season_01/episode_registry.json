@@ -1,0 +1,398 @@
+{
+  "season": 1,
+  "name": "THE BABY HAS ARRIVED",
+  "episodes": [
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E01",
+      "title": "The Milk Goblin",
+      "topic": "Hunger cues and responsive feeding",
+      "age_phase": "0-3m (newborn variant)",
+      "status": "SCRIPT DRAFT",
+      "blockers": [
+        "Research page verification blocked",
+        "Gate A cast",
+        "Gate B script/budget"
+      ]
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E02",
+      "title": "The Screaming Siren",
+      "topic": "Crying as communication",
+      "age_phase": "0-3m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E03",
+      "title": "The Sleep Saboteur",
+      "topic": "Infant sleep rhythms",
+      "age_phase": "0-3m",
+      "status": "IDEA",
+      "blockers": [
+        "Safe-sleep visual review required"
+      ]
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E04",
+      "title": "The Milk Drunk",
+      "topic": "Fullness and feeding cues",
+      "age_phase": "0-3m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E05",
+      "title": "The Velcro Baby",
+      "topic": "Comfort and attachment",
+      "age_phase": "0-3m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E06",
+      "title": "The Hand Eater",
+      "topic": "Oral sensory exploration",
+      "age_phase": "2-4m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E07",
+      "title": "The Spit-Up Specialist",
+      "topic": "Spit-up and relevant warning signs",
+      "age_phase": "0-4m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E08",
+      "title": "The Silent Observer",
+      "topic": "Vision and social attention",
+      "age_phase": "0-3m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E09",
+      "title": "The Human Alarm Clock",
+      "topic": "Infant sleep variability",
+      "age_phase": "0-6m",
+      "status": "IDEA",
+      "blockers": [
+        "Safe-sleep visual review required"
+      ]
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E10",
+      "title": "The Contact Nap",
+      "topic": "Comfort and safe sleep",
+      "age_phase": "0-4m",
+      "status": "IDEA",
+      "blockers": [
+        "Safe-sleep visual review required"
+      ]
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E11",
+      "title": "The Drool Factory",
+      "topic": "Saliva and oral development",
+      "age_phase": "3-6m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E12",
+      "title": "The Tiny Philosopher",
+      "topic": "Attention and sensory learning",
+      "age_phase": "2-5m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E13",
+      "title": "The Reflex Machine",
+      "topic": "Early reflexes",
+      "age_phase": "0-3m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E14",
+      "title": "The Tummy-Time Tyrant",
+      "topic": "Supervised awake tummy time",
+      "age_phase": "0-4m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E15",
+      "title": "The Smile Dealer",
+      "topic": "Social smiling",
+      "age_phase": "1-3m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E16",
+      "title": "The Grunting Goblin",
+      "topic": "Infant sounds and appropriate care",
+      "age_phase": "0-3m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E17",
+      "title": "The Temperature Negotiator",
+      "topic": "Clothing and overheating",
+      "age_phase": "0-6m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E18",
+      "title": "The Toy Inspector",
+      "topic": "Safe exploration and play",
+      "age_phase": "3-6m",
+      "status": "IDEA",
+      "blockers": [
+        "Choking-hazard visual review required"
+      ]
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E19",
+      "title": "The Dad Recognition Test",
+      "topic": "Familiar voices and bonding",
+      "age_phase": "0-6m",
+      "status": "IDEA",
+      "blockers": []
+    },
+    {
+      "script_version": null,
+      "reference_ids": [],
+      "asset_ids": [],
+      "source_urls": [],
+      "rights": [],
+      "qa": null,
+      "approvals": [],
+      "platform_ids": {},
+      "timestamps": {
+        "created": "2026-12-01"
+      },
+      "episode_id": "S01E20",
+      "title": "The Greatest Discovery",
+      "topic": "Responsive caregiving and connection",
+      "age_phase": "0-6m",
+      "status": "IDEA",
+      "blockers": []
+    }
+  ]
+}

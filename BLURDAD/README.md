@@ -1,0 +1,28 @@
+# BLURDAD — Baby Wildlife. Dad Survival.
+
+Workspace for the BLURDAD series. Source of truth: `00_BRAND_BIBLE/BD_Master_Prompt_v2.0.md`.
+
+## Status (2026-12-01)
+- Workspace, capability matrix, cast registry and Season 1 tracker: initialised.
+- S01E01 The Milk Goblin: **SCRIPT DRAFT**. Full package drafted. Nothing generated, rendered or published.
+- Open gates: **A** (cast identity), **B** (script, storyboard, generation budget). Research verification blocked by network.
+
+## Map
+| Path | What |
+|---|---|
+| `00_BRAND_BIBLE/` | Master prompt v2.0 |
+| `01_CHARACTERS/` | `character_registry.json`, reference-sheet prompts |
+| `02_SEASONS/Season_01/` | `season_tracker.csv` (20 eps), `episode_registry.json`, `Episode_01/` package |
+| `06_AUTOMATION/` | `capability_matrix.md`, `blurdad.py` (registry / validate / status) |
+
+```bash
+python3 BLURDAD/06_AUTOMATION/blurdad.py validate
+```
+
+## Decision log
+| Date | Decision | By |
+|---|---|---|
+| 2026-12-01 | Initialised from master prompt v2.0. Format 9:16 per bible (overrides the repo's landscape-by-default rule for client work). | Claude (default) |
+| 2026-12-01 | Pilot uses a newborn variant of Specimen B (BD-CHAR-B-NB), since hunger-cue content is 0–3 months. | Claude (default, needs Gate A) |
+| 2026-12-01 | Dropped the unsourced "small stomachs" line from the pilot. | Claude (default) |
+| 2026-12-01 | Graphics, captions and assembly will be local (HyperFrames); HeyGen only for host and baby clips. | Claude (default) |

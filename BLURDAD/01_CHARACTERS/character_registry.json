@@ -1,0 +1,40 @@
+{
+  "registry_version": "v01",
+  "updated": "2026-12-01",
+  "note": "Proposed designs only. No reference image generated or approved. Gate A (character identity) is open.",
+  "characters": [
+    {
+      "id": "BD-CHAR-A",
+      "name": "BLURDAD",
+      "role": "Lead host, narrator, rookie field researcher",
+      "age_phase": "adult",
+      "appearance": "Fictional adult male, medium build. Proposal only, unless the owner selects an authorised HeyGen avatar.",
+      "wardrobe": "Khaki safari shirt, olive utility vest, tan field hat; props: notebook, binoculars",
+      "voice_id": null,
+      "voice_direction": "Original conversational documentary delivery: curious, suspenseful, deadpan, warm. No celebrity imitation.",
+      "expressions": ["serious", "whispering", "startled", "confused", "resigned", "delighted", "reflective"],
+      "poses": ["standing", "crouching at a safe distance", "examining notebook", "looking into camera", "pointing at graphic", "holding props"],
+      "allowed_actions": ["narrate", "observe", "react", "hold baby safely as a supervised caregiver"],
+      "generation_tool": "HeyGen avatar (owner-authorised) — to be selected",
+      "approved_reference": null,
+      "version": "v01-proposal",
+      "approval_status": "PENDING GATE A"
+    },
+    {
+      "id": "BD-CHAR-B",
+      "name": "SPECIMEN B",
+      "role": "Recurring fictional baby star. No spoken dialogue.",
+      "age_phase": "default 6-9 months; separate variants needed: BD-CHAR-B-NB (0-3 months) for early Season 1 episodes",
+      "appearance": "Warm medium complexion, fine dark hair, dark curious eyes, round cheeks. Entirely fictional; no real child reference.",
+      "wardrobe": "Simple sage-green romper",
+      "voice_id": null,
+      "expressions": ["neutral", "curious", "delighted", "confused", "surprised", "sleepy", "mischievous-looking", "focused"],
+      "poses": ["awake on back on a safe playmat", "supervised tummy time", "held by caregiver", "age-appropriate sitting (6-9 m variant only)"],
+      "allowed_actions": ["age-appropriate sounds and movements only"],
+      "generation_tool": "HeyGen create_image / image_to_video, or OpenArt — to be tested after Gate B budget",
+      "approved_reference": null,
+      "version": "v01-proposal",
+      "approval_status": "PENDING GATE A"
+    }
+  ]
+}

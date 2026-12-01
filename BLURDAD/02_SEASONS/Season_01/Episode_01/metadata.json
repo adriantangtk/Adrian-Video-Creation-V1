@@ -1,0 +1,27 @@
+{
+  "episode_id": "S01E01",
+  "title": "The Milk Goblin",
+  "version": "v01-draft",
+  "status": "SCRIPT DRAFT",
+  "format": {"aspect": "9:16", "resolution": "1080x1920", "fps": 30, "target_runtime_s": 61},
+  "planned_final_filename": "BD_S01E01_Final_v01_9x16.mp4",
+  "cover": {"text": "OPEN AGAIN?!", "visual": "03:00 clock + tired researcher in field hat"},
+  "ai_disclosure": "Fictional AI-generated documentary parody. Not a real baby or a real experiment.",
+  "platforms": {
+    "tiktok": {
+      "caption": "The smallest customer runs the entire restaurant. 🍼 Early hunger cues: rooting, lip smacking, hands to mouth. Crying is a late cue. What was your baby's funniest feeding habit? Fictional AI-generated documentary parody. #BlurDad #DadLife #BabyDevelopment #ParentingHumor #NewDad",
+      "ai_label": "Turn on TikTok's AI-generated content label (check current rules before posting)",
+      "visibility": "TBD at Gate D",
+      "schedule": "TBD at Gate D"
+    },
+    "youtube_shorts": {
+      "title": "The Milk Goblin: Dad's 3AM Restaurant #Shorts",
+      "description": "Episode 1 of BLURDAD — Baby Wildlife. Dad Survival.\nA rookie researcher investigates the 3 a.m. Milk Goblin.\n\nField note: babies show hunger before crying — rooting, lip smacking, hands to the mouth. Look for a few cues together and follow your baby, not just the clock. Not medical advice; ask your paediatrician about feeding concerns.\n\nSources: [to be added after verification]\n\nFictional AI-generated documentary parody. The baby is not real.\n#BlurDad #DadLife #BabyDevelopment #ParentingHumor",
+      "altered_content_disclosure": "Yes (YouTube 'altered or synthetic content' setting) — confirm current rules before posting",
+      "visibility": "TBD at Gate D",
+      "schedule": "TBD at Gate D"
+    }
+  },
+  "rights": {"music": "TBD (original or licensed)", "sfx": "kit/sfx Pixabay Content License", "fonts": "kit/fonts OFL", "visuals": "HeyGen-generated (owner account) + local graphics"},
+  "approvals": []
+}

@@ -1,0 +1,20 @@
+{
+  "episode_id": "S01E01",
+  "version_checked": "script v01 / storyboard v01 (no render exists)",
+  "date": "2026-12-01",
+  "checks": {
+    "source_support": "BLOCKED — claims matched in search summaries only; pages not opened",
+    "original_humour": "PASS (draft) — no real presenter catchphrases",
+    "baby_dignity": "PASS (draft) — jokes target Dad",
+    "age_match": "PASS (draft) — newborn variant planned; requires BD-CHAR-B-NB approval",
+    "safe_feeding_sleep": "PASS (draft) — no feeding or sleep shown; capped bottle only",
+    "no_real_family_material": "PASS",
+    "synthetic_disclosure": "PASS (draft) — in caption, description and end card",
+    "asset_rights": "PENDING — music not chosen",
+    "visual_anatomy_identity": "NOT CHECKED — nothing rendered",
+    "audio_captions": "NOT CHECKED — SRT timings are estimates",
+    "framing_9x16_runtime": "NOT CHECKED — nothing rendered",
+    "platform_suitability": "PENDING — current TikTok/YouTube AI-label rules not re-checked"
+  },
+  "result": "NOT READY — blocked on research verification, Gate A and Gate B"
+}
