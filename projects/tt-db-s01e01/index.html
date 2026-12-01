@@ -137,13 +137,18 @@
   #prog { position: absolute; left: 0; top: 0; height: 8px; width: 1080px; background: var(--gold); transform-origin: left center; transform: scaleX(0); }
 
   /* ---------- end card ---------- */
-  #end { position: absolute; inset: 0; background: radial-gradient(circle at 50% 42%, #1E4366 0%, var(--navy) 60%, #0B1A2B 100%); clip-path: circle(0% at 50% 46%); }
-  #logoCard { position: absolute; left: 115px; top: 640px; width: 850px; height: 360px; border-radius: 40px; background: #F7F4EE;
-    display: grid; place-items: center; box-shadow: 0 40px 100px rgba(0,0,0,.45); opacity: 0; }
-  #logoCard img { width: 760px; height: auto; }
-  #endLine { position: absolute; left: 390px; top: 1070px; width: 300px; height: 8px; border-radius: 4px; background: var(--gold); }
-  #endCta { position: absolute; left: 60px; right: 60px; top: 1110px; text-align: center; font-weight: 700; font-size: 54px; line-height: 1.2; opacity: 0; }
-  #endUrl { position: absolute; left: 60px; right: 60px; top: 1260px; text-align: center; font-weight: 700; font-size: 38px; color: var(--gold); letter-spacing: .06em; opacity: 0; }
+  #end { position: absolute; inset: 0; background: radial-gradient(ellipse 70% 45% at 50% 30%, #2B3A4C 0%, #172C42 55%, #0E1E30 100%); clip-path: circle(0% at 50% 46%); }
+  #endPhoto { position: absolute; left: 0; top: 96px; width: 1080px; height: 1344px; overflow: hidden; opacity: 0;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 62%, transparent 90%), linear-gradient(90deg, transparent 0%, #000 16%, #000 84%, transparent 100%);
+    -webkit-mask-composite: source-in; mask-composite: intersect; }
+  #endPhoto img { width: 1080px; height: 1344px; display: block; transform-origin: 50% 30%; }
+  #handle { position: absolute; left: 60px; right: 60px; top: 1070px; text-align: center; font-weight: 800; font-size: 76px;
+    letter-spacing: -.01em; color: var(--gold); text-shadow: 0 6px 30px rgba(0,0,0,.5); }
+  #handleLine { position: absolute; left: 290px; top: 1172px; width: 500px; height: 7px; border-radius: 4px; background: var(--gold); }
+  #endCta { position: absolute; left: 60px; right: 60px; top: 1196px; text-align: center; font-weight: 700; font-size: 46px; line-height: 1.2; opacity: 0; }
+  #logoCard { position: absolute; left: 320px; top: 1288px; width: 440px; height: 150px; border-radius: 24px; background: #D7BDA9;
+    display: grid; place-items: center; box-shadow: 0 20px 50px rgba(0,0,0,.4); opacity: 0; }
+  #logoCard img { width: 330px; height: auto; }
 </style>
 </head>
 <body>
@@ -213,10 +218,11 @@
   <div id="prog"></div>
 
   <div id="end">
+    <div id="endPhoto"><img src="img/adrian.jpg" alt="Adrian" /></div>
+    <div id="handle">@Therealadriantang</div>
+    <div id="handleLine"></div>
+    <div id="endCta">Follow for practical workplace insights</div>
     <div id="logoCard"><img src="img/logo.png" alt="Thriving Talents" /></div>
-    <div id="endLine"></div>
-    <div id="endCta">Follow for practical<br/>workplace insights</div>
-    <div id="endUrl">THRIVINGTALENTS.COM</div>
   </div>
 
   <!-- audio: voice + music bed + one list of SFX cues -->
@@ -363,13 +369,16 @@
   tl.fromTo("#igH .q", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: .45, ease: "back.out(1.6)" }, 35.6);
   tl.to("#cam", { scale: 1.08, duration: 3.2, ease: "power1.inOut" }, 35.5);  // slow push-in for the close
 
-  // ===== END CARD: iris reveal 38.95-42 =====
+  // ===== END CARD: iris reveal 38.95-42, HD photo + handle =====
+  tl.set("#handleLine", { scaleX: 0 }, 0);
+  tl.set("#handle", { clipPath: "inset(0 100% 0 0)" }, 0);
   tl.to("#end", { clipPath: "circle(120% at 50% 46%)", duration: .7, ease: "power3.inOut" }, 38.95);
-  tl.fromTo("#logoCard", { opacity: 0, y: 80, scale: .85 }, { opacity: 1, y: 0, scale: 1, duration: .6, ease: "back.out(1.6)" }, 39.35);
-  tl.to("#endLine", { scaleX: 1, duration: .45, ease: "power3.out" }, 39.8);
-  tl.fromTo("#endCta", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .45, ease: "power2.out" }, 39.95);
-  tl.fromTo("#endUrl", { opacity: 0 }, { opacity: 1, duration: .4 }, 40.3);
-  tl.to("#logoCard", { scale: 1.03, duration: 1.6, ease: "sine.inOut" }, 40.0);
+  tl.fromTo("#endPhoto", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: .7, ease: "power3.out" }, 39.1);
+  tl.fromTo("#endPhoto img", { scale: 1.0 }, { scale: 1.035, duration: 2.9, ease: "sine.out" }, 39.1);
+  tl.to("#handle", { clipPath: "inset(0 0% 0 0)", duration: .55, ease: "power2.inOut" }, 39.55);
+  tl.to("#handleLine", { scaleX: 1, duration: .45, ease: "power3.out" }, 39.95);
+  tl.fromTo("#endCta", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .4, ease: "power2.out" }, 40.15);
+  tl.fromTo("#logoCard", { opacity: 0, y: 30, scale: .9 }, { opacity: 1, y: 0, scale: 1, duration: .45, ease: "back.out(1.7)" }, 40.4);
 
   // ===== CAPTIONS: one line at a time, active word in gold =====
   const caps = $("#caps");
