@@ -1,5 +1,5 @@
 {
-  "registry_version": "v02",
+  "registry_version": "v03",
   "updated": "2026-12-01",
   "note": "v02 adopts the owner's character sheet (references/BD_CharacterSheet_v01_owner.webp) as the canonical design. Gate A design accepted by owner; production use waits on the owner's confirmation that both faces are AI-generated (not a real person or child).",
   "characters": [
@@ -10,16 +10,44 @@
       "age_phase": "adult (about 30s)",
       "appearance": "Southeast Asian man, short swept dark hair, light stubble/moustache, furrowed worried-curious brow",
       "wardrobe": "Olive/khaki field shirt with 'BLURDAD' chest patch, black digital watch, binoculars on neck strap. No hat (the safari hat belongs to the mascot).",
-      "traits": ["curious", "confused", "determined", "sleep deprived"],
+      "traits": [
+        "curious",
+        "confused",
+        "determined",
+        "sleep deprived"
+      ],
       "special_skills": "Observation, Google research, survival (maybe)",
       "catchphrase": "Wait... what was that again?",
-      "voice_id": null,
-      "expressions": ["serious", "whispering", "startled", "confused", "resigned", "delighted", "reflective"],
-      "allowed_actions": ["narrate", "observe", "react", "hold baby safely as a supervised caregiver"],
+      "voice_id": "9201e6956e55410aab05f15f6e0b2f6a",
+      "expressions": [
+        "serious",
+        "whispering",
+        "startled",
+        "confused",
+        "resigned",
+        "delighted",
+        "reflective"
+      ],
+      "allowed_actions": [
+        "narrate",
+        "observe",
+        "react",
+        "hold baby safely as a supervised caregiver"
+      ],
       "generation_tool": "HeyGen photo avatar from approved still (needs owner OK + avatar consent flow) or existing owner avatar",
-      "approved_reference": "references/BD-CHAR-A_crop_v01.png (from owner sheet v01)",
+      "approved_reference": "references/BD-CHAR-A_host_portrait_v08_1.png (character-sheet face, waist-up, patch text corrected)",
       "version": "v02",
-      "approval_status": "DESIGN APPROVED (owner sheet v01) — pending confirmation the face is AI-generated or authorised"
+      "approval_status": "APPROVED by owner 2026-12-01: character-sheet face (AI-generated). Twin-based looks rejected.",
+      "voice_settings": {
+        "pitchShift": -3.5,
+        "expressivenessBoost": 1.0,
+        "audio_tags": [
+          "[whispers] for suspense",
+          "[excited] for reveals",
+          "[laughs] sparingly"
+        ]
+      },
+      "voice_direction": "High-energy, wonder-struck wildlife-presenter enthusiasm with hushed suspense beats. Original delivery: no imitation of any real presenter's accent, voice or catchphrases."
     },
     {
       "id": "BD-CHAR-B",
@@ -28,17 +56,38 @@
       "age_phase": "6-9 months (canonical)",
       "appearance": "Warm medium complexion, fine dark hair with side fringe, dark eyes, round cheeks, big open smile",
       "wardrobe": "Cream short-sleeve romper with brown teddy-bear print",
-      "traits": ["curious", "mischievous", "adorable", "unpredictable"],
-      "signature_moves": ["finger chewing", "sudden laughter", "expert escape artist", "sleep sabotage"],
-      "signature_expression": "Wide-eyed peek over the edge of a blanket/table — 'The plot thickens...'",
+      "traits": [
+        "curious",
+        "mischievous",
+        "adorable",
+        "unpredictable"
+      ],
+      "signature_moves": [
+        "finger chewing",
+        "sudden laughter",
+        "expert escape artist",
+        "sleep sabotage"
+      ],
+      "signature_expression": "Wide-eyed peek over the edge of a blanket/table \u2014 'The plot thickens...'",
       "voice_id": null,
-      "expressions": ["happy", "curious", "confused", "fussy", "sleepy"],
-      "allowed_actions": ["age-appropriate sounds and movements only", "awake tummy time on firm surface (supervised)", "supported/independent sitting", "early crawling"],
+      "expressions": [
+        "happy",
+        "curious",
+        "confused",
+        "fussy",
+        "sleepy"
+      ],
+      "allowed_actions": [
+        "age-appropriate sounds and movements only",
+        "awake tummy time on firm surface (supervised)",
+        "supported/independent sitting",
+        "early crawling"
+      ],
       "safety_notes": "Do not reuse the sheet's 'Sleepy' panel for sleep scenes (soft bedding/blanket). Sleep visuals: firm flat empty surface, on back. Blanket prop only for awake, supervised play.",
-      "generation_tool": "HeyGen image_to_video / create_image from approved still — continuity not guaranteed",
+      "generation_tool": "HeyGen image_to_video / create_image from approved still \u2014 continuity not guaranteed",
       "approved_reference": "references/BD-CHAR-B_crop_v01.png (from owner sheet v01)",
       "version": "v02",
-      "approval_status": "DESIGN APPROVED (owner sheet v01) — pending confirmation the baby is AI-generated, not a real child"
+      "approval_status": "DESIGN APPROVED (owner sheet v01) \u2014 pending confirmation the baby is AI-generated, not a real child"
     },
     {
       "id": "BD-CHAR-B-NB",
@@ -47,7 +96,11 @@
       "age_phase": "about 1 month",
       "appearance": "Derived from BD-CHAR-B: same complexion, hair and eyes, newborn proportions",
       "wardrobe": "Cream teddy-bear sleepsuit (matches canonical romper)",
-      "allowed_actions": ["lying awake on back", "cradled by adult", "rooting, hand-to-mouth, lip movements"],
+      "allowed_actions": [
+        "lying awake on back",
+        "cradled by adult",
+        "rooting, hand-to-mouth, lip movements"
+      ],
       "generation_tool": "To generate from BD-CHAR-B after Gate B budget",
       "approved_reference": null,
       "version": "v01-proposal",
@@ -63,6 +116,15 @@
       "approval_status": "DESIGN APPROVED (owner sheet v01)"
     }
   ],
-  "props": ["grey plush elephant (favourite toy)", "baby bottle (capped; never shown in use)", "teal pacifier", "grey blanket (awake play only)"],
-  "brand_lines": ["Baby Wildlife. Dad Survival.", "Same team. New investigation. Every episode.", "Mission: understand the baby!"]
+  "props": [
+    "grey plush elephant (favourite toy)",
+    "baby bottle (capped; never shown in use)",
+    "teal pacifier",
+    "grey blanket (awake play only)"
+  ],
+  "brand_lines": [
+    "Baby Wildlife. Dad Survival.",
+    "Same team. New investigation. Every episode.",
+    "Mission: understand the baby!"
+  ]
 }
