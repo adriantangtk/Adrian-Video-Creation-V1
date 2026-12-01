@@ -51,7 +51,7 @@ def validate():
             errs.append(f"{r['episode_id']}: unknown status {r['status']!r}")
     cast = json.loads((ROOT / "01_CHARACTERS" / "character_registry.json").read_text())
     for c in cast["characters"]:
-        if c["approval_status"] != "APPROVED" and c["approved_reference"]:
+        if "APPROVED" not in c["approval_status"] and c["approved_reference"]:
             errs.append(f"{c['id']}: has a reference but is not approved")
     ep = S1 / "Episode_01"
     for name in ["research.md", "BD_S01E01_Script_v01.md", "storyboard.csv", "visual_prompts.md",

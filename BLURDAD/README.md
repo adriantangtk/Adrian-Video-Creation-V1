@@ -26,3 +26,5 @@ python3 BLURDAD/06_AUTOMATION/blurdad.py validate
 | 2026-12-01 | Pilot uses a newborn variant of Specimen B (BD-CHAR-B-NB), since hunger-cue content is 0–3 months. | Claude (default, needs Gate A) |
 | 2026-12-01 | Dropped the unsourced "small stomachs" line from the pilot. | Claude (default) |
 | 2026-12-01 | Graphics, captions and assembly will be local (HyperFrames); HeyGen only for host and baby clips. | Claude (default) |
+| 2026-12-01 | Adopted owner's character sheet v01 as canonical cast (BLURDAD, Specimen B 6–9 m, croc mascot). Crops in `01_CHARACTERS/references/`. | Owner |
+| 2026-12-01 | Sheet's "Sleepy" panel not to be reused for sleep scenes (soft bedding). | Claude (safety) |
