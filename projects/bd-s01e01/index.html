@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  @font-face { font-family: "Inter"; font-weight: 500; src: url("fonts/inter-latin-500-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-weight: 700; src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Mono"; font-weight: 700; src: url("fonts/jetbrains-mono-latin-700-normal.woff2") format("woff2"); }
+  :root { --olive:#3E4A2A; --dark:#1C2113; --khaki:#D6B27A; --cream:#F3EAD3; --red:#C8322A; --ink:#2B2117; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #root { width: 100%; height: 100%; position: relative; font-family: "Inter", Arial, sans-serif; color: #fff; }
+  .full { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+  #vignette { position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.45) 100%); }
+
+  /* captions */
+  .cap { position: absolute; left: 90px; width: 900px; top: 1290px; text-align: center; }
+  .cap span { display: inline-block; padding: 14px 26px; border-radius: 18px; background: rgba(20,24,12,.72);
+    font-weight: 700; font-size: 54px; line-height: 1.18; color: #fff; }
+
+  /* title */
+  #title { position: absolute; left: 60px; width: 960px; top: 930px; text-align: center; }
+  #title .big { font-weight: 700; font-size: 168px; letter-spacing: -2px; color: var(--khaki);
+    text-shadow: 0 6px 0 var(--dark), 0 0 40px rgba(0,0,0,.6); line-height: 1; }
+  #title .tag { display: inline-block; margin-top: 18px; padding: 12px 26px; background: var(--olive);
+    border: 3px solid var(--khaki); font-family: "Mono"; font-size: 40px; color: var(--cream); letter-spacing: 2px; }
+
+  /* clock */
+  .clock { position: absolute; left: 60px; top: 270px; padding: 18px 30px 14px; background: rgba(10,10,8,.82);
+    border: 3px solid #3a3a30; border-radius: 16px; font-family: "Mono"; color: #FF4B3E; font-size: 120px; line-height: 1;
+    text-shadow: 0 0 22px rgba(255,75,62,.7); }
+  .clock small { font-size: 40px; margin-left: 10px; }
+
+  /* ID card */
+  #idcard { position: absolute; left: 90px; top: 960px; width: 900px; padding: 26px 34px; background: var(--cream);
+    color: var(--ink); border: 4px solid var(--ink); border-radius: 10px; box-shadow: 0 14px 40px rgba(0,0,0,.45); }
+  #idcard .hd { font-family: "Mono"; font-size: 28px; letter-spacing: 3px; color: var(--olive); }
+  #idcard .nm { font-weight: 700; font-size: 66px; line-height: 1.05; margin: 6px 0 12px; }
+  #idcard .row { font-family: "Mono"; font-size: 30px; line-height: 1.5; }
+  #idcard .stamp { position: absolute; right: 28px; top: 22px; border: 4px solid var(--red); color: var(--red);
+    font-family: "Mono"; font-size: 30px; padding: 4px 12px; transform: rotate(8deg); }
+
+  /* cue labels */
+  .cue { position: absolute; left: 60px; top: 280px; padding: 16px 28px; background: var(--khaki); color: var(--ink);
+    font-family: "Mono"; font-size: 46px; border: 4px solid var(--ink); border-radius: 8px; }
+  .cue b { color: var(--red); }
+  #order { position: absolute; left: 140px; width: 800px; top: 960px; text-align: center; border: 10px solid var(--red);
+    color: var(--red); font-family: "Mono"; font-size: 92px; line-height: 1.05; padding: 18px 10px; background: rgba(243,234,211,.86);
+    transform: rotate(-7deg); }
+
+  /* threat meter */
+  #meter { position: absolute; left: 60px; top: 260px; width: 960px; padding: 24px 28px; background: rgba(12,14,8,.86);
+    border: 3px solid var(--khaki); border-radius: 14px; }
+  #meter .lb { font-family: "Mono"; font-size: 34px; color: var(--khaki); letter-spacing: 1px; }
+  #meter .bar { display: flex; gap: 10px; margin: 18px 0 10px; }
+  #meter .seg { flex: 1; height: 52px; border-radius: 6px; background: #2b2f22; }
+  #meter .lv { display: flex; justify-content: space-between; font-family: "Mono"; font-size: 30px; color: #bdb59c; }
+  #meter .lv .hi { color: #FF4B3E; }
+  #meter .ft { font-size: 24px; color: #9d977f; margin-top: 8px; }
+
+  /* field note card */
+  #note { position: absolute; left: 70px; top: 250px; width: 940px; padding: 40px 46px 44px; background: var(--cream);
+    color: var(--ink); border-radius: 12px; border: 4px solid var(--ink); box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+  #note .hd { font-family: "Mono"; font-size: 30px; letter-spacing: 3px; color: var(--olive); }
+  #note h2 { font-weight: 700; font-size: 76px; line-height: 1.05; margin: 8px 0 26px; }
+  #note .it { display: flex; align-items: center; gap: 24px; margin: 16px 0; font-weight: 700; font-size: 54px; }
+  #note .n { width: 74px; height: 74px; border-radius: 50%; background: var(--olive); color: var(--cream);
+    display: flex; align-items: center; justify-content: center; font-family: "Mono"; font-size: 40px; flex: none; }
+  #note .sub { font-weight: 500; font-size: 34px; color: #6b5d48; }
+  #note .late { margin-top: 26px; padding: 18px 22px; border: 4px dashed var(--red); color: var(--red);
+    font-family: "Mono"; font-size: 46px; text-align: center; }
+  #note .tip { margin-top: 26px; font-weight: 700; font-size: 44px; line-height: 1.25; color: var(--olive); text-align: center; }
+
+  /* end card */
+  #end { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 35%, #4d5c33 0%, #1C2113 75%); text-align: center; }
+  #end img { position: absolute; left: 250px; top: 330px; width: 580px; height: 398px; object-fit: cover; border-radius: 28px;
+    border: 6px solid var(--khaki); }
+  #end .big { position: absolute; left: 0; width: 1080px; top: 790px; font-weight: 700; font-size: 150px; color: var(--khaki);
+    letter-spacing: -2px; text-shadow: 0 6px 0 #0d1009; }
+  #end .tl { position: absolute; left: 0; width: 1080px; top: 975px; font-weight: 700; font-size: 52px; color: var(--cream); }
+  #end .ep { position: absolute; left: 0; width: 1080px; top: 1070px; font-family: "Mono"; font-size: 38px; color: var(--khaki); }
+  #end .ds { position: absolute; left: 110px; width: 860px; top: 1300px; font-size: 32px; line-height: 1.35; color: #c9c2a8; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="74.5" data-fps="30" data-width="1080" data-height="1920">
+
+  <!-- FOOTAGE -->
+  <video id="v1"  class="full clip" src="media/sc01.mp4"  muted playsinline data-start="0"     data-duration="9.9"   data-track-index="0"></video>
+  <video id="v2"  class="full clip" src="media/sc02.mp4"  muted playsinline data-start="9.9"   data-duration="4.45"  data-track-index="0"></video>
+  <video id="v3"  class="full clip" src="media/sc03.mp4"  muted playsinline data-start="14.35" data-duration="9.6"   data-track-index="0"></video>
+  <video id="v4a" class="full clip" src="media/sc04a.mp4" muted playsinline data-start="23.95" data-duration="4.3"   data-track-index="0"></video>
+  <video id="v4b" class="full clip" src="media/sc04b.mp4" muted playsinline data-start="28.25" data-duration="1.35"  data-track-index="0"></video>
+  <video id="v4c" class="full clip" src="media/sc04c.mp4" muted playsinline data-start="29.6"  data-duration="4.7"   data-track-index="0"></video>
+  <video id="v5"  class="full clip" src="media/sc05.mp4"  muted playsinline data-start="34.3"  data-duration="6.85"  data-track-index="0"></video>
+  <img   id="bg6" class="full clip" src="media/sc06_bg.jpg" data-start="41.15" data-duration="14.45" data-track-index="0" />
+  <video id="v7"  class="full clip" src="media/sc07.mp4"  muted playsinline data-start="55.6"  data-duration="7.8"   data-track-index="0"></video>
+  <video id="v8"  class="full clip" src="media/sc08.mp4"  muted playsinline data-start="63.4"  data-duration="7.6"   data-track-index="0"></video>
+  <div id="vignette" class="clip" data-start="0" data-duration="71" data-track-index="1"></div>
+
+  <!-- GRAPHICS -->
+  <div id="title" class="clip" data-start="0" data-duration="2.9" data-track-index="2">
+    <div class="big">BLURDAD</div>
+    <div class="tag">EPISODE 1 · THE MILK GOBLIN</div>
+  </div>
+
+  <div id="clock1" class="clock clip" data-start="10.0" data-duration="4.35" data-track-index="2">03:00<small>AM</small></div>
+
+  <div id="idcard" class="clip" data-start="16.8" data-duration="7.15" data-track-index="2">
+    <div class="stamp">CONFIRMED</div>
+    <div class="hd">FIELD ID · SPECIMEN B</div>
+    <div class="nm">“The Milk Goblin”</div>
+    <div class="row">AGE ......... ~1 MONTH</div>
+    <div class="row">DIET ........ MILK. CONSTANTLY.</div>
+    <div class="row">ACTIVE ...... 24 HOURS</div>
+  </div>
+
+  <div id="cue1" class="cue clip" data-start="26.99" data-duration="1.26" data-track-index="2"><b>CUE 1</b> · ROOTING</div>
+  <div id="cue2" class="cue clip" data-start="28.25" data-duration="1.35" data-track-index="2"><b>CUE 2</b> · LIP SMACK</div>
+  <div id="cue3" class="cue clip" data-start="29.6"  data-duration="4.7"  data-track-index="2"><b>CUE 3</b> · HANDS TO MOUTH</div>
+  <div id="order" class="clip" data-start="31.94" data-duration="2.36" data-track-index="3">ORDER<br>PLACED</div>
+
+  <div id="meter" class="clip" data-start="36.4" data-duration="4.75" data-track-index="2">
+    <div class="lb">THREAT LEVEL TO DAD'S SANITY</div>
+    <div class="bar"><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div>
+    <div class="lv"><span>LOW</span><span>MEDIUM</span><span class="hi">HIGH</span></div>
+    <div class="ft">*Fictional. Not a real measurement.</div>
+  </div>
+
+  <div id="note" class="clip" data-start="41.15" data-duration="14.45" data-track-index="2">
+    <div class="hd">FIELD NOTE #1 · RESEARCH FINDING</div>
+    <h2>Early hunger cues</h2>
+    <div class="it" id="i1"><div class="n">1</div><div>Rooting<div class="sub">head turns, mouth opens</div></div></div>
+    <div class="it" id="i2"><div class="n">2</div><div>Lip smacking</div></div>
+    <div class="it" id="i3"><div class="n">3</div><div>Hands to mouth</div></div>
+    <div class="late" id="late">CRYING = A LATE CUE</div>
+    <div class="tip" id="tip">Watch a few cues together.<br>Follow the baby, not just the clock.</div>
+  </div>
+
+  <div id="clock2" class="clock clip" data-start="69.4" data-duration="1.6" data-track-index="2">05:00?!</div>
+
+  <div id="end" class="clip" data-start="70.99" data-duration="3.51" data-track-index="4">
+    <img src="img/croc.png" alt="" />
+    <div class="big">BLURDAD</div>
+    <div class="tl">Baby Wildlife. Dad Survival.</div>
+    <div class="ep">S01E01 · THE MILK GOBLIN</div>
+    <div class="ds">Fictional AI-generated documentary parody. The baby is not real. General information only, not medical advice.</div>
+  </div>
+
+  <div id="caps"></div>
+
+  <!-- VOICE -->
+  <audio id="vo1" data-role="voice" src="vo/vo1.wav" data-start="0"     data-volume="1"></audio>
+  <audio id="vo2" data-role="voice" src="vo/vo2.wav" data-start="9.9"   data-volume="1"></audio>
+  <audio id="vo3" data-role="voice" src="vo/vo3.wav" data-start="14.45" data-volume="1"></audio>
+  <audio id="vo4" data-role="voice" src="vo/vo4.wav" data-start="24.0"  data-volume="1"></audio>
+  <audio id="vo5" data-role="voice" src="vo/vo5.wav" data-start="34.3"  data-volume="1"></audio>
+  <audio id="vo6" data-role="voice" src="vo/vo6.wav" data-start="41.3"  data-volume="1"></audio>
+  <audio id="vo7" data-role="voice" src="vo/vo7.wav" data-start="55.9"  data-volume="1"></audio>
+  <audio id="vo8" data-role="voice" src="vo/vo8.wav" data-start="63.4"  data-volume="1"></audio>
+
+  <!-- MUSIC BED (pre-mixed: jungle -> music box -> silence -> pizzicato -> lullaby) -->
+  <audio id="bed" src="music/bed.mp3" data-start="0" data-volume="0.9"></audio>
+
+  <!-- SFX -->
+  <audio id="f1"  src="sfx/sx-impact-bass-2.wav"     data-start="0.0"   data-volume="0.7"></audio>
+  <audio id="f2"  src="sfx/sx-whoosh-cinematic.wav"  data-start="9.75"  data-volume="0.5"></audio>
+  <audio id="f3"  src="sfx/sx-click.wav"             data-start="10.0"  data-volume="0.6"></audio>
+  <audio id="f4"  src="sfx/sx-click.wav"             data-start="14.35" data-volume="0.6"></audio>
+  <audio id="f5"  src="sfx/sx-pop.wav"               data-start="16.8"  data-volume="0.5"></audio>
+  <audio id="f6"  src="sfx/sx-pop.wav"               data-start="26.99" data-volume="0.5"></audio>
+  <audio id="f7"  src="sfx/sx-pop-2.wav"             data-start="28.25" data-volume="0.5"></audio>
+  <audio id="f8"  src="sfx/sx-pop-3.wav"             data-start="29.6"  data-volume="0.5"></audio>
+  <audio id="f9"  src="sfx/sx-impact-bass-1.wav"     data-start="31.9"  data-volume="0.6"></audio>
+  <audio id="f10" src="sfx/sx-whoosh.wav"            data-start="34.2"  data-volume="0.4"></audio>
+  <audio id="f11" src="sfx/sx-click-hi.wav"          data-start="36.6"  data-volume="0.4"></audio>
+  <audio id="f12" src="sfx/sx-click-hi.wav"          data-start="36.9"  data-volume="0.4"></audio>
+  <audio id="f13" src="sfx/sx-click-hi.wav"          data-start="37.2"  data-volume="0.4"></audio>
+  <audio id="f14" src="sfx/sx-glitch-3.wav"          data-start="38.05" data-volume="0.45"></audio>
+  <audio id="f15" src="sfx/sx-whoosh-soft.wav"       data-start="41.1"  data-volume="0.5"></audio>
+  <audio id="f16" src="sfx/sx-pop.wav"               data-start="45.82" data-volume="0.45"></audio>
+  <audio id="f17" src="sfx/sx-pop-2.wav"             data-start="46.93" data-volume="0.45"></audio>
+  <audio id="f18" src="sfx/sx-pop-3.wav"             data-start="48.25" data-volume="0.45"></audio>
+  <audio id="f19" src="sfx/sx-ping.wav"              data-start="49.66" data-volume="0.4"></audio>
+  <audio id="f20" src="sfx/sx-sparkle.wav"           data-start="51.4"  data-volume="0.35"></audio>
+  <audio id="f21" src="sfx/sx-whoosh-soft.wav"       data-start="55.55" data-volume="0.4"></audio>
+  <audio id="f22" src="sfx/sx-whoosh.wav"            data-start="63.3"  data-volume="0.35"></audio>
+  <audio id="f23" src="sfx/sx-click-hi.wav"          data-start="69.4"  data-volume="0.4"></audio>
+  <audio id="f24" src="sfx/sx-chime.wav"             data-start="71.0"  data-volume="0.5"></audio>
+</div>
+
+<script>
+  // captions: [start, end, text] — timed from the voice track word timestamps
+  const CAPS = [
+    [0.30, 2.80, "Welcome to Episode One of BLURDAD!"], [2.90, 4.35, "I'm your field researcher,"],
+    [4.40, 5.95, "and in today's episode…"], [6.05, 8.25, "we track the most demanding creature"], [8.30, 9.90, "in this entire house."],
+    [10.20, 11.90, "It's 3 a.m."], [12.10, 14.30, "The restaurant… has reopened."],
+    [14.79, 16.70, "And there she is!"], [16.84, 18.15, "The Milk Goblin!"], [18.20, 19.30, "No reservation."],
+    [19.40, 20.80, "No payment."], [21.00, 23.75, "Extremely vocal management feedback."],
+    [24.30, 25.35, "Don't move."], [25.40, 26.90, "Watch closely…"], [26.99, 28.15, "The head turns."],
+    [28.22, 29.20, "The lips smack."], [29.25, 30.80, "And the tiny fist…"], [30.87, 31.90, "approaches the mouth."],
+    [31.94, 34.25, "The order… has been placed!"],
+    [34.55, 37.75, "I have prepared the finest service in the land!"], [38.05, 39.05, "The customer…"],
+    [39.10, 41.10, "has declined to leave a review."],
+    [41.64, 42.95, "Here's the incredible thing."], [43.05, 44.25, "Babies tell you they're hungry"],
+    [44.29, 45.70, "long before they cry."], [45.82, 46.85, "Rooting."], [46.93, 48.15, "Lip smacking."],
+    [48.25, 49.55, "Hands to the mouth."], [49.66, 51.30, "Crying is a late signal."],
+    [51.41, 53.25, "So watch for a few cues together…"], [53.29, 54.30, "and follow the baby,"], [54.36, 55.55, "not just the clock."],
+    [56.20, 56.90, "To me…"], [56.92, 58.70, "it's another night shift."], [58.84, 60.05, "To this little one…"],
+    [60.08, 61.45, "it's someone showing up,"], [61.53, 63.20, "every single time."],
+    [63.70, 65.25, "Research complete!"], [65.40, 67.80, "The restaurant opens again tomorrow."],
+    [67.92, 69.40, "And apparently…"], [69.46, 70.95, "in two hours."]
+  ];
+  const capsEl = document.getElementById("caps");
+  CAPS.forEach(([s, e, t], i) => {
+    const d = document.createElement("div");
+    d.className = "cap clip"; d.id = "cap" + i;
+    d.dataset.start = s; d.dataset.duration = (e - s).toFixed(2); d.dataset.trackIndex = 5;
+    d.innerHTML = "<span>" + t + "</span>";
+    capsEl.appendChild(d);
+  });
+
+  const tl = gsap.timeline({ paused: true });
+  // title slam
+  tl.fromTo("#title .big", { scale: 1.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 0.05);
+  tl.fromTo("#title .tag", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 0.4);
+  tl.to("#title", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, 2.55);
+  // clocks
+  tl.fromTo("#clock1", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 10.0);
+  tl.fromTo("#clock2", { scale: 0.6, opacity: 0, rotation: -6 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.25, ease: "back.out(2)" }, 69.4);
+  // ID card
+  tl.fromTo("#idcard", { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 16.8);
+  tl.fromTo("#idcard .stamp", { scale: 2.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "expo.out" }, 17.6);
+  // cue labels
+  ["#cue1", "#cue2", "#cue3"].forEach((s, k) =>
+    tl.fromTo(s, { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.2, ease: "power3.out" }, [26.99, 28.25, 29.6][k]));
+  tl.fromTo("#order", { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "expo.out" }, 31.94);
+  // threat meter fills segment by segment, HIGH blinks
+  tl.fromTo("#meter", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 36.4);
+  const segCols = ["#7FA650", "#B5B04A", "#D99A3A", "#E0642F", "#E23A2A"];
+  document.querySelectorAll("#meter .seg").forEach((el, k) =>
+    tl.to(el, { backgroundColor: segCols[k], duration: 0.12 }, 36.6 + k * 0.3));
+  tl.to("#meter .hi", { opacity: 0.2, duration: 0.18, yoyo: true, repeat: 7, ease: "none" }, 38.2);
+  // field note
+  tl.fromTo("#note", { y: 60, opacity: 0, rotation: -2 }, { y: 0, opacity: 1, rotation: 0, duration: 0.45, ease: "power3.out" }, 41.15);
+  [["#i1", 45.82], ["#i2", 46.93], ["#i3", 48.25]].forEach(([s, t]) =>
+    tl.fromTo(s, { x: -40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.25, ease: "power2.out" }, t));
+  tl.fromTo("#late", { scale: 1.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 49.66);
+  tl.fromTo("#tip", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 51.41);
+  // gentle push-ins
+  tl.fromTo("#bg6", { scale: 1.0 }, { scale: 1.08, duration: 14.45, ease: "none" }, 41.15);
+  tl.fromTo("#v7", { scale: 1.0 }, { scale: 1.06, duration: 7.8, ease: "none" }, 55.6);
+  // end card
+  tl.fromTo("#end", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.out" }, 70.99);
+  tl.fromTo("#end img", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.6)" }, 71.1);
+  tl.fromTo("#end .big", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 71.35);
+  tl.fromTo(["#end .tl", "#end .ep", "#end .ds"], { opacity: 0 }, { opacity: 1, duration: 0.35, stagger: 0.15 }, 71.6);
+  tl.set({}, {}, 74.5);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

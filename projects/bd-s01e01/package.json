@@ -1,0 +1,9 @@
+{
+  "name": "bd-s01e01",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "npx --yes hyperframes@0.8.116 check",
+    "render": "node ../../tools/render.js . ../../exports/bd-s01e01.mp4"
+  }
+}
