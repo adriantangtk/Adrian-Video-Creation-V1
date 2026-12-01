@@ -30,7 +30,7 @@ SEED = ROOT / "seed" / "season1.json"
 TWIN = ROOT / "config" / "twin.json"
 EPISODES = ROOT / "episodes"
 
-WPM = 150  # conversational pace for the twin; 30-60 s scripts = 75-150 words
+WPM = 185  # measured: 122 words = 38.8 s on the Adrian voice; 30-60 s scripts = about 95-185 words
 
 FIELDS = [
     "episode_id", "series_code", "series", "season", "episode", "title", "content_type",
@@ -214,12 +214,12 @@ def cmd_heygen(a):
     engine = twin["engine"]["quality" if a.quality else "default"]
     payload = {
         "title": f"{a.episode_id}_{re.sub(r'[^A-Za-z0-9]+', '-', r['title']).strip('-')[:40]}_v{a.version:02d}",
-        "avatarId": twin["host_look"]["id"],
+        "avatarId": twin["looks_by_style"].get(r["style"], twin["host_look"])["id"],
         "voiceId": twin["voice"]["id"],
         "script": " ".join(text.splitlines()),
         "aspectRatio": twin["output"]["aspect_ratio"],
         "resolution": twin["output"]["resolution"],
-        "engine": {"type": engine["type"]},
+        "engine": {k: v for k, v in engine.items() if k in ("type", "reference_look_id")},
         "motionPrompt": twin["motion"]["base_prompt"] + " " + twin["motion"]["per_style"].get(r["style"], ""),
         "voiceSettings": {"engine_settings": twin["voice"]["engine_settings"], "speed": a.speed},
         "caption": {"file_format": "srt"},

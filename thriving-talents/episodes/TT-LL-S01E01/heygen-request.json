@@ -1,12 +1,13 @@
 {
-  "title": "TT-LL-S01E01_Stop-being-the-best-player_v01",
-  "avatarId": "0e2a4300d68c4067baf8fb5132658c96",
+  "title": "TT-LL-S01E01_Stop-being-the-best-player_v02",
+  "avatarId": "8022e281ed9d4aaa9109f8345e1a2d66",
   "voiceId": "9201e6956e55410aab05f15f6e0b2f6a",
   "script": "You got promoted because you were great at your job. Here's the awkward part... that's now the problem. A lot of new managers keep doing what made them successful. They fix things themselves. They redo the report. They jump into every client call. It feels productive. But your team notices. And slowly, they stop trying, because you'll fix it anyway. Your job has changed. It's no longer to be the best player on the team. It's to make everyone else better at the game. So this week, try one thing. The next time someone brings you a problem, don't solve it straight away. Ask, what do you think we should do? Then wait. The silence might feel long. That's okay. Share this with a new manager who needs to hear it.",
   "aspectRatio": "9:16",
   "resolution": "1080p",
   "engine": {
-    "type": "heygen-avatar-6-turbo"
+    "type": "heygen-avatar-6-turbo",
+    "reference_look_id": "0e2a4300d68c4067baf8fb5132658c96"
   },
   "motionPrompt": "Natural, relaxed conversational delivery. Occasional open-hand gestures that match key words, then hands rest. Subtle head nods on emphasis. Warm, genuine smile only at the greeting and the closing line; neutral, attentive expression otherwise. Steady eye contact with the camera. Calm posture, no repetitive gestures. Thoughtful and warm. Slower pace, small nods, pauses before the insight, one gentle gesture on the takeaway.",
   "voiceSettings": {

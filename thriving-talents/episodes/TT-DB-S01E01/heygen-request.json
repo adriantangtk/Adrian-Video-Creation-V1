@@ -1,12 +1,13 @@
 {
-  "title": "TT-DB-S01E01_The-two-minute-rule-for-overflowing-inbo_v01",
-  "avatarId": "0e2a4300d68c4067baf8fb5132658c96",
+  "title": "TT-DB-S01E01_The-two-minute-rule-for-overflowing-inbo_v02",
+  "avatarId": "eccee94116444f539ba1c049d24a95f1",
   "voiceId": "9201e6956e55410aab05f15f6e0b2f6a",
   "script": "Your inbox isn't a to-do list. So why are you treating it like one? Here's what usually happens. You open your email to check one thing... and forty minutes later, you've replied to everything except the one that matters. There's a simple fix. It comes from David Allen's book, Getting Things Done. It's called the two-minute rule. When you open an email, decide straight away. If it takes less than two minutes, do it now. Reply, forward, done. If it takes longer, don't just leave it sitting there. Put it in your calendar, with a real time to do it. Your inbox should be a sorting station. Not a storage room. Try it tomorrow morning. Then tell me how many emails survived.",
   "aspectRatio": "9:16",
   "resolution": "1080p",
   "engine": {
-    "type": "heygen-avatar-6-turbo"
+    "type": "heygen-avatar-6-turbo",
+    "reference_look_id": "0e2a4300d68c4067baf8fb5132658c96"
   },
   "motionPrompt": "Natural, relaxed conversational delivery. Occasional open-hand gestures that match key words, then hands rest. Subtle head nods on emphasis. Warm, genuine smile only at the greeting and the closing line; neutral, attentive expression otherwise. Steady eye contact with the camera. Calm posture, no repetitive gestures. Brisk and upbeat. Quick hook, compact gestures, a confident nod on the tip.",
   "voiceSettings": {

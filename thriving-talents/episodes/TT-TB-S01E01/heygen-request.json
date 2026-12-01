@@ -1,12 +1,13 @@
 {
-  "title": "TT-TB-S01E01_Why-your-team-building-changed-nothing-o_v01",
-  "avatarId": "0e2a4300d68c4067baf8fb5132658c96",
+  "title": "TT-TB-S01E01_Why-your-team-building-changed-nothing-o_v02",
+  "avatarId": "75804977c9c24f80b049cc2865d1dfb5",
   "voiceId": "9201e6956e55410aab05f15f6e0b2f6a",
   "script": "Your team had a great day out. Everyone laughed, everyone bonded. So why is Monday... exactly the same? Honestly, it's not because team building doesn't work. It's because most team-building days are planned backwards. We choose the venue first. Then the activities. And the objective? Usually last. Try flipping it. Before you book anything, ask one question. What do we want to see people doing differently on Monday? Maybe it's speaking up in meetings. Maybe it's sales and operations actually talking to each other. Pick one behaviour. Design the day around it. And leave time to talk about what happened, not just to play. Because the fun gets people in the room. The conversation afterwards is what changes Monday. Save this for your next HR planning meeting.",
   "aspectRatio": "9:16",
   "resolution": "1080p",
   "engine": {
-    "type": "heygen-avatar-6-turbo"
+    "type": "heygen-avatar-6-turbo",
+    "reference_look_id": "0e2a4300d68c4067baf8fb5132658c96"
   },
   "motionPrompt": "Natural, relaxed conversational delivery. Occasional open-hand gestures that match key words, then hands rest. Subtle head nods on emphasis. Warm, genuine smile only at the greeting and the closing line; neutral, attentive expression otherwise. Steady eye contact with the camera. Calm posture, no repetitive gestures. Relaxed and energetic, like a facilitator talking to a workshop group. Slightly more hand movement on lists and contrasts.",
   "voiceSettings": {
