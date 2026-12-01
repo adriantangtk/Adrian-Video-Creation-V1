@@ -29,3 +29,4 @@ python3 BLURDAD/06_AUTOMATION/blurdad.py validate
 | 2026-12-01 | Adopted owner's character sheet v01 as canonical cast (BLURDAD, Specimen B 6–9 m, croc mascot). Crops in `01_CHARACTERS/references/`. | Owner |
 | 2026-12-01 | Sheet's "Sleepy" panel not to be reused for sleep scenes (soft bedding). | Claude (safety) |
 | 2026-12-01 | BLURDAD face = character-sheet AI face (`BD-CHAR-A_host_portrait_v08_1.png`); voice = owner's clone at -3.5 semitones, enthusiastic delivery (energy inspired by classic wildlife presenters, no imitation). | Owner |
+| 2026-12-01 | BLURDAD host switched to owner's own photo with camo vest (`BD-CHAR-A_camo_v09_2.png`, HeyGen look `bd5c99fa…`). Test clip v02 rendered. | Owner |

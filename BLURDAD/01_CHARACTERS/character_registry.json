@@ -8,8 +8,8 @@
       "name": "BLURDAD",
       "role": "Lead researcher & reluctant dad; host and narrator",
       "age_phase": "adult (about 30s)",
-      "appearance": "Southeast Asian man, short swept dark hair, light stubble/moustache, furrowed worried-curious brow",
-      "wardrobe": "Olive/khaki field shirt with 'BLURDAD' chest patch, black digital watch, binoculars on neck strap. No hat (the safari hat belongs to the mascot).",
+      "appearance": "Owner's own likeness (authorised by owner): dark tousled hair, dark rectangular glasses",
+      "wardrobe": "Woodland-camo open-front field vest with BLURDAD name patch, olive safari shirt with rolled sleeves, khaki cargo trousers, binoculars on black strap, black watch",
       "traits": [
         "curious",
         "confused",
@@ -35,9 +35,9 @@
         "hold baby safely as a supervised caregiver"
       ],
       "generation_tool": "HeyGen photo avatar from approved still (needs owner OK + avatar consent flow) or existing owner avatar",
-      "approved_reference": "references/BD-CHAR-A_host_portrait_v08_1.png (character-sheet face, waist-up, patch text corrected)",
-      "version": "v02",
-      "approval_status": "APPROVED by owner 2026-12-01: character-sheet face (AI-generated). Twin-based looks rejected.",
+      "approved_reference": "references/BD-CHAR-A_camo_v09_2.png (from owner photo BD-CHAR-A_owner_source_v09.jpg)",
+      "version": "v09",
+      "approval_status": "APPROVED by owner 2026-12-01: camo vest v09_2. Earlier sheet-face look kept as unused alternate.",
       "voice_settings": {
         "pitchShift": -3.5,
         "expressivenessBoost": 1.0,
@@ -50,9 +50,8 @@
       "voice_direction": "High-energy, wonder-struck wildlife-presenter enthusiasm with hushed suspense beats. Original delivery: no imitation of any real presenter's accent, voice or catchphrases.",
       "heygen": {
         "avatar_group_id": "15794b0b049d1d3de34ce95052220e96",
-        "avatar_look_id": "15794b0b049d1d3de34ce95052220e96",
-        "source_asset_id": "284295a75cf94318ba6b044f2ae597db",
-        "status_at_create": "processing"
+        "active_look_id": "bd5c99fa3912b0239ca9ce139cbd85e3",
+        "alternate_look_id_sheet_face": "15794b0b049d1d3de34ce95052220e96"
       }
     },
     {
