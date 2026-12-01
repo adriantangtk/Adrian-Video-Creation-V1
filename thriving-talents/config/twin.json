@@ -1,0 +1,52 @@
+{
+  "_note": "Official Thriving Talents Digital Twin settings, found in the connected HeyGen account on 2026-12-01. Do not create a new avatar or voice unless Adrian asks.",
+  "heygen_account_plan": "Pro",
+  "avatar_group": {"id": "e0387f3611fb4a0ba7b2eac86d4a3e2f", "name": "Adrian"},
+  "host_look": {
+    "id": "0e2a4300d68c4067baf8fb5132658c96",
+    "name": "Adrian",
+    "type": "digital_twin",
+    "orientation": "portrait 720x1280",
+    "why": "The only video-trained Digital Twin look; it gives real head, hand and face motion. The other ten looks in the group are photo avatars."
+  },
+  "voice": {
+    "id": "9201e6956e55410aab05f15f6e0b2f6a",
+    "name": "Adrian (instant clone, newest, the twin's default voice)",
+    "engine_settings": {"engine_type": "heygen_voice", "model": "heygen-voice-1", "similarity": "extra_high"},
+    "locale": null,
+    "locale_note": "Leave locale unset so the clone keeps Adrian's own Malaysian accent.",
+    "alternates": ["e721f50cf2924f14b3d8f05c27947459 (older Adrian clone, default for the photo looks)", "7b929310e56d424eadaaa7de9791a88e (Adrian clone)"]
+  },
+  "photo_looks_for_variety": {
+    "suit": ["d151a87bc8c44d128856fe7978265940", "75804977c9c24f80b049cc2865d1dfb5", "eccee94116444f539ba1c049d24a95f1", "8022e281ed9d4aaa9109f8345e1a2d66"],
+    "olive_shirt": "fbc36da6f6644ff5b1ee3c504e82d643",
+    "black_tshirt": "899861559b3f424b98e970c09519b326",
+    "podcast_host_landscape": "d86aad1eebf64a298824082dfc0a7337",
+    "note": "Earlier 'Thriving Talents long - suit avatar (transparent)' videos used a suit photo look. Photo looks animate less naturally than the Digital Twin; use them only for variety tests."
+  },
+  "engine": {
+    "default": {"type": "heygen-avatar-6-turbo"},
+    "quality": {"type": "heygen-avatar-6", "note": "Avatar 6 Pro: better motion, more credits. Use for final renders once the budget is approved."}
+  },
+  "output": {"aspect_ratio": "9:16", "resolution": "1080p", "captions": "sidecar SRT (styled captions are added in post-production)"},
+  "motion": {
+    "base_prompt": "Natural, relaxed conversational delivery. Occasional open-hand gestures that match key words, then hands rest. Subtle head nods on emphasis. Warm, genuine smile only at the greeting and the closing line; neutral, attentive expression otherwise. Steady eye contact with the camera. Calm posture, no repetitive gestures.",
+    "expressiveness": "default",
+    "per_style": {
+      "A": "Composed and confident. Minimal, precise gestures; a single open-palm gesture on the key fact.",
+      "B": "Relaxed and energetic, like a facilitator talking to a workshop group. Slightly more hand movement on lists and contrasts.",
+      "C": "Thoughtful and warm. Slower pace, small nods, pauses before the insight, one gentle gesture on the takeaway.",
+      "D": "Brisk and upbeat. Quick hook, compact gestures, a confident nod on the tip.",
+      "E": "Stage-ready presence. Broader, confident gestures as if addressing a room, still controlled."
+    }
+  },
+  "styles": {
+    "A": {"name": "The Corporate Insider", "setting": "Professional office", "framing": "Medium close-up, direct to camera"},
+    "B": {"name": "The Workshop Consultant", "setting": "Modern training room", "framing": "Medium shot, relaxed; graphics and workshop B-roll"},
+    "C": {"name": "The Leadership Conversation", "setting": "Professional lounge, warm light", "framing": "Medium close-up, thoughtful"},
+    "D": {"name": "The Quick Tip", "setting": "Simple clean background", "framing": "Close-up, fast pacing, one takeaway"},
+    "E": {"name": "The Event Expert", "setting": "Conference or auditorium", "framing": "Medium shot with event B-roll"}
+  },
+  "environment_note": "The Digital Twin keeps the background it was filmed in. To change the setting per style, render with removeBackground (only if the twin was trained with matting) and composite over a style background in post-production (tools/render.js). Otherwise vary style with framing, graphics and B-roll.",
+  "voice_delivery_note": "HeyGen cannot be told to blink, breathe or gesture on a given word. Natural delivery comes from the script: short sentences, commas and full stops for pauses, an ellipsis for a beat, and one idea per sentence."
+}
