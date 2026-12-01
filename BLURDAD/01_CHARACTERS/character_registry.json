@@ -47,7 +47,13 @@
           "[laughs] sparingly"
         ]
       },
-      "voice_direction": "High-energy, wonder-struck wildlife-presenter enthusiasm with hushed suspense beats. Original delivery: no imitation of any real presenter's accent, voice or catchphrases."
+      "voice_direction": "High-energy, wonder-struck wildlife-presenter enthusiasm with hushed suspense beats. Original delivery: no imitation of any real presenter's accent, voice or catchphrases.",
+      "heygen": {
+        "avatar_group_id": "15794b0b049d1d3de34ce95052220e96",
+        "avatar_look_id": "15794b0b049d1d3de34ce95052220e96",
+        "source_asset_id": "284295a75cf94318ba6b044f2ae597db",
+        "status_at_create": "processing"
+      }
     },
     {
       "id": "BD-CHAR-B",
