@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4096,
+  "h": 3072,
+  "taken": "2026:12:01 10:17:18",
+  "luma_mean": 113.5
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m99ac1165",
+ "name": "IMG_20261201_101718.jpg",
+ "kind": "photo",
+ "sha256": "ea7342c39587fe9170d34379dbfec66b1ddb6b88bb536325da6eceb05df850db",
+ "indexed": "2026-12-01T13:06:53+00:00"
+}

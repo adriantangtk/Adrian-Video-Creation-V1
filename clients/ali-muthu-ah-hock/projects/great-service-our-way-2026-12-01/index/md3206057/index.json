@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3072,
+  "h": 4096,
+  "taken": "2026:12:01 13:30:48",
+  "luma_mean": 125.7
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "md3206057",
+ "name": "IMG_20261201_133048.jpg",
+ "kind": "photo",
+ "sha256": "c718c596a8f4c8b84aee8927dc0cf718b4045cb495380b970b7b0e0834e1eb97",
+ "indexed": "2026-12-01T13:07:24+00:00"
+}

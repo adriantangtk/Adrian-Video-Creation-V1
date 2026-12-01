@@ -1,0 +1,25 @@
+{
+ "model": "small",
+ "words": [
+  {
+   "w": "Selamat",
+   "s": 0.13,
+   "e": 1.26
+  },
+  {
+   "w": "pagi!",
+   "s": 1.26,
+   "e": 2.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.13,
+   "e": 2.0,
+   "text": "Selamat pagi!"
+  }
+ ],
+ "made": "2026-12-01T13:09:17+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

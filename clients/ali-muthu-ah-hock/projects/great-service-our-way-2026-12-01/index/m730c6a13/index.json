@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4096,
+  "h": 3072,
+  "taken": "2026:12:01 09:30:41",
+  "luma_mean": 142.8
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m730c6a13",
+ "name": "IMG_20261201_093041.jpg",
+ "kind": "photo",
+ "sha256": "1f75214b4e18f70ea3d6bb6012356db3fbbf0c63ec2f3f20cddf3f6c75edb80e",
+ "indexed": "2026-12-01T13:06:52+00:00"
+}

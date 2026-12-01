@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4096,
+  "h": 3072,
+  "taken": "2026:12:01 09:41:14",
+  "luma_mean": 102.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mde0f4246",
+ "name": "IMG_20261201_094114.jpg",
+ "kind": "photo",
+ "sha256": "5475e77c573f14b945475f01b7f35c33148efad1a8259dc3637ba41d8a860d5f",
+ "indexed": "2026-12-01T13:06:54+00:00"
+}

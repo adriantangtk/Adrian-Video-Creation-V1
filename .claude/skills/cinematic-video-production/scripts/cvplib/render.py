@@ -399,7 +399,9 @@ def cmd_render(a):
     sfx = list(sb.get("sfx", [])) + [dict(x, at=st + x.get("at", 0)) for s, (st, L) in zip(sb["shots"], shots_t) for x in s.get("sfx", [])]
     for j, x in enumerate(sfx):
         f = Path(x["file"])
-        f = f if f.is_absolute() else (pr.dir / f if (pr.dir / f).exists() else Path.cwd() / f)
+        if not f.is_absolute():
+            cands = [pr.dir / f, Path.cwd() / f] + [b / "kit" / "sfx" / f.name for b in (Path.cwd(), *Path.cwd().parents)]
+            f = next((c for c in cands if c.exists()), pr.dir / f)  # falls back to the shared kit/sfx library
         if not f.exists():
             die(f"sfx file not found: {x['file']}")
         inputs += ["-i", str(f)]

@@ -1,0 +1,290 @@
+{
+ "model": "small",
+ "words": [
+  {
+   "w": "ada,",
+   "s": 0.13,
+   "e": 2.15
+  },
+  {
+   "w": "kamu",
+   "s": 2.15,
+   "e": 2.46
+  },
+  {
+   "w": "ada",
+   "s": 2.46,
+   "e": 2.71
+  },
+  {
+   "w": "nampak,",
+   "s": 2.71,
+   "e": 3.33
+  },
+  {
+   "w": "macam",
+   "s": 3.33,
+   "e": 3.67
+  },
+  {
+   "w": "saya",
+   "s": 3.67,
+   "e": 3.94
+  },
+  {
+   "w": "cakap",
+   "s": 3.94,
+   "e": 4.27
+  },
+  {
+   "w": "senang",
+   "s": 4.27,
+   "e": 4.7
+  },
+  {
+   "w": "for",
+   "s": 4.83,
+   "e": 5.15
+  },
+  {
+   "w": "quality",
+   "s": 5.15,
+   "e": 6.2
+  },
+  {
+   "w": "telur,",
+   "s": 6.33,
+   "e": 7.05
+  },
+  {
+   "w": "kita",
+   "s": 7.05,
+   "e": 7.54
+  },
+  {
+   "w": "tengok",
+   "s": 7.54,
+   "e": 8.3
+  },
+  {
+   "w": "kita",
+   "s": 8.43,
+   "e": 8.67
+  },
+  {
+   "w": "bagauling",
+   "s": 8.67,
+   "e": 9.5
+  },
+  {
+   "w": "telur,",
+   "s": 9.5,
+   "e": 10.14
+  },
+  {
+   "w": "sebelum",
+   "s": 10.26,
+   "e": 10.62
+  },
+  {
+   "w": "ini",
+   "s": 10.63,
+   "e": 10.86
+  },
+  {
+   "w": "macam-macam",
+   "s": 10.86,
+   "e": 11.69
+  },
+  {
+   "w": "tapi",
+   "s": 11.83,
+   "e": 12.07
+  },
+  {
+   "w": "sekarang",
+   "s": 12.07,
+   "e": 12.81
+  },
+  {
+   "w": "saya",
+   "s": 12.81,
+   "e": 13.17
+  },
+  {
+   "w": "nampak",
+   "s": 13.17,
+   "e": 13.73
+  },
+  {
+   "w": "ok",
+   "s": 13.73,
+   "e": 13.91
+  },
+  {
+   "w": "lah",
+   "s": 13.91,
+   "e": 14.18
+  },
+  {
+   "w": "lah",
+   "s": 13.91,
+   "e": 14.18
+  },
+  {
+   "w": "boleh",
+   "s": 14.18,
+   "e": 14.7
+  },
+  {
+   "w": "tapi",
+   "s": 14.83,
+   "e": 15.08
+  },
+  {
+   "w": "saya",
+   "s": 15.08,
+   "e": 15.46
+  },
+  {
+   "w": "harap",
+   "s": 15.46,
+   "e": 15.93
+  },
+  {
+   "w": "ini",
+   "s": 15.93,
+   "e": 16.21
+  },
+  {
+   "w": "boleh",
+   "s": 16.21,
+   "e": 16.7
+  },
+  {
+   "w": "semalam",
+   "s": 16.83,
+   "e": 18.2
+  },
+  {
+   "w": "terus",
+   "s": 18.33,
+   "e": 19.07
+  },
+  {
+   "w": "dia",
+   "s": 19.07,
+   "e": 19.6
+  },
+  {
+   "w": "lah",
+   "s": 19.6,
+   "e": 19.7
+  },
+  {
+   "w": "jangan",
+   "s": 19.83,
+   "e": 20.48
+  },
+  {
+   "w": "balik",
+   "s": 20.48,
+   "e": 21.15
+  },
+  {
+   "w": "lagi",
+   "s": 21.15,
+   "e": 21.7
+  },
+  {
+   "w": "macam",
+   "s": 21.83,
+   "e": 22.02
+  },
+  {
+   "w": "saya",
+   "s": 22.02,
+   "e": 22.28
+  },
+  {
+   "w": "cakap",
+   "s": 22.28,
+   "e": 22.59
+  },
+  {
+   "w": "kamu",
+   "s": 22.6,
+   "e": 22.86
+  },
+  {
+   "w": "cakap",
+   "s": 22.86,
+   "e": 23.2
+  },
+  {
+   "w": "kita",
+   "s": 23.33,
+   "e": 23.67
+  },
+  {
+   "w": "support",
+   "s": 23.67,
+   "e": 24.5
+  },
+  {
+   "w": "kita",
+   "s": 24.63,
+   "e": 24.8
+  },
+  {
+   "w": "biar",
+   "s": 24.8,
+   "e": 25.09
+  },
+  {
+   "w": "balik,",
+   "s": 25.1,
+   "e": 25.61
+  },
+  {
+   "w": "sekarang",
+   "s": 25.61,
+   "e": 26.08
+  },
+  {
+   "w": "sekarang",
+   "s": 25.61,
+   "e": 26.08
+  },
+  {
+   "w": "semalam",
+   "s": 26.08,
+   "e": 26.48
+  },
+  {
+   "w": "panas",
+   "s": 26.48,
+   "e": 26.8
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.13,
+   "e": 13.91,
+   "text": "ada, kamu ada nampak, macam saya cakap senang for quality telur, kita tengok kita bagauling telur, sebelum ini macam-macam tapi sekarang saya nampak ok"
+  },
+  {
+   "s": 13.91,
+   "e": 25.09,
+   "text": "lah lah boleh tapi saya harap ini boleh semalam terus dia lah jangan balik lagi macam saya cakap kamu cakap kita support kita biar"
+  },
+  {
+   "s": 25.1,
+   "e": 26.8,
+   "text": "balik, sekarang sekarang semalam panas"
+  }
+ ],
+ "made": "2026-12-01T13:09:37+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

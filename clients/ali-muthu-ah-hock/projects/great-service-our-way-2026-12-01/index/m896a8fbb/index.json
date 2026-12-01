@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4096,
+  "h": 3072,
+  "taken": "2026:12:01 09:43:15",
+  "luma_mean": 160.5
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m896a8fbb",
+ "name": "IMG_20261201_094315.jpg",
+ "kind": "photo",
+ "sha256": "1ae13410ba5bfcf0ffab97b985c25057c3bfc97d307b15f59210c3ebfe48a0ca",
+ "indexed": "2026-12-01T13:06:52+00:00"
+}

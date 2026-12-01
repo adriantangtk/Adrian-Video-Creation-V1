@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3072,
+  "h": 4096,
+  "taken": "2026:12:01 15:34:30",
+  "luma_mean": 95.9
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mee65a85a",
+ "name": "IMG_20261201_153430.jpg",
+ "kind": "photo",
+ "sha256": "365a5656e845b1bd3764ac18842d1ef47f58f761a35798e781cf9ed266c55e26",
+ "indexed": "2026-12-01T13:07:06+00:00"
+}

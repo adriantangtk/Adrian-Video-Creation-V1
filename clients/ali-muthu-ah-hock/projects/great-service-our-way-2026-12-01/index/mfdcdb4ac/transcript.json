@@ -1,0 +1,35 @@
+{
+ "model": "small",
+ "words": [
+  {
+   "w": "Terima",
+   "s": 0.15,
+   "e": 1.28
+  },
+  {
+   "w": "kasih",
+   "s": 1.28,
+   "e": 2.34
+  },
+  {
+   "w": "kerana",
+   "s": 2.39,
+   "e": 3.63
+  },
+  {
+   "w": "menonton.",
+   "s": 3.63,
+   "e": 5.98
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.15,
+   "e": 5.98,
+   "text": "Terima kasih kerana menonton."
+  }
+ ],
+ "made": "2026-12-01T13:09:01+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

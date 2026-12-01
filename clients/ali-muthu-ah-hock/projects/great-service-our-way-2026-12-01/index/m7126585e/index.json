@@ -1,0 +1,108 @@
+{
+ "probe": {
+  "duration": 22.739622,
+  "size": 55744548,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-01T08:58:07.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 29.836,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 678,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 22.74
+  }
+ ],
+ "quality": {
+  "frames_decoded": 678,
+  "luma_mean": 120.2,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 14.3,
+  "audio": {
+   "lufs": -13.3,
+   "true_peak": "-3.2",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 18.0,
+   "file": "thumbs/t0018000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 20.0,
+   "file": "thumbs/t0020000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 22.0,
+   "file": "thumbs/t0022000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m7126585e",
+ "name": "VID_20261201_165743.mp4",
+ "kind": "video",
+ "sha256": "65fe2ecc8988a8a9c3a75a784f0b572b108194c44107dce636a6c85c8e5e500e",
+ "indexed": "2026-12-01T13:06:47+00:00"
+}

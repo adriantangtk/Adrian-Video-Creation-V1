@@ -1,0 +1,25 @@
+{
+ "model": "small",
+ "words": [
+  {
+   "w": "Terima",
+   "s": 0.13,
+   "e": 1.08
+  },
+  {
+   "w": "kasih.",
+   "s": 1.08,
+   "e": 2.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.13,
+   "e": 2.0,
+   "text": "Terima kasih."
+  }
+ ],
+ "made": "2026-12-01T13:09:21+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

@@ -1,0 +1,68 @@
+{
+ "probe": {
+  "duration": 7.673789,
+  "size": 11485092,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-01T09:00:41.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.007,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 230,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 7.674
+  }
+ ],
+ "quality": {
+  "frames_decoded": 230,
+  "luma_mean": 99.8,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 12.8,
+  "audio": {
+   "lufs": -11.8,
+   "true_peak": "-2.9",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m4b5ddff5",
+ "name": "VID_20261201_170032.mp4",
+ "kind": "video",
+ "sha256": "a690503ff97cab83357d0fe04cdf21130feaeed432e22ded353c0f36c2ea9c7b",
+ "indexed": "2026-12-01T13:06:34+00:00"
+}

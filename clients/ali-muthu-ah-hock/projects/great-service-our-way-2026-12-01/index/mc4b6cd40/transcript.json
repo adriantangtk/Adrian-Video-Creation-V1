@@ -1,0 +1,175 @@
+{
+ "model": "small",
+ "words": [
+  {
+   "w": "So",
+   "s": 0.2,
+   "e": 0.23
+  },
+  {
+   "w": "kita",
+   "s": 0.23,
+   "e": 0.6
+  },
+  {
+   "w": "baru",
+   "s": 0.6,
+   "e": 1.0
+  },
+  {
+   "w": "masuk",
+   "s": 1.0,
+   "e": 1.49
+  },
+  {
+   "w": "kerja",
+   "s": 1.49,
+   "e": 2.0
+  },
+  {
+   "w": "pagi-pagi",
+   "s": 2.0,
+   "e": 2.45
+  },
+  {
+   "w": "jam",
+   "s": 2.45,
+   "e": 2.6
+  },
+  {
+   "w": "tujuh,",
+   "s": 2.6,
+   "e": 3.04
+  },
+  {
+   "w": "jam",
+   "s": 3.04,
+   "e": 3.29
+  },
+  {
+   "w": "tujuh",
+   "s": 3.29,
+   "e": 3.72
+  },
+  {
+   "w": "dah",
+   "s": 3.72,
+   "e": 3.8
+  },
+  {
+   "w": "panggil",
+   "s": 3.8,
+   "e": 3.99
+  },
+  {
+   "w": "Lepas",
+   "s": 4.2,
+   "e": 5.0
+  },
+  {
+   "w": "itu?",
+   "s": 5.0,
+   "e": 5.09
+  },
+  {
+   "w": "Lepas",
+   "s": 5.09,
+   "e": 5.45
+  },
+  {
+   "w": "Lepas",
+   "s": 5.09,
+   "e": 5.45
+  },
+  {
+   "w": "itu?",
+   "s": 5.45,
+   "e": 6.0
+  },
+  {
+   "w": "Lepas",
+   "s": 6.2,
+   "e": 7.0
+  },
+  {
+   "w": "itu?",
+   "s": 7.0,
+   "e": 7.61
+  },
+  {
+   "w": "Sama",
+   "s": 7.61,
+   "e": 8.22
+  },
+  {
+   "w": "Sama",
+   "s": 7.61,
+   "e": 8.22
+  },
+  {
+   "w": "setengah",
+   "s": 8.22,
+   "e": 9.09
+  },
+  {
+   "w": "masuk,",
+   "s": 9.09,
+   "e": 10.11
+  },
+  {
+   "w": "ok",
+   "s": 10.11,
+   "e": 10.22
+  },
+  {
+   "w": "baru",
+   "s": 10.22,
+   "e": 10.44
+  },
+  {
+   "w": "jumpa",
+   "s": 10.44,
+   "e": 10.71
+  },
+  {
+   "w": "kawan",
+   "s": 10.71,
+   "e": 11.0
+  },
+  {
+   "w": "Selamat",
+   "s": 11.23,
+   "e": 12.26
+  },
+  {
+   "w": "pagi",
+   "s": 12.26,
+   "e": 13.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.2,
+   "e": 5.09,
+   "text": "So kita baru masuk kerja pagi-pagi jam tujuh, jam tujuh dah panggil Lepas itu?"
+  },
+  {
+   "s": 5.09,
+   "e": 6.0,
+   "text": "Lepas Lepas itu?"
+  },
+  {
+   "s": 6.2,
+   "e": 7.61,
+   "text": "Lepas itu?"
+  },
+  {
+   "s": 7.61,
+   "e": 13.0,
+   "text": "Sama Sama setengah masuk, ok baru jumpa kawan Selamat pagi"
+  }
+ ],
+ "made": "2026-12-01T13:09:08+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 2.5,
+  "size": 3973569,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 75,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.5
+  }
+ ],
+ "quality": {
+  "frames_decoded": 75,
+  "luma_mean": 92.5,
+  "dark_pct": 2.7,
+  "bright_pct": 0.0,
+  "sat_mean": 14.2,
+  "audio": {
+   "lufs": -70.0,
+   "true_peak": "-inf",
+   "silences": [
+    [
+     0.0,
+     2.52
+    ]
+   ]
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m31f3d087",
+ "name": "grid-roleplays.mp4",
+ "kind": "video",
+ "sha256": "e3911c65f803dadc0c54c0c88a59a140c68b13204106fa7df9b1520f41dd3e16",
+ "indexed": "2026-12-01T13:12:53+00:00"
+}

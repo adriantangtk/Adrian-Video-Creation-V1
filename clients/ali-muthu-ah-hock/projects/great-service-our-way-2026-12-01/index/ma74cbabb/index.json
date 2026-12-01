@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4096,
+  "h": 3072,
+  "taken": "2026:12:01 13:49:33",
+  "luma_mean": 99.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "ma74cbabb",
+ "name": "IMG_20261201_134933.jpg",
+ "kind": "photo",
+ "sha256": "04da0c8033c796931ea500ba5a771336ca41d6811ce537a6740188d667bd942f",
+ "indexed": "2026-12-01T13:06:45+00:00"
+}

@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4096,
+  "h": 3072,
+  "taken": "2026:12:01 16:02:07",
+  "luma_mean": 108.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m19c5b911",
+ "name": "IMG_20261201_160207.jpg",
+ "kind": "photo",
+ "sha256": "2bd9e47605d8681f237c1bf24688ed4c92e13e6c9a3290df415475840e9d0866",
+ "indexed": "2026-12-01T13:07:08+00:00"
+}

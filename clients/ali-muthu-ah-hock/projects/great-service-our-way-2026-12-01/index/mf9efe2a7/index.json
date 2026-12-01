@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4096,
+  "h": 3072,
+  "taken": "2026:12:01 14:40:25",
+  "luma_mean": 116.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mf9efe2a7",
+ "name": "/storage/emulated/0/DCIM/Camera/IMG_20261201_144025.jpg",
+ "kind": "photo",
+ "sha256": "560eca5c78f4f046cb4b8ca033df511180555ef10c08168d438a6f5be083bc71",
+ "indexed": "2026-12-01T13:06:55+00:00"
+}

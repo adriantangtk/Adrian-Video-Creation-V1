@@ -1,0 +1,41 @@
+{
+ "landscape": {
+  "file": "/home/user/Adrian-Video-Creation-V1/clients/ali-muthu-ah-hock/projects/great-service-our-way-2026-12-01/versions/v001/ali-muthu-ah-hock-great-service-our-way-2026-12-01-landscape-v001.mp4",
+  "format": "landscape",
+  "checked": "2026-12-01T13:26:46+00:00",
+  "probe": {
+   "duration": 73.6,
+   "size": 50421584,
+   "format": "mov,mp4,m4a,3gp,3g2,mj2",
+   "created": null,
+   "video": {
+    "codec": "h264",
+    "w": 1920,
+    "h": 1080,
+    "fps": 30.0,
+    "rotation": 0,
+    "pix_fmt": "yuv420p",
+    "frames": 2208,
+    "hdr": false
+   },
+   "audio": {
+    "codec": "aac",
+    "rate": 48000,
+    "channels": 2
+   }
+  },
+  "lufs": -15.3,
+  "true_peak": -1.4,
+  "black": [],
+  "freeze_starts": [
+   "9.9",
+   "69.8",
+   "71.4"
+  ],
+  "issues": [
+   "frozen picture from 9.9, 69.8, 71.4 s (fine if it is a photo or hold)"
+  ],
+  "size_mb": 50.42,
+  "review_sheet": "/home/user/Adrian-Video-Creation-V1/clients/ali-muthu-ah-hock/projects/great-service-our-way-2026-12-01/versions/v001/stills/landscape-review.jpg"
+ }
+}

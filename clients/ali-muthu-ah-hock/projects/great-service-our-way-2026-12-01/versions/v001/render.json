@@ -1,0 +1,23 @@
+{
+ "landscape": {
+  "file": "ali-muthu-ah-hock-great-service-our-way-2026-12-01-landscape-v001.mp4",
+  "fps": 30.0,
+  "size": [
+   1920,
+   1080
+  ],
+  "duration": 73.573,
+  "shots": 41,
+  "captions_events": 6,
+  "music": {
+   "id": "amah-great-service",
+   "title": "Great Service, Our Way",
+   "artist": "Original composition (cvp compose)",
+   "source": "generated in this project",
+   "license": "Original work composed for this project; no third-party samples or loops; cleared for commercial and social use",
+   "license_verified": true
+  },
+  "rendered": "2026-12-01T13:26:38+00:00",
+  "renderer": "cvp-render-1"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3007,
+  "h": 3005,
+  "taken": "2026:12:01 13:21:51",
+  "luma_mean": 217.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m8eb97ae1",
+ "name": "IMG_20261201_132151.jpg",
+ "kind": "photo",
+ "sha256": "2662dc254438fd4f6e9484644dc527c42377f08c0e578a6110cc01f8c6b85322",
+ "indexed": "2026-12-01T13:06:52+00:00"
+}

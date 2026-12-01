@@ -1,0 +1,58 @@
+{
+ "bpm": 124,
+ "seed": 23,
+ "title": "Great Service, Our Way",
+ "tail": 1.2,
+ "sections": [
+  {
+   "type": "drop",
+   "bars": 4,
+   "name": "cold-open"
+  },
+  {
+   "type": "sting",
+   "bars": 2,
+   "name": "title"
+  },
+  {
+   "type": "intro",
+   "bars": 4,
+   "name": "the-room"
+  },
+  {
+   "type": "intro",
+   "bars": 3,
+   "name": "great-method"
+  },
+  {
+   "type": "build",
+   "bars": 4,
+   "name": "role-plays"
+  },
+  {
+   "type": "drop",
+   "bars": 8,
+   "name": "team-work"
+  },
+  {
+   "type": "break",
+   "bars": 4,
+   "name": "playbook"
+  },
+  {
+   "type": "lift",
+   "bars": 2,
+   "name": "presentations"
+  },
+  {
+   "type": "drop",
+   "bars": 4,
+   "name": "finale"
+  },
+  {
+   "type": "sting",
+   "bars": 3,
+   "name": "end"
+  }
+ ]
+}

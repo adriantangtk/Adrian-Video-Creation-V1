@@ -297,7 +297,9 @@ def _norm_words(data):
 
 
 HALLUCINATIONS = ("thanks for watching", "thank you for watching", "subscribe", "like and subscribe", "see you next time",
-                  "bye", "you", "thank you", "music", "applause", "blank_audio", "silence")
+                  "bye", "you", "thank you", "music", "applause", "blank_audio", "silence",
+                  # Malay stock phrases whisper invents over noise
+                  "terima kasih kerana menonton", "terima kasih kerana menonton video ini", "sila langgan", "jangan lupa langgan")
 
 
 def _drop_hallucinations(words):
@@ -425,7 +427,10 @@ def cmd_frame(a):
     for t in a.times:
         dest = out / f"{a.id}_{int(t * 1000):07d}.jpg"
         vf = [] if a.full else ["-vf", "scale='if(gt(iw,ih),1280,-2)':'if(gt(iw,ih),-2,1280)'"]
-        run(["ffmpeg", "-v", "error", "-nostdin", "-y", "-ss", f"{t:.3f}", "-i", str(pr.local_file(e)), "-frames:v", "1", *vf, "-q:v", "3", str(dest)])
+        seek = [] if e["kind"] == "photo" else ["-ss", f"{t:.3f}"]  # seeking a still yields no frame
+        run(["ffmpeg", "-v", "error", "-nostdin", "-y", *seek, "-i", str(pr.local_file(e)), "-frames:v", "1", *vf, "-q:v", "3", str(dest)])
+        if not dest.exists():
+            die(f"no frame written for {a.id} at {t}s")
         print(dest)
 
 

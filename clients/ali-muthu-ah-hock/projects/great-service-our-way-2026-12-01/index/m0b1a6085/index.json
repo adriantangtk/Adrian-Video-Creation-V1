@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3072,
+  "h": 4096,
+  "taken": "2026:12:01 08:50:46",
+  "luma_mean": 107.2
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m0b1a6085",
+ "name": "IMG_20261201_085046.jpg",
+ "kind": "photo",
+ "sha256": "2319c7755cfd56e483633034cc62f37378f4b904640fcbc6aa2035a2ffeae433",
+ "indexed": "2026-12-01T13:07:07+00:00"
+}

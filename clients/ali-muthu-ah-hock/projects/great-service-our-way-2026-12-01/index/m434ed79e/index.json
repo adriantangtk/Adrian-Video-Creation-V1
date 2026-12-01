@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 2.5,
+  "size": 644844,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 75,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.5
+  }
+ ],
+ "quality": {
+  "frames_decoded": 75,
+  "luma_mean": 118.7,
+  "dark_pct": 2.7,
+  "bright_pct": 0.0,
+  "sat_mean": 12.1,
+  "audio": {
+   "lufs": -70.0,
+   "true_peak": "-inf",
+   "silences": [
+    [
+     0.0,
+     2.52
+    ]
+   ]
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m434ed79e",
+ "name": "grid-flipcharts.mp4",
+ "kind": "video",
+ "sha256": "773dc596b18113c6e16fae93c91104b59961f6ba24d0f0cd7baa4dc416a5cd92",
+ "indexed": "2026-12-01T13:12:52+00:00"
+}

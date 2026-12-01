@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4000,
+  "h": 3000,
+  "taken": "2026:12:01 17:34:01",
+  "luma_mean": 87.3
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m8356f2ad",
+ "name": "IMG_20261201_173401.jpg",
+ "kind": "photo",
+ "sha256": "61a08fb0d8a0542ff5e59e7db3acfac30890b37df85ff24acfa825d2beb529ce",
+ "indexed": "2026-12-01T13:06:25+00:00"
+}
