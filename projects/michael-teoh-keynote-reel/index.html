@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "Newsreader"; src: url("fonts/newsreader-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Newsreader"; src: url("fonts/newsreader-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+  :root { --navy: #0A1428; --gold: #E9B54C; --ink: #F5F1E8; --muted: #B9C0CF; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "Inter", sans-serif; color: var(--ink); }
+
+  #stage { position: absolute; z-index: 2; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+  #face { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+  #frame { position: absolute; inset: 0; border: 0 solid var(--gold); opacity: 0; border-radius: 6px; }
+
+  /* top-left gradient so overlay text reads on any shot */
+  #shade { position: absolute; z-index: 4; left: 0; top: 0; width: 1100px; height: 420px; opacity: 0;
+    background: radial-gradient(ellipse at 0% 0%, rgba(5,10,22,.86) 0%, rgba(5,10,22,.6) 45%, rgba(5,10,22,0) 75%); }
+
+  .kicker { font-weight: 600; font-size: 22px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+  .tag { position: absolute; z-index: 4; left: 96px; top: 84px; opacity: 0; }
+  .tag .rule { width: 64px; height: 4px; background: var(--gold); margin-bottom: 18px; transform-origin: left center; }
+  .tag .t { font-weight: 700; font-size: 44px; letter-spacing: .02em; line-height: 1.1; text-shadow: 0 2px 18px rgba(0,0,0,.5); }
+
+  #name { position: absolute; z-index: 4; left: 96px; top: 78px; opacity: 0; }
+  #name .n { font-weight: 700; font-size: 92px; letter-spacing: -.01em; line-height: 1; text-shadow: 0 4px 30px rgba(0,0,0,.55); }
+  #name .s { margin-top: 14px; font-weight: 500; font-size: 30px; color: var(--ink); opacity: .92; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+  #name .kicker { margin-bottom: 16px; }
+
+  #chips { position: absolute; z-index: 4; left: 96px; top: 92px; display: flex; flex-direction: column; gap: 16px; }
+  .chip { display: inline-flex; align-items: baseline; gap: 16px; padding: 14px 26px 14px 22px; opacity: 0; align-self: flex-start;
+    background: rgba(10,20,40,.82); border-left: 5px solid var(--gold); border-radius: 4px; }
+  .chip b { font-weight: 700; font-size: 40px; color: var(--gold); }
+  .chip span { font-weight: 500; font-size: 28px; }
+
+  /* topics panel: left half while the stage shrinks to the right */
+  #panel { position: absolute; z-index: 1; left: 0; top: 0; width: 1920px; height: 1080px; background: var(--navy); opacity: 0; }
+  #topics { position: absolute; z-index: 3; left: 110px; top: 150px; width: 820px; }
+  #topics h2 { font-family: "Newsreader", serif; font-weight: 500; font-size: 58px; line-height: 1.08; margin: 18px 0 44px; }
+  .topic { display: flex; gap: 26px; margin-bottom: 34px; opacity: 0; }
+  .topic .num { font-weight: 700; font-size: 26px; color: var(--gold); padding-top: 8px; width: 44px; }
+  .topic .tt { font-weight: 700; font-size: 38px; line-height: 1.15; }
+  .topic .td { font-weight: 400; font-size: 25px; color: var(--muted); margin-top: 6px; }
+  #panelnote { position: absolute; z-index: 3; left: 110px; top: 905px; font-size: 22px; color: var(--muted); opacity: 0; letter-spacing: .02em; }
+
+  /* end card */
+  #end { position: absolute; z-index: 5; inset: 0; background: var(--navy); opacity: 0; }
+  #end .glow { position: absolute; left: 960px; top: 540px; width: 1600px; height: 1600px; margin: -800px 0 0 -800px;
+    background: radial-gradient(circle, rgba(233,181,76,.16) 0%, rgba(233,181,76,0) 60%); }
+  #end .wrap { position: absolute; left: 0; width: 1920px; top: 210px; text-align: center; }
+  #end .n { font-weight: 700; font-size: 128px; letter-spacing: .02em; line-height: 1; margin: 22px 0 18px; }
+  #end .s { font-family: "Newsreader", serif; font-size: 44px; color: var(--ink); opacity: .9; }
+  #end .bar { width: 120px; height: 4px; background: var(--gold); margin: 44px auto; }
+  #stats { display: flex; justify-content: center; gap: 90px; }
+  .stat { opacity: 0; }
+  .stat b { display: block; font-weight: 700; font-size: 64px; color: var(--gold); }
+  .stat span { font-size: 24px; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+  #end .foot { margin-top: 60px; font-size: 26px; color: var(--muted); opacity: 0; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="66.2" data-fps="30" data-width="1920" data-height="1080">
+
+  <div id="stage">
+    <video id="face" src="media/base.mp4" muted playsinline data-start="0" data-duration="66.2" data-track-index="0"></video>
+    <div id="frame"></div>
+  </div>
+  <div id="shade"></div>
+
+  <div id="name">
+    <div class="kicker">Keynote Speaker · Asia</div>
+    <div class="n">MICHAEL TEOH</div>
+    <div class="s">Kuala Lumpur, Malaysia · Founder &amp; CEO, Thriving Talents</div>
+  </div>
+
+  <div id="chips">
+    <div class="chip" id="c1"><b>4×</b><span>TEDx speaker</span></div>
+    <div class="chip" id="c2"><b>100,000+</b><span>professionals trained</span></div>
+    <div class="chip" id="c3"><b>43</b><span>countries</span></div>
+  </div>
+
+  <div class="tag" id="tag1"><div class="rule"></div><div class="kicker">Theme</div><div class="t">Human connection &amp; service</div></div>
+  <div class="tag" id="tag2"><div class="rule"></div><div class="kicker">Theme</div><div class="t">The human edge in an AI world</div></div>
+  <div class="tag" id="tag3"><div class="rule"></div><div class="kicker">Theme</div><div class="t">Resilience</div></div>
+  <div class="tag" id="tag4"><div class="rule"></div><div class="kicker">Theme</div><div class="t">Teams that drive trust &amp; results</div></div>
+
+  <div id="panel"></div>
+  <div id="topics">
+    <div class="kicker" id="tk">Keynotes for travel &amp; hospitality leaders</div>
+    <h2 id="th">Tailored for 500 global leaders</h2>
+    <div class="topic" id="t1"><div class="num">01</div><div><div class="tt">The Human Algorithm</div><div class="td">Human connection that technology can't replace</div></div></div>
+    <div class="topic" id="t2"><div class="num">02</div><div><div class="tt">Leading Humans in an AI World</div><div class="td">Inspirational leadership through transformation</div></div></div>
+    <div class="topic" id="t3"><div class="num">03</div><div><div class="tt">Good People Still Win</div><div class="td">Purpose-driven service and commercial excellence</div></div></div>
+  </div>
+  <div id="panelnote">English · Mandarin · Cantonese · Bahasa Malaysia</div>
+
+  <div id="end">
+    <div class="glow"></div>
+    <div class="wrap">
+      <div class="kicker" id="ek">Keynote Speaker · Asia</div>
+      <div class="n" id="en">MICHAEL TEOH</div>
+      <div class="s" id="es">Warm. Thought-provoking. Built for global audiences.</div>
+      <div class="bar" id="eb"></div>
+      <div id="stats">
+        <div class="stat" id="s1"><b>100,000+</b><span>Professionals trained</span></div>
+        <div class="stat" id="s2"><b>43</b><span>Countries</span></div>
+        <div class="stat" id="s3"><b>4×</b><span>TEDx speaker</span></div>
+      </div>
+      <div class="foot" id="ef">Has shared the stage with Sir Richard Branson and Tan Sri Tony Fernandes</div>
+    </div>
+  </div>
+
+  <audio id="vo" data-role="voice" src="media/voice.wav" data-start="0" data-volume="1"></audio>
+  <audio id="sfx1" src="sfx/sx-whoosh-soft.wav" data-start="7.35" data-volume="0.35" data-duration="1.2"></audio>
+  <audio id="sfx2" src="sfx/sx-pop.wav" data-start="10.0" data-volume="0.4" data-duration="0.6"></audio>
+  <audio id="sfx3" src="sfx/sx-pop-2.wav" data-start="10.45" data-volume="0.4" data-duration="0.6"></audio>
+  <audio id="sfx4" src="sfx/sx-pop-3.wav" data-start="10.9" data-volume="0.4" data-duration="0.6"></audio>
+  <audio id="sfx5" src="sfx/sx-whoosh-soft.wav" data-start="16.4" data-volume="0.3" data-duration="1.0"></audio>
+  <audio id="sfx6" src="sfx/sx-whoosh-soft.wav" data-start="27.7" data-volume="0.3" data-duration="1.0"></audio>
+  <audio id="sfx7" src="sfx/sx-whoosh-soft.wav" data-start="41.6" data-volume="0.3" data-duration="1.0"></audio>
+  <audio id="sfx8" src="sfx/sx-whoosh-soft.wav" data-start="43.8" data-volume="0.3" data-duration="1.0"></audio>
+  <audio id="sfx9" src="sfx/sx-whoosh-cinematic.wav" data-start="49.6" data-volume="0.35" data-duration="1.6"></audio>
+  <audio id="sfx10" src="sfx/sx-pop.wav" data-start="51.0" data-volume="0.35" data-duration="0.6"></audio>
+  <audio id="sfx11" src="sfx/sx-pop-2.wav" data-start="51.6" data-volume="0.35" data-duration="0.6"></audio>
+  <audio id="sfx12" src="sfx/sx-pop-3.wav" data-start="52.2" data-volume="0.35" data-duration="0.6"></audio>
+  <audio id="sfx13" src="sfx/sx-impact-bass-2.wav" data-start="59.0" data-volume="0.45" data-duration="2.0"></audio>
+  <audio id="sfx14" src="sfx/sx-sparkle.wav" data-start="61.3" data-volume="0.3" data-duration="1.5"></audio>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const inT = (sel, t) => tl.fromTo(sel, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, t);
+  const outT = (sel, t) => tl.to(sel, { opacity: 0, y: -12, duration: 0.35, ease: "power2.in" }, t);
+  const shade = (a, b) => { tl.to("#shade", { opacity: 1, duration: 0.4 }, a); tl.to("#shade", { opacity: 0, duration: 0.4 }, b); };
+
+  // 7.4-9.3: name (after the reel's own intro graphics clear)
+  shade(7.3, 15.7);
+  inT("#name", 7.45); outT("#name", 9.6);
+  // 9.9-15.6: credential chips
+  ["#c1", "#c2", "#c3"].forEach((s, i) => tl.fromTo(s, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: "back.out(1.6)" }, 10.0 + i * 0.45));
+  tl.to(".chip", { opacity: 0, x: -30, duration: 0.35, stagger: 0.08, ease: "power2.in" }, 15.3);
+
+  // theme tags at each chapter
+  const tag = (id, a, b) => {
+    shade(a - 0.1, b);
+    tl.fromTo(id + " .rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, a);
+    inT(id, a); outT(id, b);
+  };
+  tag("#tag1", 16.5, 24.4);
+  tag("#tag2", 27.8, 36.0);
+  tag("#tag3", 41.7, 43.3);
+  tag("#tag4", 43.9, 49.3);
+
+  // 49.6-59.0: stage shrinks into a framed window on the right; topics on the left
+  tl.to("#panel", { opacity: 1, duration: 0.6, ease: "power2.out" }, 49.6);
+  tl.to("#stage", { x: 1010, y: 250, scale: 0.43, duration: 0.9, ease: "power3.inOut" }, 49.6);
+  tl.to("#frame", { opacity: 1, borderWidth: 10, duration: 0.6 }, 50.0);
+  inT("#tk", 50.4); inT("#th", 50.6);
+  ["#t1", "#t2", "#t3"].forEach((s, i) => tl.fromTo(s, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 51.0 + i * 0.6));
+  inT("#panelnote", 53.2);
+
+  // 59.2-end: end card
+  tl.to(["#topics", "#panelnote"], { opacity: 0, duration: 0.3 }, 59.2);
+  tl.set(["#topics", "#panelnote", "#stage"], { visibility: "hidden" }, 59.75);
+  tl.to("#end", { opacity: 1, duration: 0.5, ease: "power2.out" }, 59.2);
+  inT("#ek", 59.6);
+  tl.fromTo("#en", { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.7, ease: "expo.out" }, 59.75);
+  inT("#es", 60.3);
+  tl.fromTo("#eb", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 60.6);
+  ["#s1", "#s2", "#s3"].forEach((s, i) => inT(s, 61.0 + i * 0.25));
+  tl.to("#ef", { opacity: 1, duration: 0.6 }, 62.2);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>
