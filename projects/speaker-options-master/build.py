@@ -62,7 +62,7 @@ seg(MICH, 0.20, 9.50)
 seg(MICH, 30.25, 40.32)
 seg(MICH, 64.40, 73.30)
 seg(MICH, 110.90, 119.95)
-mark('m_fit'); card(MICH, 132.5, 8.0)
+mark('m_fit'); card(MICH, 132.5, 11.0)
 # ---- Option 02 Scott
 mark('s_intro'); card(SCO, 51.0, 6.0)
 mark('s_foot')
@@ -70,13 +70,13 @@ seg(SCO, 1.60, 4.40, vsrc=SCO, va=21.07)       # his voice over room B-roll
 seg(SCO, 4.40, 12.40)                           # Scott on stage, in sync
 for a, b in ((13.00, 13.83), (43.67, 45.03), (51.00, 55.87), (55.87, 57.33), (57.33, 58.17), (67.23, 70.80)):
     seg(SCO, a, b, vol=0.22)
-mark('s_fit'); card(SCO, 22.3, 8.0)
+mark('s_fit'); card(SCO, 22.3, 11.0)
 # ---- Option 03 Andreas
 mark('a_intro'); card(AND, 15.3, 6.0)
 mark('a_foot')
 for a, b in ((0.95, 8.15), (15.30, 22.03), (29.50, 33.43), (36.40, 48.03)):
     seg(AND, a, b, audio=False)
-mark('a_fit'); card(AND, 36.4, 8.0)
+mark('a_fit'); card(AND, 36.4, 11.0)
 # ---- Choose
 mark('choose'); card(AND, 0.95, 16.0)
 mark('end')

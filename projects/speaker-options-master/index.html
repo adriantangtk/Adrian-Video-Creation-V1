@@ -56,14 +56,19 @@
 
   /* keynote fit */
   .fit { z-index: 5; background: rgba(16,28,54,.93); }
-  .fit .wrap { position: absolute; left: 140px; top: 190px; width: 1640px; }
-  .fit h3 { font-weight: 700; font-size: 70px; line-height: 1.08; letter-spacing: -.01em; margin: 22px 0 52px; max-width: 1560px; }
-  .fit .cols { display: flex; gap: 36px; }
-  .fit .col { flex: 1; background: var(--cream); color: var(--navy); border-top: 10px solid var(--gold); padding: 32px 36px 36px; opacity: 0; }
-  .fit .col b { display: block; font-weight: 700; font-size: 34px; margin-bottom: 12px; }
-  .fit .col span { font-weight: 500; font-size: 30px; line-height: 1.35; }
-  .fit .arc { display: flex; gap: 18px; margin-top: 46px; align-items: center; }
-  .fit .arc .lab { font-weight: 600; font-size: 24px; color: var(--muted); letter-spacing: .12em; text-transform: uppercase; margin-right: 10px; }
+  .fit .wrap { position: absolute; left: 120px; top: 165px; width: 1680px; }
+  .fit h3 { font-weight: 700; font-size: 58px; line-height: 1.08; letter-spacing: -.01em; margin: 18px 0 40px; max-width: 1640px; }
+  .fit .cols { display: flex; gap: 40px; }
+  .fit .col { flex: 1; background: var(--cream); color: var(--navy); border-top: 10px solid var(--gold); padding: 30px 36px 30px; opacity: 0; height: 590px; position: relative; }
+  .fit .col .th { font-weight: 700; font-size: 21px; letter-spacing: .16em; text-transform: uppercase; color: #9A6A00; }
+  .fit .col .tt { font-weight: 700; font-size: 44px; line-height: 1.1; margin-top: 10px; }
+  .fit .col .fl { font-weight: 500; font-size: 27px; line-height: 1.35; color: #3A4664; margin-top: 12px; min-height: 73px; }
+  .fit .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
+  .fit .step { font-weight: 600; font-size: 28px; padding: 16px 20px; background: #fff; border-left: 6px solid var(--gold); color: var(--navy); opacity: 0; }
+  .fit .step i { font-style: normal; color: #B07A00; font-weight: 700; margin-right: 10px; }
+  .fit .cl { position: absolute; left: 36px; right: 36px; bottom: 28px; padding: 16px 20px; background: var(--navy); color: #fff; opacity: 0; }
+  .fit .cl b { display: block; color: var(--gold); font-size: 25px; font-weight: 700; }
+  .fit .cl span { font-weight: 500; font-size: 25px; line-height: 1.3; }
   .step { font-weight: 600; font-size: 28px; padding: 12px 22px; border: 2px solid rgba(255,192,46,.75); border-radius: 40px; opacity: 0; }
   .step i { font-style: normal; color: var(--gold); font-weight: 700; margin-right: 10px; }
   .fit .close { margin-top: 40px; font-weight: 500; font-size: 30px; color: var(--cream); opacity: 0; }
@@ -90,8 +95,8 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="157.54" data-fps="30" data-width="1920" data-height="1080">
-  <video id="face" src="media/base.mp4" muted playsinline data-start="0" data-duration="157.54" data-track-index="0"></video>
+<div id="root" data-composition-id="main" data-start="0" data-duration="166.54" data-fps="30" data-width="1920" data-height="1080">
+  <video id="face" src="media/base.mp4" muted playsinline data-start="0" data-duration="166.54" data-track-index="0"></video>
 
   <div id="open" class="layer">
     <div class="wrap">
@@ -128,13 +133,12 @@
       <div id="fmk" class="kicker">Option 01 &middot; Michael Teoh &middot; Proposed keynote</div>
       <h3 id="fmh">Beyond Boundaries: The Courage to Think Differently</h3>
       <div class="cols">
-        <div id="fmc0" class="col"><b>Beyond Boundaries</b><span>A year across 22 countries after winning Your Big Year</span></div>
-        <div id="fmc1" class="col"><b>The Courage to Think Differently</b><span>A shy, bullied introvert who became a four-time TEDx speaker and founder</span></div>
+
+        <div id="fmc0" class="col"><div class="th">Theme: Beyond Boundaries</div><div class="tt">Talk outline</div><div class="fl">A year across 22 countries after winning Your Big Year</div>
+          <div class="steps"><div id="fms00" class="step"><i>01</i>Leave the Map</div><div id="fms01" class="step"><i>02</i>Cross Cultures</div><div id="fms02" class="step"><i>03</i>Connect People</div><div id="fms03" class="step"><i>04</i>Grow Together</div></div><div id="fmx0" class="cl"><b>Closing: My Next Boundary</b><span>Each attendee: one boundary to cross in 2027: a new market, a new culture or an old habit.</span></div></div>
+        <div id="fmc1" class="col"><div class="th">Theme: The Courage to Think Differently</div><div class="tt">Talk outline</div><div class="fl">A shy, bullied introvert who became a four-time TEDx speaker and founder</div>
+          <div class="steps"><div id="fms10" class="step"><i>01</i>Question</div><div id="fms11" class="step"><i>02</i>Embrace Risk</div><div id="fms12" class="step"><i>03</i>Back the Idea</div><div id="fms13" class="step"><i>04</i>Use Your Difference</div></div><div id="fmx1" class="cl"><b>Closing: One Brave Idea</b><span>Each attendee: one assumption to challenge, one idea to act on within 30 days.</span></div></div>
       </div>
-      <div class="arc"><span id="fmal" class="lab">Story arc</span>
-<div id="fms0" class="step"><i>01</i>Leave the Map</div><div id="fms1" class="step"><i>02</i>Cross Cultures</div><div id="fms2" class="step"><i>03</i>Connect People</div><div id="fms3" class="step"><i>04</i>Grow Together</div>
-      </div>
-      <div id="fmx" class="close">Closing: each attendee names one boundary to cross in 2027.</div>
     </div>
   </div>
 
@@ -158,13 +162,12 @@
       <div id="fsk" class="kicker">Option 02 &middot; Scott Hensarling &middot; Proposed keynote</div>
       <h3 id="fsh">Beyond Boundaries: Leading Across Cultures with Purpose</h3>
       <div class="cols">
-        <div id="fsc0" class="col"><b>Beyond Boundaries</b><span>35 years leading across Asia Pacific, 10 countries lived in</span></div>
-        <div id="fsc1" class="col"><b>The Courage to Think Differently</b><span>Playing to win, not playing not to lose</span></div>
+
+        <div id="fsc0" class="col"><div class="th">Theme: Beyond Boundaries</div><div class="tt">Leading Across Cultures</div><div class="fl">35 years leading across Asia Pacific, 10 countries lived in</div>
+          <div class="steps"><div id="fss00" class="step"><i>01</i>Start With Purpose</div><div id="fss01" class="step"><i>02</i>Read the Culture</div><div id="fss02" class="step"><i>03</i>Play to Win</div><div id="fss03" class="step"><i>04</i>Change the Habits</div></div><div id="fsx0" class="cl"><b>Closing: My Strategic Bet</b><span>Each attendee: one safe choice to turn into a strategic bet in 2027.</span></div></div>
+        <div id="fsc1" class="col"><div class="th">Theme: The Courage to Think Differently</div><div class="tt">Making the Bold Bet</div><div class="fl">Playing to win, not playing not to lose</div>
+          <div class="steps"><div id="fss10" class="step"><i>01</i>Spot the Safe Middle</div><div id="fss11" class="step"><i>02</i>Make the Bet</div><div id="fss12" class="step"><i>03</i>Go First</div><div id="fss13" class="step"><i>04</i>Be Your Whole Self</div></div><div id="fsx1" class="cl"><b>Closing: Go First</b><span>Each attendee: one move to make first, so the team has permission to follow.</span></div></div>
       </div>
-      <div class="arc"><span id="fsal" class="lab">Story arc</span>
-<div id="fss0" class="step"><i>01</i>Start With Purpose</div><div id="fss1" class="step"><i>02</i>Read the Culture</div><div id="fss2" class="step"><i>03</i>Play to Win</div><div id="fss3" class="step"><i>04</i>Change the Habits</div>
-      </div>
-      <div id="fsx" class="close">Closing: each attendee names one safe choice to turn into a strategic bet in 2027.</div>
     </div>
   </div>
 
@@ -188,13 +191,12 @@
       <div id="fak" class="kicker">Option 03 &middot; Andreas Vogiatzakis &middot; Proposed keynote</div>
       <h3 id="fah">Courage at the Crossroads: Leading Beyond Boundaries</h3>
       <div class="cols">
-        <div id="fac0" class="col"><b>Beyond Boundaries</b><span>A career built from Greece to New York, Tokyo, Taiwan and Malaysia</span></div>
-        <div id="fac1" class="col"><b>The Courage to Think Differently</b><span>Leaving the CEO role mid-pandemic to start again</span></div>
+
+        <div id="fac0" class="col"><div class="th">Theme: Beyond Boundaries</div><div class="tt">Leading Beyond Borders</div><div class="fl">A career built from Greece to New York, Tokyo, Taiwan and Malaysia</div>
+          <div class="steps"><div id="fas00" class="step"><i>01</i>Leave Home</div><div id="fas01" class="step"><i>02</i>Learn Each Market</div><div id="fas02" class="step"><i>03</i>Lead as the Outsider</div><div id="fas03" class="step"><i>04</i>Bring Others Along</div></div><div id="fax0" class="cl"><b>Closing: One Border, One Ally</b><span>Each attendee: one boundary to cross in 2027, and one person to bring along.</span></div></div>
+        <div id="fac1" class="col"><div class="th">Theme: The Courage to Think Differently</div><div class="tt">Courage to Choose</div><div class="fl">Leaving the CEO role mid-pandemic to start again</div>
+          <div class="steps"><div id="fas10" class="step"><i>01</i>Know Yourself</div><div id="fas11" class="step"><i>02</i>Cross the Border</div><div id="fas12" class="step"><i>03</i>Choose Anyway</div><div id="fas13" class="step"><i>04</i>Be Understood</div></div><div id="fax1" class="cl"><b>Closing: My Crossroads</b><span>Each attendee: one decision put off, and the first step to take.</span></div></div>
       </div>
-      <div class="arc"><span id="faal" class="lab">Story arc</span>
-<div id="fas0" class="step"><i>01</i>Know Yourself</div><div id="fas1" class="step"><i>02</i>Cross the Border</div><div id="fas2" class="step"><i>03</i>Choose Anyway</div><div id="fas3" class="step"><i>04</i>Be Understood</div>
-      </div>
-      <div id="fax" class="close">Closing: each attendee names one decision they have been putting off, and the first step.</div>
     </div>
   </div>
 
@@ -229,45 +231,57 @@
   <audio id="sfx10" src="sfx/sx-pop-3.wav" data-start="11.6" data-volume="0.28" data-duration="0.6"></audio>
   <audio id="sfx11" src="sfx/sx-whoosh-soft.wav" data-start="14.9" data-volume="0.3" data-duration="0.64"></audio>
   <audio id="sfx12" src="sfx/sx-whoosh.wav" data-start="52.12" data-volume="0.32" data-duration="0.57"></audio>
-  <audio id="sfx13" src="sfx/sx-pop.wav" data-start="53.52" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx14" src="sfx/sx-pop-2.wav" data-start="53.92" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx15" src="sfx/sx-pop.wav" data-start="54.92" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx16" src="sfx/sx-pop-2.wav" data-start="55.22" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx17" src="sfx/sx-pop-3.wav" data-start="55.52" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx18" src="sfx/sx-pop-4.wav" data-start="55.82" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx19" src="sfx/sx-whoosh.wav" data-start="60.12" data-volume="0.32" data-duration="0.57"></audio>
-  <audio id="sfx20" src="sfx/sx-pop.wav" data-start="61.92" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx21" src="sfx/sx-pop-2.wav" data-start="62.42" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx22" src="sfx/sx-pop-3.wav" data-start="62.92" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx23" src="sfx/sx-whoosh-soft.wav" data-start="66.22" data-volume="0.3" data-duration="0.64"></audio>
-  <audio id="sfx24" src="sfx/sx-whoosh.wav" data-start="89.85" data-volume="0.32" data-duration="0.57"></audio>
-  <audio id="sfx25" src="sfx/sx-pop.wav" data-start="91.25" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx26" src="sfx/sx-pop-2.wav" data-start="91.65" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx27" src="sfx/sx-pop.wav" data-start="92.65" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx28" src="sfx/sx-pop-2.wav" data-start="92.95" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx29" src="sfx/sx-pop-3.wav" data-start="93.25" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx30" src="sfx/sx-pop-4.wav" data-start="93.55" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx31" src="sfx/sx-whoosh.wav" data-start="97.85" data-volume="0.32" data-duration="0.57"></audio>
-  <audio id="sfx32" src="sfx/sx-pop.wav" data-start="99.65" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx33" src="sfx/sx-pop-2.wav" data-start="100.15" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx34" src="sfx/sx-pop-3.wav" data-start="100.65" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx35" src="sfx/sx-whoosh-soft.wav" data-start="103.95" data-volume="0.3" data-duration="0.64"></audio>
-  <audio id="sfx36" src="sfx/sx-whoosh.wav" data-start="133.34" data-volume="0.32" data-duration="0.57"></audio>
-  <audio id="sfx37" src="sfx/sx-pop.wav" data-start="134.74" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx38" src="sfx/sx-pop-2.wav" data-start="135.14" data-volume="0.28" data-duration="0.6"></audio>
-  <audio id="sfx39" src="sfx/sx-pop.wav" data-start="136.14" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx40" src="sfx/sx-pop-2.wav" data-start="136.44" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx41" src="sfx/sx-pop-3.wav" data-start="136.74" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx42" src="sfx/sx-pop-4.wav" data-start="137.04" data-volume="0.22" data-duration="0.5"></audio>
-  <audio id="sfx43" src="sfx/sx-whoosh.wav" data-start="141.34" data-volume="0.32" data-duration="0.57"></audio>
-  <audio id="sfx44" src="sfx/sx-pop-2.wav" data-start="142.84" data-volume="0.3" data-duration="0.6"></audio>
-  <audio id="sfx45" src="sfx/sx-pop-3.wav" data-start="143.29" data-volume="0.3" data-duration="0.6"></audio>
-  <audio id="sfx46" src="sfx/sx-pop-4.wav" data-start="143.74" data-volume="0.3" data-duration="0.6"></audio>
-  <audio id="sfx47" src="sfx/sx-impact-bass-2.wav" data-start="144.78" data-volume="0.4" data-duration="2.0"></audio>
-  <audio id="sfx48" src="sfx/sx-click-soft.wav" data-start="148.54" data-volume="0.25" data-duration="0.4"></audio>
-  <audio id="sfx49" src="sfx/sx-click-soft.wav" data-start="149.94" data-volume="0.25" data-duration="0.4"></audio>
-  <audio id="sfx50" src="sfx/sx-click-soft.wav" data-start="151.34" data-volume="0.25" data-duration="0.4"></audio>
-  <audio id="sfx51" src="sfx/sx-sparkle.wav" data-start="153.04" data-volume="0.28" data-duration="1.5"></audio>
+  <audio id="sfx13" src="sfx/sx-whoosh-soft.wav" data-start="53.42" data-volume="0.22" data-duration="0.64"></audio>
+  <audio id="sfx14" src="sfx/sx-pop.wav" data-start="54.12" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx15" src="sfx/sx-pop-2.wav" data-start="54.42" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx16" src="sfx/sx-pop-3.wav" data-start="54.72" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx17" src="sfx/sx-pop-4.wav" data-start="55.02" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx18" src="sfx/sx-whoosh-soft.wav" data-start="56.32" data-volume="0.22" data-duration="0.64"></audio>
+  <audio id="sfx19" src="sfx/sx-pop.wav" data-start="57.02" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx20" src="sfx/sx-pop-2.wav" data-start="57.32" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx21" src="sfx/sx-pop-3.wav" data-start="57.62" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx22" src="sfx/sx-pop-4.wav" data-start="57.92" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx23" src="sfx/sx-whoosh.wav" data-start="63.12" data-volume="0.32" data-duration="0.57"></audio>
+  <audio id="sfx24" src="sfx/sx-pop.wav" data-start="64.92" data-volume="0.28" data-duration="0.6"></audio>
+  <audio id="sfx25" src="sfx/sx-pop-2.wav" data-start="65.42" data-volume="0.28" data-duration="0.6"></audio>
+  <audio id="sfx26" src="sfx/sx-pop-3.wav" data-start="65.92" data-volume="0.28" data-duration="0.6"></audio>
+  <audio id="sfx27" src="sfx/sx-whoosh-soft.wav" data-start="69.22" data-volume="0.3" data-duration="0.64"></audio>
+  <audio id="sfx28" src="sfx/sx-whoosh.wav" data-start="92.85" data-volume="0.32" data-duration="0.57"></audio>
+  <audio id="sfx29" src="sfx/sx-whoosh-soft.wav" data-start="94.15" data-volume="0.22" data-duration="0.64"></audio>
+  <audio id="sfx30" src="sfx/sx-pop.wav" data-start="94.85" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx31" src="sfx/sx-pop-2.wav" data-start="95.15" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx32" src="sfx/sx-pop-3.wav" data-start="95.45" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx33" src="sfx/sx-pop-4.wav" data-start="95.75" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx34" src="sfx/sx-whoosh-soft.wav" data-start="97.05" data-volume="0.22" data-duration="0.64"></audio>
+  <audio id="sfx35" src="sfx/sx-pop.wav" data-start="97.75" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx36" src="sfx/sx-pop-2.wav" data-start="98.05" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx37" src="sfx/sx-pop-3.wav" data-start="98.35" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx38" src="sfx/sx-pop-4.wav" data-start="98.65" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx39" src="sfx/sx-whoosh.wav" data-start="103.85" data-volume="0.32" data-duration="0.57"></audio>
+  <audio id="sfx40" src="sfx/sx-pop.wav" data-start="105.65" data-volume="0.28" data-duration="0.6"></audio>
+  <audio id="sfx41" src="sfx/sx-pop-2.wav" data-start="106.15" data-volume="0.28" data-duration="0.6"></audio>
+  <audio id="sfx42" src="sfx/sx-pop-3.wav" data-start="106.65" data-volume="0.28" data-duration="0.6"></audio>
+  <audio id="sfx43" src="sfx/sx-whoosh-soft.wav" data-start="109.95" data-volume="0.3" data-duration="0.64"></audio>
+  <audio id="sfx44" src="sfx/sx-whoosh.wav" data-start="139.34" data-volume="0.32" data-duration="0.57"></audio>
+  <audio id="sfx45" src="sfx/sx-whoosh-soft.wav" data-start="140.64" data-volume="0.22" data-duration="0.64"></audio>
+  <audio id="sfx46" src="sfx/sx-pop.wav" data-start="141.34" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx47" src="sfx/sx-pop-2.wav" data-start="141.64" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx48" src="sfx/sx-pop-3.wav" data-start="141.94" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx49" src="sfx/sx-pop-4.wav" data-start="142.24" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx50" src="sfx/sx-whoosh-soft.wav" data-start="143.54" data-volume="0.22" data-duration="0.64"></audio>
+  <audio id="sfx51" src="sfx/sx-pop.wav" data-start="144.24" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx52" src="sfx/sx-pop-2.wav" data-start="144.54" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx53" src="sfx/sx-pop-3.wav" data-start="144.84" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx54" src="sfx/sx-pop-4.wav" data-start="145.14" data-volume="0.2" data-duration="0.5"></audio>
+  <audio id="sfx55" src="sfx/sx-whoosh.wav" data-start="150.34" data-volume="0.32" data-duration="0.57"></audio>
+  <audio id="sfx56" src="sfx/sx-pop-2.wav" data-start="151.84" data-volume="0.3" data-duration="0.6"></audio>
+  <audio id="sfx57" src="sfx/sx-pop-3.wav" data-start="152.29" data-volume="0.3" data-duration="0.6"></audio>
+  <audio id="sfx58" src="sfx/sx-pop-4.wav" data-start="152.74" data-volume="0.3" data-duration="0.6"></audio>
+  <audio id="sfx59" src="sfx/sx-impact-bass-2.wav" data-start="153.78" data-volume="0.4" data-duration="2.0"></audio>
+  <audio id="sfx60" src="sfx/sx-click-soft.wav" data-start="157.54" data-volume="0.25" data-duration="0.4"></audio>
+  <audio id="sfx61" src="sfx/sx-click-soft.wav" data-start="158.94" data-volume="0.25" data-duration="0.4"></audio>
+  <audio id="sfx62" src="sfx/sx-click-soft.wav" data-start="160.34" data-volume="0.25" data-duration="0.4"></audio>
+  <audio id="sfx63" src="sfx/sx-sparkle.wav" data-start="162.04" data-volume="0.28" data-duration="1.5"></audio>
 </div>
 <script>
   const tl = gsap.timeline({ paused: true });
@@ -295,63 +309,78 @@
   tl.to(["#bm", "#shm"], { opacity: 0, duration: 0.4 }, 28.1);
   show("#fm", 52.32, 0.45);
   inT("#fmk", 52.62); inT("#fmh", 52.82, 36);
-  inT("#fmc0", 53.52); inT("#fmc1", 53.92);
-  inT("#fmal", 54.82, 14);
-  tl.fromTo("#fms0", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 54.92);
-  tl.fromTo("#fms1", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 55.22);
-  tl.fromTo("#fms2", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 55.52);
-  tl.fromTo("#fms3", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 55.82);
-  inT("#fmx", 56.32, 14);
-  hide("#fm", 59.87);
-  show("#is", 60.32, 0.4);
-  tl.fromTo("#isp", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.7, ease: "power3.out" }, 60.47);
-  inT("#iso", 60.72); inT("#isn", 60.92, 40); inT("#isr", 61.32);
-  inX("#isf0", 61.92);
-  inX("#isf1", 62.42);
-  inX("#isf2", 62.92);
-  hide("#is", 65.86999999999999);
-  show("#shs", 66.42, 0.4); inT("#bs", 66.72);
-  tl.to(["#bs", "#shs"], { opacity: 0, duration: 0.4 }, 72.22);
-  show("#fs", 90.05, 0.45);
-  inT("#fsk", 90.35); inT("#fsh", 90.55, 36);
-  inT("#fsc0", 91.25); inT("#fsc1", 91.64999999999999);
-  inT("#fsal", 92.55, 14);
-  tl.fromTo("#fss0", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 92.65);
-  tl.fromTo("#fss1", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 92.95);
-  tl.fromTo("#fss2", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 93.25);
-  tl.fromTo("#fss3", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 93.55);
-  inT("#fsx", 94.05, 14);
-  hide("#fs", 97.6);
-  show("#ia", 98.05, 0.4);
-  tl.fromTo("#iap", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.7, ease: "power3.out" }, 98.2);
-  inT("#iao", 98.45); inT("#ian", 98.64999999999999, 40); inT("#iar", 99.05);
-  inX("#iaf0", 99.65);
-  inX("#iaf1", 100.15);
-  inX("#iaf2", 100.65);
-  hide("#ia", 103.6);
-  show("#sha", 104.15, 0.4); inT("#ba", 104.45);
-  tl.to(["#ba", "#sha"], { opacity: 0, duration: 0.4 }, 109.95);
-  show("#fa", 133.54, 0.45);
-  inT("#fak", 133.84); inT("#fah", 134.04, 36);
-  inT("#fac0", 134.73999999999998); inT("#fac1", 135.14);
-  inT("#faal", 136.04, 14);
-  tl.fromTo("#fas0", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 136.14);
-  tl.fromTo("#fas1", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 136.44);
-  tl.fromTo("#fas2", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 136.74);
-  tl.fromTo("#fas3", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }, 137.04);
-  inT("#fax", 137.54, 14);
-  hide("#fa", 141.09);
-  show("#choose", 141.54, 0.5);
-  inT("#ck", 141.94); inT("#ch", 142.14, 36);
-  tl.fromTo("#cm", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 142.84);
-  tl.fromTo("#cs", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 143.29);
-  tl.fromTo("#ca", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 143.74);
-  tl.fromTo("#ca", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .55, ease: "back.out(1.6)" }, 145.14);
-  inT("#cn", 145.94, 12); show("#cc", 146.54, 0.6);
-  tl.to("#cm", { y: -14, duration: 0.35, ease: "power2.out" }, 148.54); tl.to("#cm", { y: 0, duration: 0.5, ease: "power2.inOut" }, 149.14);
-  tl.to("#cs", { y: -14, duration: 0.35, ease: "power2.out" }, 149.94); tl.to("#cs", { y: 0, duration: 0.5, ease: "power2.inOut" }, 150.54);
-  tl.to("#ca", { y: -14, duration: 0.35, ease: "power2.out" }, 151.34); tl.to("#ca", { y: 0, duration: 0.5, ease: "power2.inOut" }, 151.94);
-  tl.fromTo("#ca .q", { scale: 1 }, { scale: 1.06, duration: 0.4, yoyo: true, repeat: 1, ease: "power2.inOut" }, 153.04);
+  inT("#fmc0", 53.42, 40);
+  tl.fromTo("#fms00", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 54.12);
+  tl.fromTo("#fms01", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 54.42);
+  tl.fromTo("#fms02", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 54.72);
+  tl.fromTo("#fms03", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 55.02);
+  inT("#fmx0", 55.52, 14);
+  inT("#fmc1", 56.32, 40);
+  tl.fromTo("#fms10", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 57.02);
+  tl.fromTo("#fms11", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 57.32);
+  tl.fromTo("#fms12", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 57.62);
+  tl.fromTo("#fms13", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 57.92);
+  inT("#fmx1", 58.42, 14);
+  hide("#fm", 62.87);
+  show("#is", 63.32, 0.4);
+  tl.fromTo("#isp", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.7, ease: "power3.out" }, 63.47);
+  inT("#iso", 63.72); inT("#isn", 63.92, 40); inT("#isr", 64.32);
+  inX("#isf0", 64.92);
+  inX("#isf1", 65.42);
+  inX("#isf2", 65.92);
+  hide("#is", 68.86999999999999);
+  show("#shs", 69.42, 0.4); inT("#bs", 69.72);
+  tl.to(["#bs", "#shs"], { opacity: 0, duration: 0.4 }, 75.22);
+  show("#fs", 93.05, 0.45);
+  inT("#fsk", 93.35); inT("#fsh", 93.55, 36);
+  inT("#fsc0", 94.15, 40);
+  tl.fromTo("#fss00", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 94.85);
+  tl.fromTo("#fss01", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 95.15);
+  tl.fromTo("#fss02", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 95.45);
+  tl.fromTo("#fss03", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 95.75);
+  inT("#fsx0", 96.25, 14);
+  inT("#fsc1", 97.05, 40);
+  tl.fromTo("#fss10", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 97.75);
+  tl.fromTo("#fss11", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 98.05);
+  tl.fromTo("#fss12", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 98.35);
+  tl.fromTo("#fss13", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 98.65);
+  inT("#fsx1", 99.15, 14);
+  hide("#fs", 103.6);
+  show("#ia", 104.05, 0.4);
+  tl.fromTo("#iap", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.7, ease: "power3.out" }, 104.2);
+  inT("#iao", 104.45); inT("#ian", 104.64999999999999, 40); inT("#iar", 105.05);
+  inX("#iaf0", 105.65);
+  inX("#iaf1", 106.15);
+  inX("#iaf2", 106.65);
+  hide("#ia", 109.6);
+  show("#sha", 110.15, 0.4); inT("#ba", 110.45);
+  tl.to(["#ba", "#sha"], { opacity: 0, duration: 0.4 }, 115.95);
+  show("#fa", 139.54, 0.45);
+  inT("#fak", 139.84); inT("#fah", 140.04, 36);
+  inT("#fac0", 140.64, 40);
+  tl.fromTo("#fas00", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 141.34);
+  tl.fromTo("#fas01", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 141.64);
+  tl.fromTo("#fas02", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 141.94);
+  tl.fromTo("#fas03", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 142.24);
+  inT("#fax0", 142.74, 14);
+  inT("#fac1", 143.54, 40);
+  tl.fromTo("#fas10", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 144.24);
+  tl.fromTo("#fas11", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 144.54);
+  tl.fromTo("#fas12", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 144.84);
+  tl.fromTo("#fas13", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .4, ease: "power3.out" }, 145.14);
+  inT("#fax1", 145.64, 14);
+  hide("#fa", 150.09);
+  show("#choose", 150.54, 0.5);
+  inT("#ck", 150.94); inT("#ch", 151.14, 36);
+  tl.fromTo("#cm", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 151.84);
+  tl.fromTo("#cs", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 152.29);
+  tl.fromTo("#ca", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 152.74);
+  tl.fromTo("#ca", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .55, ease: "back.out(1.6)" }, 154.14);
+  inT("#cn", 154.94, 12); show("#cc", 155.54, 0.6);
+  tl.to("#cm", { y: -14, duration: 0.35, ease: "power2.out" }, 157.54); tl.to("#cm", { y: 0, duration: 0.5, ease: "power2.inOut" }, 158.14);
+  tl.to("#cs", { y: -14, duration: 0.35, ease: "power2.out" }, 158.94); tl.to("#cs", { y: 0, duration: 0.5, ease: "power2.inOut" }, 159.54);
+  tl.to("#ca", { y: -14, duration: 0.35, ease: "power2.out" }, 160.34); tl.to("#ca", { y: 0, duration: 0.5, ease: "power2.inOut" }, 160.94);
+  tl.fromTo("#ca .q", { scale: 1 }, { scale: 1.06, duration: 0.4, yoyo: true, repeat: 1, ease: "power2.inOut" }, 162.04);
   window.__timelines = window.__timelines || {};
   window.__timelines["main"] = tl;
   tl.seek(0);

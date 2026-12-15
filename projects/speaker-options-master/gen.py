@@ -15,8 +15,10 @@ SP = [
          where='Live stage footage', session='Beyond Boundaries: The Courage to Think Differently',
          bb='A year across 22 countries after winning Your Big Year',
          ct='A shy, bullied introvert who became a four-time TEDx speaker and founder',
-         arc=['Leave the Map', 'Cross Cultures', 'Connect People', 'Grow Together'],
-         close='Closing: each attendee names one boundary to cross in 2027.'),
+         t0='Beyond Boundaries', a0=['Leave the Map', 'Cross Cultures', 'Connect People', 'Grow Together'],
+         x0=('My Next Boundary', 'one boundary to cross in 2027: a new market, a new culture or an old habit'),
+         t1='The Courage to Think Differently', a1=['Question', 'Embrace Risk', 'Back the Idea', 'Use Your Difference'],
+         x1=('One Brave Idea', 'one assumption to challenge, one idea to act on within 30 days')),
     dict(k='s', n='02', img='scott', first='Scott', last='Hensarling',
          role='Co-Founder, Pemalyst Advisory &middot; Former MD, Korn Ferry Advisory Malaysia',
          facts=[('35 years', 'leading and coaching across Asia Pacific'),
@@ -25,8 +27,10 @@ SP = [
          where='Live session footage', session='Beyond Boundaries: Leading Across Cultures with Purpose',
          bb='35 years leading across Asia Pacific, 10 countries lived in',
          ct='Playing to win, not playing not to lose',
-         arc=['Start With Purpose', 'Read the Culture', 'Play to Win', 'Change the Habits'],
-         close='Closing: each attendee names one safe choice to turn into a strategic bet in 2027.'),
+         t0='Leading Across Cultures', a0=['Start With Purpose', 'Read the Culture', 'Play to Win', 'Change the Habits'],
+         x0=('My Strategic Bet', 'one safe choice to turn into a strategic bet in 2027'),
+         t1='Making the Bold Bet', a1=['Spot the Safe Middle', 'Make the Bet', 'Go First', 'Be Your Whole Self'],
+         x1=('Go First', 'one move to make first, so the team has permission to follow')),
     dict(k='a', n='03', img='andreas', first='Andreas', last='Vogiatzakis',
          role='Founder, AMVPLUS Advisory &middot; Ex-Group CEO, Star Media Group &middot; TEDx Speaker',
          facts=[('4 countries', 'careers rebuilt: US, Japan, Taiwan, Malaysia'),
@@ -35,8 +39,10 @@ SP = [
          where='Live stage footage &middot; BrandFest 2022, Kuala Lumpur', session='Courage at the Crossroads: Leading Beyond Boundaries',
          bb='A career built from Greece to New York, Tokyo, Taiwan and Malaysia',
          ct='Leaving the CEO role mid-pandemic to start again',
-         arc=['Know Yourself', 'Cross the Border', 'Choose Anyway', 'Be Understood'],
-         close='Closing: each attendee names one decision they have been putting off, and the first step.'),
+         t0='Leading Beyond Borders', a0=['Leave Home', 'Learn Each Market', 'Lead as the Outsider', 'Bring Others Along'],
+         x0=('One Border, One Ally', 'one boundary to cross in 2027, and one person to bring along'),
+         t1='Courage to Choose', a1=['Know Yourself', 'Cross the Border', 'Choose Anyway', 'Be Understood'],
+         x1=('My Crossroads', 'one decision put off, and the first step to take')),
 ]
 BEST = {
     'm': 'High-energy personal story: from bullied introvert to the global stage',
@@ -104,14 +110,19 @@ A(f'''<!doctype html>
 
   /* keynote fit */
   .fit {{ z-index: 5; background: rgba(16,28,54,.93); }}
-  .fit .wrap {{ position: absolute; left: 140px; top: 190px; width: 1640px; }}
-  .fit h3 {{ font-weight: 700; font-size: 70px; line-height: 1.08; letter-spacing: -.01em; margin: 22px 0 52px; max-width: 1560px; }}
-  .fit .cols {{ display: flex; gap: 36px; }}
-  .fit .col {{ flex: 1; background: var(--cream); color: var(--navy); border-top: 10px solid var(--gold); padding: 32px 36px 36px; opacity: 0; }}
-  .fit .col b {{ display: block; font-weight: 700; font-size: 34px; margin-bottom: 12px; }}
-  .fit .col span {{ font-weight: 500; font-size: 30px; line-height: 1.35; }}
-  .fit .arc {{ display: flex; gap: 18px; margin-top: 46px; align-items: center; }}
-  .fit .arc .lab {{ font-weight: 600; font-size: 24px; color: var(--muted); letter-spacing: .12em; text-transform: uppercase; margin-right: 10px; }}
+  .fit .wrap {{ position: absolute; left: 120px; top: 165px; width: 1680px; }}
+  .fit h3 {{ font-weight: 700; font-size: 58px; line-height: 1.08; letter-spacing: -.01em; margin: 18px 0 40px; max-width: 1640px; }}
+  .fit .cols {{ display: flex; gap: 40px; }}
+  .fit .col {{ flex: 1; background: var(--cream); color: var(--navy); border-top: 10px solid var(--gold); padding: 30px 36px 30px; opacity: 0; height: 590px; position: relative; }}
+  .fit .col .th {{ font-weight: 700; font-size: 21px; letter-spacing: .16em; text-transform: uppercase; color: #9A6A00; }}
+  .fit .col .tt {{ font-weight: 700; font-size: 44px; line-height: 1.1; margin-top: 10px; }}
+  .fit .col .fl {{ font-weight: 500; font-size: 27px; line-height: 1.35; color: #3A4664; margin-top: 12px; min-height: 73px; }}
+  .fit .steps {{ display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }}
+  .fit .step {{ font-weight: 600; font-size: 28px; padding: 16px 20px; background: #fff; border-left: 6px solid var(--gold); color: var(--navy); opacity: 0; }}
+  .fit .step i {{ font-style: normal; color: #B07A00; font-weight: 700; margin-right: 10px; }}
+  .fit .cl {{ position: absolute; left: 36px; right: 36px; bottom: 28px; padding: 16px 20px; background: var(--navy); color: #fff; opacity: 0; }}
+  .fit .cl b {{ display: block; color: var(--gold); font-size: 25px; font-weight: 700; }}
+  .fit .cl span {{ font-weight: 500; font-size: 25px; line-height: 1.3; }}
   .step {{ font-weight: 600; font-size: 28px; padding: 12px 22px; border: 2px solid rgba(255,192,46,.75); border-radius: 40px; opacity: 0; }}
   .step i {{ font-style: normal; color: var(--gold); font-weight: 700; margin-right: 10px; }}
   .fit .close {{ margin-top: 40px; font-weight: 500; font-size: 30px; color: var(--cream); opacity: 0; }}
@@ -176,13 +187,13 @@ for s in SP:
       <div id="f{k}k" class="kicker">Option {s['n']} &middot; {s['first']} {s['last']} &middot; Proposed keynote</div>
       <h3 id="f{k}h">{s['session']}</h3>
       <div class="cols">
-        <div id="f{k}c0" class="col"><b>Beyond Boundaries</b><span>{s['bb']}</span></div>
-        <div id="f{k}c1" class="col"><b>The Courage to Think Differently</b><span>{s['ct']}</span></div>
-      </div>
-      <div class="arc"><span id="f{k}al" class="lab">Story arc</span>''')
-    A(''.join(f'<div id="f{k}s{j}" class="step"><i>0{j+1}</i>{t}</div>' for j, t in enumerate(s['arc'])))
+''')
+    for c, (th, fl) in enumerate((('Theme: Beyond Boundaries', s['bb']), ('Theme: The Courage to Think Differently', s['ct']))):
+        steps = ''.join(f'<div id="f{k}s{c}{j}" class="step"><i>0{j+1}</i>{t}</div>' for j, t in enumerate(s[f'a{c}']))
+        xt, xd = s[f'x{c}']
+        A(f'''        <div id="f{k}c{c}" class="col"><div class="th">{th}</div><div class="tt">{s[f't{c}'] if s[f't{c}'] not in th else 'Talk outline'}</div><div class="fl">{fl}</div>
+          <div class="steps">{steps}</div><div id="f{k}x{c}" class="cl"><b>Closing: {xt}</b><span>Each attendee: {xd}.</span></div></div>''')
     A(f'''      </div>
-      <div id="f{k}x" class="close">{s['close']}</div>
     </div>
   </div>
 ''')
@@ -250,13 +261,14 @@ for s in SP:
     S('sx-whoosh.wav', X - 0.2, 0.32, 0.57)
     J(f'show("#f{k}", {X}, 0.45);')
     J(f'inT("#f{k}k", {X + 0.3}); inT("#f{k}h", {X + 0.5}, 36);')
-    J(f'inT("#f{k}c0", {X + 1.2}); inT("#f{k}c1", {X + 1.6});')
-    S('sx-pop.wav', X + 1.2, 0.28, 0.6); S('sx-pop-2.wav', X + 1.6, 0.28, 0.6)
-    J(f'inT("#f{k}al", {X + 2.5}, 14);')
-    for j in range(4):
-        J(f'tl.fromTo("#f{k}s{j}", {{ opacity: 0, scale: .85 }}, {{ opacity: 1, scale: 1, duration: .4, ease: "back.out(1.8)" }}, {X + 2.6 + j * 0.3:.2f});')
-        S(['sx-pop.wav', 'sx-pop-2.wav', 'sx-pop-3.wav', 'sx-pop-4.wav'][j], X + 2.6 + j * 0.3, 0.22, 0.5)
-    J(f'inT("#f{k}x", {X + 4.0}, 14);')
+    for c in range(2):
+        t0 = X + 1.1 + c * 2.9
+        J(f'inT("#f{k}c{c}", {t0:.2f}, 40);')
+        S('sx-whoosh-soft.wav', t0, 0.22, 0.64)
+        for j in range(4):
+            J(f'tl.fromTo("#f{k}s{c}{j}", {{ opacity: 0, x: -24 }}, {{ opacity: 1, x: 0, duration: .4, ease: "power3.out" }}, {t0 + 0.7 + j * 0.3:.2f});')
+            S(['sx-pop.wav', 'sx-pop-2.wav', 'sx-pop-3.wav', 'sx-pop-4.wav'][j], t0 + 0.7 + j * 0.3, 0.2, 0.5)
+        J(f'inT("#f{k}x{c}", {t0 + 2.1:.2f}, 14);')
     J(f'hide("#f{k}", {nxt - 0.45});')
 
 C = mk['choose']
