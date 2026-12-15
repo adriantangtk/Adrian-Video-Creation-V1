@@ -56,26 +56,29 @@ def mark(k):
 # ---- Opening
 mark('open'); card(MICH, 64.4, 9.0)
 # ---- Option 01 Michael
-mark('m_intro'); card(MICH, 30.3, 6.0)
+mark('m_intro'); card(MICH, 30.3, 7.0)
 mark('m_foot')
 seg(MICH, 0.20, 9.50)
 seg(MICH, 30.25, 40.32)
 seg(MICH, 64.40, 73.30)
 seg(MICH, 110.90, 119.95)
+mark('m_key'); card(MICH, 100.2, 8.0)
 mark('m_fit'); card(MICH, 132.5, 11.0)
 # ---- Option 02 Scott
-mark('s_intro'); card(SCO, 51.0, 6.0)
+mark('s_intro'); card(SCO, 51.0, 7.0)
 mark('s_foot')
 seg(SCO, 1.60, 4.40, vsrc=SCO, va=21.07)       # his voice over room B-roll
 seg(SCO, 4.40, 12.40)                           # Scott on stage, in sync
 for a, b in ((13.00, 13.83), (43.67, 45.03), (51.00, 55.87), (55.87, 57.33), (57.33, 58.17), (67.23, 70.80)):
     seg(SCO, a, b, vol=0.22)
+mark('s_key'); card(SCO, 13.0, 8.0)
 mark('s_fit'); card(SCO, 22.3, 11.0)
 # ---- Option 03 Andreas
-mark('a_intro'); card(AND, 15.3, 6.0)
+mark('a_intro'); card(AND, 15.3, 7.0)
 mark('a_foot')
 for a, b in ((0.95, 8.15), (15.30, 22.03), (29.50, 33.43), (36.40, 48.03)):
     seg(AND, a, b, audio=False)
+mark('a_key'); card(AND, 22.1, 8.0)
 mark('a_fit'); card(AND, 36.4, 11.0)
 # ---- Choose
 mark('choose'); card(AND, 0.95, 16.0)
@@ -90,9 +93,9 @@ run(['ffmpeg', '-y', '-i', f'{T}/all.mkv', '-vn', '-c:a', 'pcm_s16le', f'{OUT}/v
 
 # ---- Music bed with volume automation: loud on cards, low under speakers with audio, medium under Andreas
 E = marks['end']
-lv = [(0, marks['m_foot'], 0.55), (marks['m_foot'], marks['m_fit'], 0.0), (marks['m_fit'], marks['s_foot'], 0.5),
-      (marks['s_foot'], marks['s_foot'] + 10.8, 0.0), (marks['s_foot'] + 10.8, marks['s_fit'], 0.30),
-      (marks['s_fit'], E, 0.5)]
+lv = [(0, marks['m_foot'], 0.55), (marks['m_foot'], marks['m_key'], 0.0), (marks['m_key'], marks['s_foot'], 0.5),
+      (marks['s_foot'], marks['s_foot'] + 10.8, 0.0), (marks['s_foot'] + 10.8, marks['s_key'], 0.30),
+      (marks['s_key'], E, 0.5)]
 expr = str(lv[0][2]) + ''.join(f"+({lv[i][2]-lv[i-1][2]:.3f})*clip((t-{lv[i][0]})/0.8+0.5\\,0\\,1)" for i in range(1, len(lv)))
 # Track is 148 s: start at 0, loop once if needed
 run(['ffmpeg', '-y', '-stream_loop', '1', '-i', f'{M}/music/inspiring.mp3', '-af',

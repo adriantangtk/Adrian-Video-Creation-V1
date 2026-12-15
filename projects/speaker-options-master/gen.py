@@ -8,37 +8,52 @@ END = mk['end']
 
 SP = [
     dict(k='m', n='01', img='michael', first='Michael', last='Teoh',
-         role='Founder &amp; CEO, Thriving Talents &middot; 4&times; TEDx Speaker',
-         facts=[('Penang', 'grew up a shy, bullied introvert in Malaysia'),
-                ('63,000+', 'entrants beaten to win Your Big Year'),
-                ('100,000+', 'people trained across 43 countries')],
+         role='Founder &amp; CEO, Thriving Talents &middot; 4&times; TEDx speaker &middot; featured on CNN and BBC',
+         home='Home base: Malaysia &middot; Keynote in English',
+         facts=[('USD 12M', 'deal closed at 21, as a shy, bullied introvert from Penang'),
+                ('63,000+', 'entrants from 164 countries beaten to win Your Big Year'),
+                ('43 countries', 'of client work, with 30% of the Fortune 500')],
+         pitch='A shy, bullied introvert from Penang beat more than 63,000 people from 164 countries, spent a year leading projects across 22 countries, and closed a USD 12 million deal at 21.',
+         pts=[('Cross the boundary first', 'Why the biggest opportunities sit outside familiar markets, cultures and comfort zones.'),
+              ('Question the &ldquo;impossible&rdquo;', 'How to spot the assumption holding back a deal, a team or a market.'),
+              ('Win trust across cultures', 'What 22 countries taught him about connecting with people who see the world differently.')],
          where='Live stage footage', session='Beyond Boundaries: The Courage to Think Differently',
-         bb='A year across 22 countries after winning Your Big Year',
-         ct='A shy, bullied introvert who became a four-time TEDx speaker and founder',
+         bb='22 countries in one year after beating 63,000 entrants; work across 43 countries since',
+         ct='A shy, bullied introvert who closed a USD 12M deal at 21 and built an award-winning company',
          t0='Beyond Boundaries', a0=['Leave the Map', 'Cross Cultures', 'Connect People', 'Grow Together'],
          x0=('My Next Boundary', 'one boundary to cross in 2027: a new market, a new culture or an old habit'),
          t1='The Courage to Think Differently', a1=['Question', 'Embrace Risk', 'Back the Idea', 'Use Your Difference'],
          x1=('One Brave Idea', 'one assumption to challenge, one idea to act on within 30 days')),
     dict(k='s', n='02', img='scott', first='Scott', last='Hensarling',
-         role='Co-Founder, Pemalyst Advisory &middot; Former MD, Korn Ferry Advisory Malaysia',
-         facts=[('35 years', 'leading and coaching across Asia Pacific'),
-                ('10', 'countries lived in'),
-                ('Harvard', 'Business School alumnus, adjunct faculty at Asia School of Business')],
+         role='Co-Founder, Pemalyst Advisory &middot; Former MD, Korn Ferry Advisory Malaysia &middot; ex-Partner, Heidrick &amp; Struggles',
+         home='Home base: Singapore / Malaysia &middot; Keynote in English',
+         facts=[('35 years', 'leading and coaching across Asia Pacific, 10 countries lived in'),
+                ('CEO succession', 'advisor to boards across Asia Pacific'),
+                ('Harvard', 'Business School alumnus &middot; adjunct faculty, Asia School of Business')],
+         pitch='Scott has spent his career in the room where boards and senior teams decide how to change: at Heidrick &amp; Struggles, as MD of Korn Ferry Advisory Malaysia, and now at Pemalyst Advisory.',
+         pts=[('Lead across cultures, not around them', 'What it takes for a team spread across markets to act as one.'),
+              ('Make new ideas stick', 'Why culture, more than strategy, decides whether change lasts.'),
+              ('Think like the boardroom', 'How senior leaders weigh a bold idea, and how to bring them one.')],
          where='Live session footage', session='Beyond Boundaries: Leading Across Cultures with Purpose',
-         bb='35 years leading across Asia Pacific, 10 countries lived in',
-         ct='Playing to win, not playing not to lose',
+         bb='Has lived in 10 countries and worked across Asia Pacific for 35 years',
+         ct='Helps boards and senior teams reshape culture so new ideas stick',
          t0='Leading Across Cultures', a0=['Start With Purpose', 'Read the Culture', 'Play to Win', 'Change the Habits'],
          x0=('My Strategic Bet', 'one safe choice to turn into a strategic bet in 2027'),
          t1='Making the Bold Bet', a1=['Spot the Safe Middle', 'Make the Bet', 'Go First', 'Be Your Whole Self'],
          x1=('Go First', 'one move to make first, so the team has permission to follow')),
     dict(k='a', n='03', img='andreas', first='Andreas', last='Vogiatzakis',
-         role='Founder, AMVPLUS Advisory &middot; Ex-Group CEO, Star Media Group &middot; TEDx Speaker',
-         facts=[('4 countries', 'careers rebuilt: US, Japan, Taiwan, Malaysia'),
-                ('11,000+', 'people at 100+ companies through his programmes'),
-                ('Author', 'of Courage at the Crossroads')],
+         role='TEDx speaker &middot; Author, Courage at the Crossroads &middot; first non-Malaysian Group CEO, Star Media Group',
+         home='Home base: Malaysia &middot; Keynote in English',
+         facts=[('Since 1997', 'living and leading in Asia: Japan, Taiwan, Malaysia'),
+                ('11,000+', 'people at 100+ companies through AMVPLUS Advisory'),
+                ('Top 100', 'most inspirational LinkedIn icons in Malaysia')],
+         pitch='Raised among the vineyards and olive groves of Crete, Andreas chose a new path at every crossroads: Athens, Florida, New York, Japan, Taiwan and finally Malaysia.',
+         pts=[('Adapt to a culture, then create one', 'Lessons from building teams in Japan, Taiwan and Malaysia.'),
+              ('Choose at the crossroads', 'Why the defining moves rarely feel safe at the time.'),
+              ('Lead through uncertainty', 'Two recessions, a global monetary crisis and two pandemics.')],
          where='Live stage footage &middot; BrandFest 2022, Kuala Lumpur', session='Courage at the Crossroads: Leading Beyond Boundaries',
-         bb='A career built from Greece to New York, Tokyo, Taiwan and Malaysia',
-         ct='Leaving the CEO role mid-pandemic to start again',
+         bb='Lived and led from Greece to the US, Japan, Taiwan and Malaysia; in Asia since 1997',
+         ct='Left the corporate CEO path and launched his own firm in the middle of a pandemic',
          t0='Leading Beyond Borders', a0=['Leave Home', 'Learn Each Market', 'Lead as the Outsider', 'Bring Others Along'],
          x0=('One Border, One Ally', 'one boundary to cross in 2027, and one person to bring along'),
          t1='Courage to Choose', a1=['Know Yourself', 'Cross the Border', 'Choose Anyway', 'Be Understood'],
@@ -92,11 +107,12 @@ A(f'''<!doctype html>
   .intro {{ z-index: 5; background: rgba(16,28,54,.78); }}
   .intro .ph {{ position: absolute; left: 150px; top: 120px; width: 460px; height: 840px; background: var(--gold); opacity: 0; }}
   .intro .ph img {{ position: absolute; left: 22px; top: 22px; width: 460px; height: 840px; object-fit: cover; }}
-  .intro .tx {{ position: absolute; left: 740px; top: 170px; width: 1060px; }}
+  .intro .tx {{ position: absolute; left: 740px; top: 140px; width: 1060px; }}
   .intro h2 {{ font-weight: 700; font-size: 124px; line-height: .98; letter-spacing: -.02em; margin: 34px 0 22px; }}
   .intro h2 span {{ color: var(--gold); }}
   .intro .role {{ font-weight: 500; font-size: 32px; line-height: 1.35; color: var(--cream); max-width: 1000px; }}
-  .facts {{ margin-top: 54px; display: flex; flex-direction: column; gap: 22px; }}
+  .intro .home {{ margin-top: 14px; font-weight: 600; font-size: 28px; color: var(--gold); }}
+  .facts {{ margin-top: 40px; display: flex; flex-direction: column; gap: 22px; }}
   .fact {{ display: flex; align-items: baseline; gap: 22px; padding: 14px 26px; background: rgba(255,255,255,.07);
     border-left: 6px solid var(--gold); border-radius: 4px; opacity: 0; }}
   .fact b {{ font-weight: 700; font-size: 40px; color: var(--gold); white-space: nowrap; }}
@@ -127,22 +143,38 @@ A(f'''<!doctype html>
   .step i {{ font-style: normal; color: var(--gold); font-weight: 700; margin-right: 10px; }}
   .fit .close {{ margin-top: 40px; font-weight: 500; font-size: 30px; color: var(--cream); opacity: 0; }}
 
+  /* proposed keynote */
+  .key {{ z-index: 5; background: rgba(16,28,54,.92); }}
+  .key .l {{ position: absolute; left: 120px; top: 225px; width: 860px; }}
+  .key h3 {{ font-weight: 700; font-size: 66px; line-height: 1.08; letter-spacing: -.01em; margin: 22px 0 26px; }}
+  .key .meta {{ font-weight: 600; font-size: 24px; color: var(--gold); letter-spacing: .04em; line-height: 1.5; }}
+  .key .pitch {{ font-weight: 500; font-size: 31px; line-height: 1.45; color: var(--cream); margin-top: 34px; padding-left: 26px; border-left: 5px solid var(--gold); }}
+  .key .r {{ position: absolute; left: 1060px; top: 225px; width: 740px; display: flex; flex-direction: column; gap: 26px; }}
+  .pt {{ background: var(--cream); color: var(--navy); padding: 28px 32px 28px 112px; position: relative; opacity: 0; border-top: 8px solid var(--gold); }}
+  .pt i {{ position: absolute; left: 30px; top: 22px; font-style: normal; font-weight: 700; font-size: 56px; color: #B07A00; }}
+  .pt b {{ display: block; font-weight: 700; font-size: 34px; line-height: 1.15; }}
+  .pt span {{ display: block; font-weight: 500; font-size: 26px; line-height: 1.38; color: #3A4664; margin-top: 8px; }}
+
   /* choose */
   #choose {{ z-index: 6; background: var(--navy); }}
   #choose .glow {{ position: absolute; left: 960px; top: 420px; width: 1800px; height: 1400px; margin: -700px 0 0 -900px;
     background: radial-gradient(ellipse, rgba(255,192,46,.13) 0%, rgba(255,192,46,0) 60%); }}
   #choose .hd {{ position: absolute; left: 0; width: 1920px; top: 70px; text-align: center; }}
   #choose h4 {{ font-weight: 700; font-size: 76px; letter-spacing: -.01em; margin-top: 16px; }}
-  #choose .cards {{ position: absolute; left: 110px; top: 280px; width: 1700px; display: flex; gap: 40px; }}
-  .card {{ flex: 1; background: var(--cream); color: var(--navy); border-top: 12px solid var(--gold); padding: 34px 34px 30px; opacity: 0; height: 560px; position: relative; }}
+  #choose .cards {{ position: absolute; left: 110px; top: 265px; width: 1700px; display: flex; gap: 40px; }}
+  .card {{ flex: 1; background: var(--cream); color: var(--navy); border-top: 12px solid var(--gold); padding: 30px 32px 28px; opacity: 0; height: 590px; position: relative; }}
   .card .top {{ display: flex; align-items: center; gap: 22px; }}
   .card img {{ width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: 50% 12%; border: 5px solid var(--gold); }}
   .card .num {{ font-weight: 700; font-size: 26px; letter-spacing: .14em; color: #B07A00; }}
   .card .nm {{ font-weight: 700; font-size: 40px; line-height: 1.05; }}
-  .card .ses {{ font-weight: 700; font-size: 31px; line-height: 1.25; margin-top: 30px; }}
+  .card .hb {{ font-weight: 600; font-size: 22px; color: #5A6480; margin-top: 6px; }}
+  .card .ses {{ font-weight: 700; font-size: 29px; line-height: 1.25; margin-top: 26px; }}
+  .card .tk {{ margin-top: 18px; display: flex; flex-direction: column; gap: 10px; }}
+  .card .tk div {{ font-weight: 600; font-size: 25px; padding: 10px 16px; background: #fff; border-left: 5px solid var(--gold); }}
+  .card .tk em {{ font-style: normal; font-weight: 700; color: #8A5E00; margin-right: 8px; }}
   .card .best {{ font-weight: 500; font-size: 27px; line-height: 1.38; margin-top: 18px; color: #3A4664; }}
   .card .ft {{ position: absolute; left: 34px; bottom: 30px; font-weight: 600; font-size: 22px; color: #5A6480; }}
-  #choose .ask {{ position: absolute; left: 0; width: 1920px; top: 900px; text-align: center; opacity: 0; }}
+  #choose .ask {{ position: absolute; left: 0; width: 1920px; top: 893px; text-align: center; opacity: 0; }}
   #choose .ask .q {{ display: inline-block; font-weight: 700; font-size: 40px; color: var(--navy); background: var(--gold); padding: 16px 40px; border-radius: 8px; }}
   #choose .note {{ position: absolute; left: 0; width: 1920px; top: 990px; text-align: center; font-weight: 500; font-size: 24px; color: var(--muted); opacity: 0; }}
   #choose .credit {{ position: absolute; right: 40px; bottom: 18px; font-size: 15px; color: rgba(195,203,219,.75); opacity: 0; }}
@@ -154,7 +186,7 @@ A(f'''<!doctype html>
 
   <div id="open" class="layer">
     <div class="wrap">
-      <div id="ok" class="kicker">Keynote speaker options &middot; General session</div>
+      <div id="ok" class="kicker">Keynote speaker proposal for AMD &middot; Afternoon general session</div>
       <h1 id="oh">Three storytellers.<br><em>One stage. Your choice.</em></h1>
       <div id="om" class="meta">Bangkok &middot; Thursday, 11 March 2027 &middot; 45&ndash;60 minutes &middot; ~500 senior travel &amp; events leaders</div>
       <div class="themes"><span id="ol" class="lab">Conference themes</span>
@@ -174,6 +206,7 @@ for s in SP:
       <div id="i{k}o" class="pill">OPTION {s['n']}</div>
       <h2 id="i{k}n">{s['first']}<br><span>{s['last']}</span></h2>
       <div id="i{k}r" class="role">{s['role']}</div>
+      <div id="i{k}h" class="home">{s['home']}</div>
       <div class="facts">''')
     for j, (b, t) in enumerate(s['facts']):
         A(f'''        <div id="i{k}f{j}" class="fact"><b>{b}</b><span>{t}</span></div>''')
@@ -182,10 +215,19 @@ for s in SP:
   </div>
   <div id="sh{k}" class="layer shade"></div>
   <div id="b{k}" class="badge"><div class="pill">OPTION {s['n']}</div><div class="nm">{s['first']} {s['last']}</div><div class="wh">{s['where']}</div></div>
+  <div id="k{k}" class="layer key">
+    <div class="l">
+      <div id="k{k}k" class="kicker">Option {s['n']} &middot; Proposed keynote</div>
+      <h3 id="k{k}h">{s['session']}</h3>
+      <div id="k{k}m" class="meta">General session keynote &middot; 45&ndash;60 minutes &middot; In English &middot; Live, on stage in Bangkok</div>
+      <div id="k{k}p" class="pitch">{s['pitch']}</div>
+    </div>
+    <div class="r">{''.join(f'<div id="k{k}t{j}" class="pt"><i>{j+1}</i><b>{a}</b><span>{b}</span></div>' for j, (a, b) in enumerate(s['pts']))}</div>
+  </div>
   <div id="f{k}" class="layer fit">
     <div class="wrap">
-      <div id="f{k}k" class="kicker">Option {s['n']} &middot; {s['first']} {s['last']} &middot; Proposed keynote</div>
-      <h3 id="f{k}h">{s['session']}</h3>
+      <div id="f{k}k" class="kicker">Option {s['n']} &middot; {s['first']} {s['last']} &middot; Then choose a theme</div>
+      <h3 id="f{k}h">One keynote per conference theme, 45&ndash;60 minutes each</h3>
       <div class="cols">
 ''')
     for c, (th, fl) in enumerate((('Theme: Beyond Boundaries', s['bb']), ('Theme: The Courage to Think Differently', s['ct']))):
@@ -199,14 +241,16 @@ for s in SP:
 ''')
 A('''  <div id="choose" class="layer">
     <div class="glow"></div>
-    <div class="hd"><div id="ck" class="kicker">General session &middot; Bangkok &middot; 11 March 2027</div><h4 id="ch">Which keynote should we confirm?</h4></div>
+    <div class="hd"><div id="ck" class="kicker">Keynote proposal for AMD &middot; Bangkok &middot; 11 March 2027</div><h4 id="ch">Choose a speaker, then a theme</h4></div>
     <div class="cards">''')
 for s in SP:
-    A(f'''      <div id="c{s['k']}" class="card"><div class="top"><img src="img/{s['img']}.jpg" alt=""><div><div class="num">OPTION {s['n']}</div><div class="nm">{s['first']}<br>{s['last']}</div></div></div>
-        <div class="ses">{s['session']}</div><div class="best">{BEST[s['k']]}</div><div class="ft">45&ndash;60 min &middot; English</div></div>''')
+    A(f'''      <div id="c{s['k']}" class="card"><div class="top"><img src="img/{s['img']}.jpg" alt=""><div><div class="num">OPTION {s['n']}</div><div class="nm">{s['first']}<br>{s['last']}</div><div class="hb">{s['home'].split(' &middot;')[0]}</div></div></div>
+        <div class="ses">{s['session']}</div>
+        <div class="tk"><div><em>Theme 1</em>{s['t0']}</div><div><em>Theme 2</em>{s['t1']}</div></div>
+        <div class="ft">45&ndash;60 min &middot; English &middot; Live in Bangkok</div></div>''')
 A('''    </div>
-    <div id="ca" class="ask"><span class="q">Reply with your choice: Option 01, 02 or 03</span></div>
-    <div id="cn" class="note">Fees including return travel to Bangkok, and availability for 11 March 2027, are set out in the proposal.</div>
+    <div id="ca" class="ask"><span class="q">Reply with your option and theme, e.g. &ldquo;Option 01 &middot; Theme 2&rdquo;</span></div>
+    <div id="cn" class="note">Six keynote options. Fees (including return flights and accommodation) are in the proposal; each speaker is subject to availability on 11 March 2027.</div>
     <div id="cc" class="credit">Music: &ldquo;Inspiring Corporate&rdquo; by Soundrider/Dope, CC BY</div>
   </div>
 
@@ -247,16 +291,25 @@ for s in SP:
     S('sx-whoosh.wav', I - 0.2, 0.32, 0.57)
     J(f'show("#i{k}", {I}, 0.4);')
     J(f'tl.fromTo("#i{k}p", {{ opacity: 0, x: -60 }}, {{ opacity: 1, x: 0, duration: 0.7, ease: "power3.out" }}, {I + 0.15});')
-    J(f'inT("#i{k}o", {I + 0.4}); inT("#i{k}n", {I + 0.6}, 40); inT("#i{k}r", {I + 1.0});')
+    J(f'inT("#i{k}o", {I + 0.4}); inT("#i{k}n", {I + 0.6}, 40); inT("#i{k}r", {I + 1.0}); inT("#i{k}h", {I + 1.3}, 14);')
     for j in range(3):
-        J(f'inX("#i{k}f{j}", {I + 1.6 + j * 0.5:.2f});')
-        S(['sx-pop.wav', 'sx-pop-2.wav', 'sx-pop-3.wav'][j], I + 1.6 + j * 0.5, 0.28, 0.6)
+        J(f'inX("#i{k}f{j}", {I + 1.9 + j * 0.5:.2f});')
+        S(['sx-pop.wav', 'sx-pop-2.wav', 'sx-pop-3.wav'][j], I + 1.9 + j * 0.5, 0.28, 0.6)
     J(f'hide("#i{k}", {F - 0.45});')
     # footage badge (shown for the first ~6.5 s of footage, then again small at the end)
     S('sx-whoosh-soft.wav', F - 0.1, 0.3, 0.64)
     bs = F + (7.6 if k == 'm' else 0.4)   # Michael's reel opens with its own title graphics
     J(f'show("#sh{k}", {bs - 0.3}, 0.4); inT("#b{k}", {bs});')
     J(f'tl.to(["#b{k}", "#sh{k}"], {{ opacity: 0, duration: 0.4 }}, {bs + 5.5});')
+    # proposed keynote card
+    K = mk[f'{k}_key']
+    S('sx-whoosh.wav', K - 0.2, 0.32, 0.57)
+    J(f'show("#k{k}", {K}, 0.45);')
+    J(f'inT("#k{k}k", {K + 0.3}); inT("#k{k}h", {K + 0.5}, 36); inT("#k{k}m", {K + 1.0}, 14); inT("#k{k}p", {K + 1.4}, 18);')
+    for j in range(3):
+        J(f'inX("#k{k}t{j}", {K + 2.3 + j * 0.55:.2f});')
+        S(['sx-pop.wav', 'sx-pop-2.wav', 'sx-pop-3.wav'][j], K + 2.3 + j * 0.55, 0.26, 0.6)
+    J(f'hide("#k{k}", {X - 0.45});')
     # fit card
     S('sx-whoosh.wav', X - 0.2, 0.32, 0.57)
     J(f'show("#f{k}", {X}, 0.45);')
