@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3000,
+  "h": 4000,
+  "taken": "2025:10:23 14:04:50",
+  "luma_mean": 101.2
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mddeb7acc",
+ "name": "20251023_140450.jpg",
+ "kind": "photo",
+ "sha256": "23b784d0611f834ea2cd9780b95ae543fc308734e455d6f06669f713454c8caa",
+ "indexed": "2026-12-21T04:31:38+00:00"
+}
