@@ -1,0 +1,145 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "My",
+   "s": 0.04,
+   "e": 0.33
+  },
+  {
+   "w": "dear",
+   "s": 0.33,
+   "e": 0.71
+  },
+  {
+   "w": "friend",
+   "s": 1.04,
+   "e": 2.0
+  },
+  {
+   "w": "He",
+   "s": 2.04,
+   "e": 2.16
+  },
+  {
+   "w": "smells",
+   "s": 2.16,
+   "e": 2.62
+  },
+  {
+   "w": "like",
+   "s": 2.62,
+   "e": 2.94
+  },
+  {
+   "w": "he's",
+   "s": 2.94,
+   "e": 3.26
+  },
+  {
+   "w": "different",
+   "s": 3.33,
+   "e": 4.0
+  },
+  {
+   "w": "Yeah,",
+   "s": 4.04,
+   "e": 4.33
+  },
+  {
+   "w": "he",
+   "s": 4.33,
+   "e": 4.44
+  },
+  {
+   "w": "smells",
+   "s": 4.44,
+   "e": 4.68
+  },
+  {
+   "w": "like",
+   "s": 4.76,
+   "e": 5.0
+  },
+  {
+   "w": "he's",
+   "s": 5.0,
+   "e": 5.02
+  },
+  {
+   "w": "different",
+   "s": 5.02,
+   "e": 5.04
+  },
+  {
+   "w": "How",
+   "s": 5.04,
+   "e": 5.21
+  },
+  {
+   "w": "is",
+   "s": 5.21,
+   "e": 5.35
+  },
+  {
+   "w": "work",
+   "s": 5.35,
+   "e": 5.62
+  },
+  {
+   "w": "in",
+   "s": 5.62,
+   "e": 5.71
+  },
+  {
+   "w": "South",
+   "s": 5.76,
+   "e": 6.11
+  },
+  {
+   "w": "Kong",
+   "s": 6.13,
+   "e": 6.4
+  },
+  {
+   "w": "teaching?",
+   "s": 6.4,
+   "e": 7.0
+  },
+  {
+   "w": "My",
+   "s": 7.0,
+   "e": 9.02
+  },
+  {
+   "w": "My",
+   "s": 7.0,
+   "e": 9.02
+  },
+  {
+   "w": "dear",
+   "s": 9.02,
+   "e": 11.04
+  },
+  {
+   "w": "friend",
+   "s": 11.04,
+   "e": 14.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.04,
+   "e": 7.0,
+   "text": "My dear friend He smells like he's different Yeah, he smells like he's different How is work in South Kong teaching?"
+  },
+  {
+   "s": 7.0,
+   "e": 14.0,
+   "text": "My My dear friend"
+  }
+ ],
+ "made": "2026-12-21T04:45:31+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

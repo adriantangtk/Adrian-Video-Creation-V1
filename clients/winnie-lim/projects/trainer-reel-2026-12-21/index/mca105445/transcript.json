@@ -1,0 +1,20 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "Okay.",
+   "s": 0.04,
+   "e": 10.44
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.04,
+   "e": 10.44,
+   "text": "Okay."
+  }
+ ],
+ "made": "2026-12-21T04:44:25+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

@@ -1,0 +1,23 @@
+{
+ "vertical": {
+  "file": "winnie-lim-trainer-reel-2026-12-21-vertical-v001.mp4",
+  "fps": 30.0,
+  "size": [
+   1080,
+   1920
+  ],
+  "duration": 74.117,
+  "shots": 15,
+  "captions_events": 29,
+  "music": {
+   "id": "winnie-in-the-room",
+   "title": "In the Room",
+   "artist": "Original composition (cvp compose)",
+   "source": "generated in this project",
+   "license": "Original work composed for this project; no third-party samples or loops; cleared for commercial and social use",
+   "license_verified": true
+  },
+  "rendered": "2026-12-21T05:09:29+00:00",
+  "renderer": "cvp-render-1"
+ }
+}

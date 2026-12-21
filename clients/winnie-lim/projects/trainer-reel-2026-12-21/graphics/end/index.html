@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+
+@font-face { font-family: Inter; font-weight: 400; src: url(fonts/inter-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#0F1622; }
+#root { position:relative; width:100%; height:100%; font-family: Inter, sans-serif; color:#FFFFFF; }
+#bg { position:absolute; inset:-40px; background:url(bg.jpg) center/cover; }
+#shade { position:absolute; inset:0; background: linear-gradient(180deg, rgba(15,22,34,.35) 0%, rgba(15,22,34,.82) 45%, rgba(15,22,34,.96) 100%); }
+.kicker { position:absolute; color:#FF9F43; font-weight:600; letter-spacing:.28em; text-transform:uppercase; }
+.title { position:absolute; font-weight:700; line-height:1.0; letter-spacing:-.01em; }
+.a { color:#FF9F43; }
+.bar { position:absolute; height:10px; background:#FF9F43; transform-origin:left center; }
+.ring { position:absolute; width:40px; height:40px; margin:-20px 0 0 -20px; border:5px solid #FF9F43; border-radius:50%; }
+#flash { position:absolute; inset:0; background:#fff; }
+
+#k { left:0; width:100%; text-align:center; top:700px; font-size:34px; }
+#t1 { left:0; width:100%; text-align:center; top:780px; font-size:190px; }
+#t2 { left:0; width:100%; text-align:center; top:970px; font-size:190px; }
+#b1 { left:340px; top:1200px; width:400px; }
+#v { position:absolute; left:0; width:100%; text-align:center; top:1250px; font-size:40px; font-weight:600; }
+#w { position:absolute; left:0; width:100%; text-align:center; top:1320px; font-size:34px; opacity:.85; }
+#r1, #r2 { left:50%; top:980px; }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="7.200" data-fps="30" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="7.200" data-track-index="0"></div>
+<div id="shade" class="clip" data-start="0" data-duration="7.200" data-track-index="1"></div>
+<div id="r1" class="clip ring" data-start="0" data-duration="7.200" data-track-index="2"></div>
+<div id="r2" class="clip ring" data-start="0" data-duration="7.200" data-track-index="3"></div>
+<div id="k" class="clip kicker" data-start="0" data-duration="7.200" data-track-index="4">Facilitated by</div>
+<div id="t1" class="clip title" data-start="0" data-duration="7.200" data-track-index="5">WINNIE</div>
+<div id="t2" class="clip title a" data-start="0" data-duration="7.200" data-track-index="6">LIM</div>
+<div id="b1" class="clip bar" data-start="0" data-duration="7.200" data-track-index="7"></div>
+<div id="v" class="clip" data-start="0" data-duration="7.200" data-track-index="8">Thriving Talents</div>
+<div id="w" class="clip" data-start="0" data-duration="7.200" data-track-index="9">Team building · Simulations · Development</div>
+<div id="flash" class="clip" data-start="0" data-duration="7.200" data-track-index="10"></div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const B = 0.500000;
+  tl.fromTo('#bg', {scale:1.0}, {scale:1.07, duration:7.200, ease:'none'}, 0);
+
+  tl.fromTo('#flash', {opacity:1}, {opacity:0, duration:.35, ease:'power2.out'}, 0);
+  tl.fromTo('#r1', {scale:0, opacity:1}, {scale:80, opacity:0, duration:B*2, ease:'expo.out'}, 0);
+  tl.fromTo('#r2', {scale:0, opacity:.8}, {scale:60, opacity:0, duration:B*2.5, ease:'expo.out'}, B*0.25);
+  tl.from('#t1', {scale:2.0, opacity:0, duration:.32, ease:'expo.out'}, 0);
+  tl.from('#t2', {scale:2.0, opacity:0, duration:.32, ease:'expo.out'}, B*0.5);
+  tl.fromTo('#root', {x:-14}, {x:0, duration:.35, ease:'elastic.out(1,0.3)'}, 0.02);
+  tl.from('#k', {opacity:0, y:20, duration:.4, ease:'expo.out'}, B);
+  tl.from('#b1', {scaleX:0, duration:B, ease:'power3.out'}, B*2);
+  tl.from('#v', {opacity:0, y:20, duration:B, ease:'power3.out'}, B*3);
+  tl.from('#w', {opacity:0, duration:.4}, B*4);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

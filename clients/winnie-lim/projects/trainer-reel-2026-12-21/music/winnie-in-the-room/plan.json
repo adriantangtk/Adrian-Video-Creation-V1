@@ -1,0 +1,60 @@
+{
+ "bpm": 120,
+ "seed": 53,
+ "progression": "anthem",
+ "transpose": 0,
+ "title": "In the Room",
+ "tail": 1.2,
+ "sections": [
+  {
+   "type": "drop",
+   "bars": 4,
+   "name": "hook"
+  },
+  {
+   "type": "sting",
+   "bars": 2,
+   "name": "title"
+  },
+  {
+   "type": "intro",
+   "bars": 5,
+   "name": "same-goals"
+  },
+  {
+   "type": "intro",
+   "bars": 3,
+   "name": "rooms"
+  },
+  {
+   "type": "drop",
+   "bars": 4,
+   "name": "blueprint"
+  },
+  {
+   "type": "break",
+   "bars": 5,
+   "name": "okay-lah"
+  },
+  {
+   "type": "build",
+   "bars": 5,
+   "name": "slb"
+  },
+  {
+   "type": "build",
+   "bars": 2,
+   "name": "cagamas"
+  },
+  {
+   "type": "break",
+   "bars": 4,
+   "name": "gratitude"
+  },
+  {
+   "type": "sting",
+   "bars": 3,
+   "name": "end"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "Two",
+   "s": 0.0,
+   "e": 0.31
+  },
+  {
+   "w": "minutes",
+   "s": 0.31,
+   "e": 1.04
+  },
+  {
+   "w": "has",
+   "s": 1.04,
+   "e": 1.35
+  },
+  {
+   "w": "passed!",
+   "s": 1.35,
+   "e": 2.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.0,
+   "e": 2.0,
+   "text": "Two minutes has passed!"
+  }
+ ],
+ "made": "2026-12-21T04:43:51+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

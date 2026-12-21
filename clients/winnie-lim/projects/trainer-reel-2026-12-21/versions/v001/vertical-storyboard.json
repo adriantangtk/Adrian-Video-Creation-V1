@@ -1,0 +1,628 @@
+{
+ "format": "vertical",
+ "fps": 30,
+ "brand": {
+  "accent": "#FF9F43",
+  "text": "#FFFFFF",
+  "box": "#0F1622",
+  "font": "Inter"
+ },
+ "captions": {
+  "enabled": true,
+  "max_words": 4,
+  "y": 1200
+ },
+ "loudness": -14,
+ "music": {
+  "track": "winnie-in-the-room",
+  "start": 0,
+  "gain_db": -10,
+  "fade_out": 0.6,
+  "duck_threshold": 0.015,
+  "duck_ratio": 12
+ },
+ "leaks": [
+  {
+   "at": 0.0,
+   "opacity": 0.35
+  },
+  {
+   "at": 8.0,
+   "opacity": 0.6
+  },
+  {
+   "at": 28.0,
+   "opacity": 0.55
+  },
+  {
+   "at": 56.0,
+   "opacity": 0.6
+  },
+  {
+   "at": 68.0,
+   "opacity": 0.9
+  }
+ ],
+ "shots": [
+  {
+   "clip": "m6134337e",
+   "captions": [
+    {
+     "text": "3…",
+     "start": 0.16,
+     "end": 1.0
+    },
+    {
+     "text": "2…",
+     "start": 1.23,
+     "end": 1.98
+    },
+    {
+     "text": "1…",
+     "start": 1.98,
+     "end": 2.71
+    },
+    {
+     "text": "Let's go!",
+     "start": 2.71,
+     "end": 3.7
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 8.9,
+   "out": 13.05,
+   "audio_gain_db": 5,
+   "speech": true,
+   "voice_fx": true,
+   "purpose": "hook: countdown (SLB)",
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -7
+    }
+   ],
+   "overlay": [
+    {
+     "text": "WINNIE LIM\\NIN ACTION",
+     "style": "hook",
+     "start": 0.05,
+     "dur": 2.6,
+     "highlight": [
+      "WINNIE LIM"
+     ],
+     "pos": [
+      540,
+      420
+     ]
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07,
+   "id": "s01",
+   "kind": "video",
+   "t_start": 0.0,
+   "t_end": 4.15
+  },
+  {
+   "clip": "m0ce6c8ec",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 1.7,
+   "out": 3.82,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "Dutch Lady: lift the table",
+   "zoom": 1.07,
+   "zoom_to": 1.0,
+   "id": "s02",
+   "kind": "video",
+   "t_start": 4.0,
+   "t_end": 6.12
+  },
+  {
+   "clip": "m8455fc32",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 36.0,
+   "out": 38.15,
+   "audio_gain_db": -14,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "purpose": "Blueprint: everybody up",
+   "sfx": [
+    {
+     "file": "sfx/sx-riser.wav",
+     "at": 0.0,
+     "gain_db": -14,
+     "dur": 1.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07,
+   "id": "s03",
+   "kind": "video",
+   "t_start": 6.0,
+   "t_end": 8.15
+  },
+  {
+   "clip": "m589dd58b",
+   "captions": "none",
+   "in": 0,
+   "out": 4.2,
+   "audio_gain_db": -40,
+   "transition": "flash",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -7
+    }
+   ],
+   "id": "s04",
+   "kind": "video",
+   "t_start": 8.0,
+   "t_end": 12.2
+  },
+  {
+   "clip": "m07ae48f3",
+   "captions": [
+    {
+     "text": "We all come from a different background,",
+     "start": 0.0,
+     "end": 2.24
+    },
+    {
+     "text": "different races, different region,",
+     "start": 2.24,
+     "end": 5.34
+    },
+    {
+     "text": "different channel.",
+     "start": 5.34,
+     "end": 7.0
+    },
+    {
+     "text": "Yes, but we have the same goals.",
+     "start": 7.0,
+     "end": 10.0
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.0,
+   "out": 10.3,
+   "audio_gain_db": 4,
+   "speech": true,
+   "voice_fx": true,
+   "transition": "whip",
+   "transition_dur": 0.2,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "Winnie: same goals",
+   "overlay": [
+    {
+     "text": "Dutch Lady · Sales team · 2023",
+     "style": "lower",
+     "start": 0.3,
+     "dur": 3.0,
+     "anim": "slide"
+    }
+   ],
+   "zoom": 1.07,
+   "zoom_to": 1.0,
+   "id": "s05",
+   "kind": "video",
+   "t_start": 12.0,
+   "t_end": 22.3
+  },
+  {
+   "clip": "m8494461f",
+   "captions": "none",
+   "in": 0,
+   "out": 6.12,
+   "audio_gain_db": -40,
+   "transition": "slide",
+   "transition_dur": 0.3,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-soft.wav",
+     "at": 0.0,
+     "gain_db": -13,
+     "dur": 0.7
+    },
+    {
+     "file": "sfx/sx-pop.wav",
+     "at": 1.5,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-2.wav",
+     "at": 2.5,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-3.wav",
+     "at": 3.5,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-4.wav",
+     "at": 4.5,
+     "gain_db": -10
+    }
+   ],
+   "id": "s06",
+   "kind": "video",
+   "t_start": 22.0,
+   "t_end": 28.12
+  },
+  {
+   "clip": "m8455fc32",
+   "captions": [
+    {
+     "text": "They are the leader,",
+     "start": 0.19,
+     "end": 2.03
+    },
+    {
+     "text": "they are the goal getter,",
+     "start": 2.03,
+     "end": 4.01
+    },
+    {
+     "text": "they must make things happen.",
+     "start": 4.01,
+     "end": 6.0
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 13.2,
+   "out": 19.35,
+   "audio_gain_db": 4,
+   "speech": true,
+   "voice_fx": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -7
+    }
+   ],
+   "music_cue": "drop",
+   "purpose": "Winnie: 3 types of people",
+   "overlay": [
+    {
+     "text": "Blueprint · Business simulation · 2025",
+     "style": "lower",
+     "start": 0.2,
+     "dur": 2.2,
+     "anim": "slide"
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07,
+   "id": "s07",
+   "kind": "video",
+   "t_start": 28.0,
+   "t_end": 34.15
+  },
+  {
+   "clip": "m72c6caa0",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 1.0,
+   "out": 3.2,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "blindfold card game",
+   "zoom": 1.07,
+   "zoom_to": 1.0,
+   "id": "s08",
+   "kind": "video",
+   "t_start": 34.0,
+   "t_end": 36.2
+  },
+  {
+   "clip": "m0c521e8a",
+   "captions": [
+    {
+     "text": "How is the tea break?",
+     "start": 0.04,
+     "end": 1.99
+    },
+    {
+     "text": "Good or no good?",
+     "start": 1.99,
+     "end": 4.0
+    },
+    {
+     "text": "Okay lah!",
+     "start": 4.04,
+     "end": 6.51
+    },
+    {
+     "text": "That's a very Malaysian way to answer.",
+     "start": 6.51,
+     "end": 10.0
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.0,
+   "out": 10.12,
+   "audio_gain_db": 6,
+   "speech": true,
+   "voice_fx": true,
+   "transition": "whip",
+   "transition_dur": 0.2,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "Winnie: Malaysian humour",
+   "zoom": 1.0,
+   "zoom_to": 1.07,
+   "id": "s09",
+   "kind": "video",
+   "t_start": 36.0,
+   "t_end": 46.12
+  },
+  {
+   "clip": "m2a90866e",
+   "captions": [
+    {
+     "text": "…you need to tell them you cannot do it,",
+     "start": 0.2,
+     "end": 1.4
+    },
+    {
+     "text": "make sure you give them plan B,",
+     "start": 1.52,
+     "end": 2.74
+    },
+    {
+     "text": "contingency plan.",
+     "start": 2.74,
+     "end": 4.0
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 13.9,
+   "out": 18.05,
+   "audio_gain_db": 4,
+   "speech": true,
+   "voice_fx": true,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -10
+    }
+   ],
+   "purpose": "Winnie: plan B",
+   "overlay": [
+    {
+     "text": "SLB · Tax Team Building · 2025",
+     "style": "lower",
+     "start": 0.2,
+     "dur": 2.2,
+     "anim": "slide"
+    }
+   ],
+   "zoom": 1.07,
+   "zoom_to": 1.0,
+   "id": "s10",
+   "kind": "video",
+   "t_start": 46.0,
+   "t_end": 50.15
+  },
+  {
+   "clip": "m9d551686",
+   "captions": [
+    {
+     "text": "…is the energiser,",
+     "start": 0.8,
+     "end": 2.25
+    },
+    {
+     "text": "cheerful people.",
+     "start": 2.25,
+     "end": 4.04
+    },
+    {
+     "text": "The light in the room.",
+     "start": 4.04,
+     "end": 6.0
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 68.6,
+   "out": 74.72,
+   "audio_gain_db": 4,
+   "speech": true,
+   "voice_fx": true,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "Winnie: the energiser",
+   "zoom": 1.0,
+   "zoom_to": 1.07,
+   "id": "s11",
+   "kind": "video",
+   "t_start": 50.0,
+   "t_end": 56.12
+  },
+  {
+   "clip": "m21eab119",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 4.0,
+   "out": 6.15,
+   "audio_gain_db": -14,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "purpose": "Cagamas: Winnie at the screen",
+   "overlay": [
+    {
+     "text": "Cagamas · Aspiration & Development · 2026",
+     "style": "lower",
+     "start": 0.15,
+     "dur": 1.9,
+     "anim": "slide"
+    }
+   ],
+   "zoom": 1.07,
+   "zoom_to": 1.0,
+   "id": "s12",
+   "kind": "video",
+   "t_start": 56.0,
+   "t_end": 58.15
+  },
+  {
+   "clip": "ma3225fe8",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 18.0,
+   "out": 20.4,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "Cagamas: scholars sharing",
+   "zoom": 1.0,
+   "zoom_to": 1.07,
+   "id": "s13",
+   "kind": "video",
+   "t_start": 58.0,
+   "t_end": 60.4
+  },
+  {
+   "clip": "me613e212",
+   "captions": [
+    {
+     "text": "I want you to go back to a moment",
+     "start": 0.11,
+     "end": 2.94
+    },
+    {
+     "text": "that you feel so grateful.",
+     "start": 3.26,
+     "end": 7.9
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.0,
+   "out": 8.12,
+   "audio_gain_db": 5,
+   "speech": true,
+   "voice_fx": true,
+   "transition": "dissolve",
+   "transition_dur": 0.4,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-soft.wav",
+     "at": 0.0,
+     "gain_db": -13,
+     "dur": 0.7
+    }
+   ],
+   "purpose": "Winnie: gratitude round",
+   "overlay": [
+    {
+     "text": "Dutch Lady · Gratitude round",
+     "style": "lower",
+     "start": 0.3,
+     "dur": 2.6,
+     "anim": "slide"
+    }
+   ],
+   "zoom": 1.07,
+   "zoom_to": 1.0,
+   "id": "s14",
+   "kind": "video",
+   "t_start": 60.0,
+   "t_end": 68.12
+  },
+  {
+   "clip": "m1ba323f0",
+   "captions": "none",
+   "in": 0,
+   "out": 6.0,
+   "audio_gain_db": -40,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": -0.36,
+     "gain_db": -4
+    },
+    {
+     "file": "sfx/sx-sparkle.wav",
+     "at": 0.4,
+     "gain_db": -10
+    }
+   ],
+   "id": "s15",
+   "kind": "video",
+   "t_start": 68.0,
+   "t_end": 74.0
+  }
+ ],
+ "duration": 74.0,
+ "validated": "2026-12-21T05:03:06+00:00"
+}

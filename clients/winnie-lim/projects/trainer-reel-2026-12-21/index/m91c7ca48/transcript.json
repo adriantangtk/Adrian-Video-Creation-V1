@@ -1,0 +1,170 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "To",
+   "s": 0.0,
+   "e": 0.1
+  },
+  {
+   "w": "be",
+   "s": 0.1,
+   "e": 0.2
+  },
+  {
+   "w": "structured",
+   "s": 0.2,
+   "e": 0.69
+  },
+  {
+   "w": "please,",
+   "s": 0.69,
+   "e": 1.11
+  },
+  {
+   "w": "is",
+   "s": 1.11,
+   "e": 1.21
+  },
+  {
+   "w": "the",
+   "s": 1.25,
+   "e": 1.39
+  },
+  {
+   "w": "masking",
+   "s": 1.39,
+   "e": 1.79
+  },
+  {
+   "w": "tip.",
+   "s": 1.79,
+   "e": 2.76
+  },
+  {
+   "w": "Masking",
+   "s": 2.76,
+   "e": 3.45
+  },
+  {
+   "w": "Masking",
+   "s": 2.76,
+   "e": 3.45
+  },
+  {
+   "w": "tip.",
+   "s": 3.45,
+   "e": 3.83
+  },
+  {
+   "w": "Masking",
+   "s": 3.84,
+   "e": 4.27
+  },
+  {
+   "w": "tip.",
+   "s": 4.27,
+   "e": 4.66
+  },
+  {
+   "w": "Work",
+   "s": 4.66,
+   "e": 4.85
+  },
+  {
+   "w": "Work",
+   "s": 4.66,
+   "e": 4.85
+  },
+  {
+   "w": "out,",
+   "s": 4.85,
+   "e": 5.08
+  },
+  {
+   "w": "let's",
+   "s": 5.08,
+   "e": 5.31
+  },
+  {
+   "w": "work",
+   "s": 5.31,
+   "e": 5.5
+  },
+  {
+   "w": "out",
+   "s": 5.5,
+   "e": 5.63
+  },
+  {
+   "w": "the",
+   "s": 5.63,
+   "e": 5.78
+  },
+  {
+   "w": "masking",
+   "s": 5.78,
+   "e": 6.11
+  },
+  {
+   "w": "tip.",
+   "s": 6.11,
+   "e": 6.48
+  },
+  {
+   "w": "Make",
+   "s": 6.48,
+   "e": 6.7
+  },
+  {
+   "w": "Make",
+   "s": 6.48,
+   "e": 6.7
+  },
+  {
+   "w": "sure",
+   "s": 6.7,
+   "e": 6.92
+  },
+  {
+   "w": "that",
+   "s": 6.92,
+   "e": 7.14
+  },
+  {
+   "w": "you're...",
+   "s": 7.14,
+   "e": 7.48
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.0,
+   "e": 2.76,
+   "text": "To be structured please, is the masking tip."
+  },
+  {
+   "s": 2.76,
+   "e": 3.83,
+   "text": "Masking Masking tip."
+  },
+  {
+   "s": 3.84,
+   "e": 4.66,
+   "text": "Masking tip."
+  },
+  {
+   "s": 4.66,
+   "e": 6.48,
+   "text": "Work Work out, let's work out the masking tip."
+  },
+  {
+   "s": 6.48,
+   "e": 7.48,
+   "text": "Make Make sure that you're..."
+  }
+ ],
+ "made": "2026-12-21T04:43:31+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

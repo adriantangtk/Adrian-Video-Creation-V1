@@ -1,0 +1,95 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "Except",
+   "s": 0.14,
+   "e": 0.48
+  },
+  {
+   "w": "always",
+   "s": 0.48,
+   "e": 0.96
+  },
+  {
+   "w": "very",
+   "s": 0.96,
+   "e": 1.28
+  },
+  {
+   "w": "important,",
+   "s": 1.28,
+   "e": 2.09
+  },
+  {
+   "w": "right?",
+   "s": 2.21,
+   "e": 2.46
+  },
+  {
+   "w": "Okay,",
+   "s": 2.46,
+   "e": 2.74
+  },
+  {
+   "w": "Okay,",
+   "s": 2.46,
+   "e": 2.74
+  },
+  {
+   "w": "so",
+   "s": 2.74,
+   "e": 2.83
+  },
+  {
+   "w": "let's",
+   "s": 2.83,
+   "e": 3.06
+  },
+  {
+   "w": "hear",
+   "s": 3.06,
+   "e": 3.25
+  },
+  {
+   "w": "from",
+   "s": 3.25,
+   "e": 3.43
+  },
+  {
+   "w": "Pickle,",
+   "s": 3.44,
+   "e": 3.84
+  },
+  {
+   "w": "who's",
+   "s": 3.84,
+   "e": 3.99
+  },
+  {
+   "w": "your",
+   "s": 3.99,
+   "e": 4.11
+  },
+  {
+   "w": "chef?",
+   "s": 4.11,
+   "e": 4.24
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.14,
+   "e": 2.46,
+   "text": "Except always very important, right?"
+  },
+  {
+   "s": 2.46,
+   "e": 4.24,
+   "text": "Okay, Okay, so let's hear from Pickle, who's your chef?"
+  }
+ ],
+ "made": "2026-12-21T04:41:04+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

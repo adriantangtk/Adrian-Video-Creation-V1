@@ -1,0 +1,35 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "Good",
+   "s": 0.0,
+   "e": 1.33
+  },
+  {
+   "w": "game,",
+   "s": 1.33,
+   "e": 3.32
+  },
+  {
+   "w": "good",
+   "s": 3.32,
+   "e": 4.65
+  },
+  {
+   "w": "game.",
+   "s": 4.65,
+   "e": 7.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.0,
+   "e": 7.0,
+   "text": "Good game, good game."
+  }
+ ],
+ "made": "2026-12-21T04:46:38+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

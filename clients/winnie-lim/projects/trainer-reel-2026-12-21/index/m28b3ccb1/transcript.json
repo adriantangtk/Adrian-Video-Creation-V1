@@ -1,0 +1,30 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "♪♪♪",
+   "s": 0.04,
+   "e": 13.0
+  },
+  {
+   "w": "♪♪♪",
+   "s": 13.04,
+   "e": 28.0
+  },
+  {
+   "w": "♪♪♪",
+   "s": 28.04,
+   "e": 38.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.04,
+   "e": 38.0,
+   "text": "♪♪♪ ♪♪♪ ♪♪♪"
+  }
+ ],
+ "made": "2026-12-21T04:44:02+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

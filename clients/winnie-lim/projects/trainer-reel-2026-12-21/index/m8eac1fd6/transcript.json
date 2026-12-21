@@ -1,0 +1,200 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "very",
+   "s": 0.18,
+   "e": 0.66
+  },
+  {
+   "w": "well",
+   "s": 0.66,
+   "e": 1.32
+  },
+  {
+   "w": "done,",
+   "s": 1.32,
+   "e": 2.0
+  },
+  {
+   "w": "very",
+   "s": 2.0,
+   "e": 2.06
+  },
+  {
+   "w": "well",
+   "s": 2.06,
+   "e": 2.12
+  },
+  {
+   "w": "done",
+   "s": 2.12,
+   "e": 2.18
+  },
+  {
+   "w": "actually",
+   "s": 2.18,
+   "e": 2.64
+  },
+  {
+   "w": "so",
+   "s": 2.65,
+   "e": 2.81
+  },
+  {
+   "w": "much",
+   "s": 2.81,
+   "e": 3.14
+  },
+  {
+   "w": "of",
+   "s": 3.14,
+   "e": 3.24
+  },
+  {
+   "w": "the",
+   "s": 3.24,
+   "e": 3.6
+  },
+  {
+   "w": "team",
+   "s": 3.6,
+   "e": 4.0
+  },
+  {
+   "w": "is",
+   "s": 4.0,
+   "e": 4.18
+  },
+  {
+   "w": "very",
+   "s": 4.21,
+   "e": 4.54
+  },
+  {
+   "w": "close",
+   "s": 4.54,
+   "e": 5.0
+  },
+  {
+   "w": "to",
+   "s": 5.0,
+   "e": 5.18
+  },
+  {
+   "w": "a",
+   "s": 5.18,
+   "e": 5.19
+  },
+  {
+   "w": "point",
+   "s": 5.19,
+   "e": 5.53
+  },
+  {
+   "w": "of",
+   "s": 5.53,
+   "e": 5.66
+  },
+  {
+   "w": "facilitative",
+   "s": 5.66,
+   "e": 6.48
+  },
+  {
+   "w": "dilemma",
+   "s": 6.48,
+   "e": 6.99
+  },
+  {
+   "w": "the",
+   "s": 7.18,
+   "e": 7.28
+  },
+  {
+   "w": "points",
+   "s": 7.28,
+   "e": 7.85
+  },
+  {
+   "w": "are",
+   "s": 7.85,
+   "e": 8.13
+  },
+  {
+   "w": "very",
+   "s": 8.13,
+   "e": 8.51
+  },
+  {
+   "w": "very",
+   "s": 8.13,
+   "e": 8.51
+  },
+  {
+   "w": "close",
+   "s": 8.51,
+   "e": 9.0
+  },
+  {
+   "w": "ok,",
+   "s": 9.1,
+   "e": 9.19
+  },
+  {
+   "w": "we",
+   "s": 9.19,
+   "e": 9.29
+  },
+  {
+   "w": "will",
+   "s": 9.29,
+   "e": 9.49
+  },
+  {
+   "w": "just",
+   "s": 9.49,
+   "e": 9.69
+  },
+  {
+   "w": "follow",
+   "s": 9.69,
+   "e": 10.0
+  },
+  {
+   "w": "the",
+   "s": 10.0,
+   "e": 10.25
+  },
+  {
+   "w": "emergency",
+   "s": 10.25,
+   "e": 10.99
+  },
+  {
+   "w": "value",
+   "s": 11.01,
+   "e": 12.0
+  },
+  {
+   "w": "itself",
+   "s": 12.0,
+   "e": 12.3
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.18,
+   "e": 8.13,
+   "text": "very well done, very well done actually so much of the team is very close to a point of facilitative dilemma the points are"
+  },
+  {
+   "s": 8.13,
+   "e": 12.3,
+   "text": "very very close ok, we will just follow the emergency value itself"
+  }
+ ],
+ "made": "2026-12-21T04:42:27+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

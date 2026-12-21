@@ -1,0 +1,90 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "Once",
+   "s": 0.0,
+   "e": 0.28
+  },
+  {
+   "w": "you",
+   "s": 0.28,
+   "e": 0.49
+  },
+  {
+   "w": "build",
+   "s": 0.49,
+   "e": 0.83
+  },
+  {
+   "w": "multi-part",
+   "s": 0.84,
+   "e": 1.56
+  },
+  {
+   "w": "secret,",
+   "s": 1.56,
+   "e": 2.1
+  },
+  {
+   "w": "it's",
+   "s": 2.1,
+   "e": 2.45
+  },
+  {
+   "w": "up",
+   "s": 2.46,
+   "e": 2.64
+  },
+  {
+   "w": "to",
+   "s": 2.64,
+   "e": 2.82
+  },
+  {
+   "w": "your",
+   "s": 2.82,
+   "e": 3.19
+  },
+  {
+   "w": "strategy",
+   "s": 3.19,
+   "e": 4.0
+  },
+  {
+   "w": "as",
+   "s": 4.0,
+   "e": 4.33
+  },
+  {
+   "w": "well,",
+   "s": 4.33,
+   "e": 5.0
+  },
+  {
+   "w": "that's",
+   "s": 5.0,
+   "e": 5.3
+  },
+  {
+   "w": "number",
+   "s": 5.3,
+   "e": 5.6
+  },
+  {
+   "w": "one.",
+   "s": 5.6,
+   "e": 5.9
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.0,
+   "e": 5.9,
+   "text": "Once you build multi-part secret, it's up to your strategy as well, that's number one."
+  }
+ ],
+ "made": "2026-12-21T04:43:35+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+
+@font-face { font-family: Inter; font-weight: 400; src: url(fonts/inter-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#0F1622; }
+#root { position:relative; width:100%; height:100%; font-family: Inter, sans-serif; color:#FFFFFF; }
+#bg { position:absolute; inset:-40px; background:url(bg.jpg) center/cover; }
+#shade { position:absolute; inset:0; background: linear-gradient(180deg, rgba(15,22,34,.35) 0%, rgba(15,22,34,.82) 45%, rgba(15,22,34,.96) 100%); }
+.kicker { position:absolute; color:#FF9F43; font-weight:600; letter-spacing:.28em; text-transform:uppercase; }
+.title { position:absolute; font-weight:700; line-height:1.0; letter-spacing:-.01em; }
+.a { color:#FF9F43; }
+.bar { position:absolute; height:10px; background:#FF9F43; transform-origin:left center; }
+.ring { position:absolute; width:40px; height:40px; margin:-20px 0 0 -20px; border:5px solid #FF9F43; border-radius:50%; }
+#flash { position:absolute; inset:0; background:#fff; }
+
+#k { left:80px; top:330px; font-size:32px; }
+#t { left:80px; top:390px; font-size:112px; }
+.g { position:absolute; left:80px; width:920px; height:190px; border-bottom:2px solid rgba(255,159,67,.35); }
+.g b { position:absolute; left:0; top:34px; font-weight:700; font-size:44px; color:#FF9F43; }
+.g .n { position:absolute; left:170px; top:22px; font-size:70px; font-weight:700; }
+.g .s { position:absolute; left:170px; top:112px; font-size:36px; font-weight:400; opacity:.85; }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="6.500" data-fps="30" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="6.500" data-track-index="0"></div>
+<div id="shade" class="clip" data-start="0" data-duration="6.500" data-track-index="1"></div>
+<div id="k" class="clip kicker" data-start="0" data-duration="6.500" data-track-index="2">In the room with</div>
+<div id="t" class="clip title" data-start="0" data-duration="6.500" data-track-index="3">Teams she<br><span class="a">has led</span></div>
+<div id="g0" class="clip g" style="top:690px" data-start="0" data-duration="6.500" data-track-index="4"><b>2023</b><span class="n">Dutch Lady</span><span class="s">Sales team programme</span></div>
+<div id="g1" class="clip g" style="top:890px" data-start="0" data-duration="6.500" data-track-index="5"><b>2025</b><span class="n">Blueprint</span><span class="s">Business simulation</span></div>
+<div id="g2" class="clip g" style="top:1090px" data-start="0" data-duration="6.500" data-track-index="6"><b>2025</b><span class="n">SLB</span><span class="s">Tax Team Building</span></div>
+<div id="g3" class="clip g" style="top:1290px" data-start="0" data-duration="6.500" data-track-index="7"><b>2026</b><span class="n">Cagamas</span><span class="s">Aspiration &amp; Development Programme</span></div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const B = 0.500000;
+  tl.fromTo('#bg', {scale:1.0}, {scale:1.07, duration:6.500, ease:'none'}, 0);
+  tl.from('#k', {opacity:0, y:16, duration:.3}, 0.02);
+  tl.from('#t', {opacity:0, y:40, duration:.45, ease:'expo.out'}, B);
+  tl.from('#g0', {opacity:0, x:-80, duration:.4, ease:'power3.out'}, B*3);
+  tl.from('#g1', {opacity:0, x:-80, duration:.4, ease:'power3.out'}, B*5);
+  tl.from('#g2', {opacity:0, x:-80, duration:.4, ease:'power3.out'}, B*7);
+  tl.from('#g3', {opacity:0, x:-80, duration:.4, ease:'power3.out'}, B*9);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

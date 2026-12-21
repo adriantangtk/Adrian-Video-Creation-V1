@@ -1,0 +1,10 @@
+{
+ "model": "small.en",
+ "words": [],
+ "segments": [],
+ "made": "2026-12-21T04:44:29+00:00",
+ "dropped_as_hallucination": [
+  "Thanks for watching!"
+ ],
+ "note": "machine transcript: verify names and quotes before use"
+}

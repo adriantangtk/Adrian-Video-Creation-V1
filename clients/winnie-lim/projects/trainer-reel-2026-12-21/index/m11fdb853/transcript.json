@@ -1,0 +1,53 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "Awesome!",
+   "s": 4.03,
+   "e": 4.33
+  },
+  {
+   "w": "Okay,",
+   "s": 4.33,
+   "e": 4.52
+  },
+  {
+   "w": "Okay,",
+   "s": 4.33,
+   "e": 4.52
+  },
+  {
+   "w": "bye",
+   "s": 4.52,
+   "e": 4.62
+  },
+  {
+   "w": "dear",
+   "s": 4.62,
+   "e": 4.75
+  },
+  {
+   "w": "friends!",
+   "s": 4.75,
+   "e": 5.12
+  }
+ ],
+ "segments": [
+  {
+   "s": 4.03,
+   "e": 4.33,
+   "text": "Awesome!"
+  },
+  {
+   "s": 4.33,
+   "e": 5.12,
+   "text": "Okay, Okay, bye dear friends!"
+  }
+ ],
+ "made": "2026-12-21T04:47:44+00:00",
+ "dropped_as_hallucination": [
+  "Bye!",
+  "Bye!"
+ ],
+ "note": "machine transcript: verify names and quotes before use"
+}
