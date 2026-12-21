@@ -1,0 +1,40 @@
+{
+ "landscape": {
+  "file": "/home/user/Adrian-Video-Creation-V1/clients/shell/projects/highlights-2026-12-18/versions/v001/shell-highlights-2026-12-18-landscape-v001.mp4",
+  "format": "landscape",
+  "checked": "2026-12-21T04:06:02+00:00",
+  "probe": {
+   "duration": 140.569,
+   "size": 81998390,
+   "format": "mov,mp4,m4a,3gp,3g2,mj2",
+   "created": null,
+   "video": {
+    "codec": "h264",
+    "w": 1920,
+    "h": 1080,
+    "fps": 30.0,
+    "rotation": 0,
+    "pix_fmt": "yuv420p",
+    "frames": 4217,
+    "hdr": false
+   },
+   "audio": {
+    "codec": "aac",
+    "rate": 48000,
+    "channels": 2
+   }
+  },
+  "lufs": -16.4,
+  "true_peak": -1.5,
+  "black": [],
+  "freeze_starts": [
+   "113.233"
+  ],
+  "issues": [
+   "frozen picture from 113.233 s (fine if it is a photo or hold)",
+   "loudness -16.4 LUFS (target -14)"
+  ],
+  "size_mb": 82.0,
+  "review_sheet": "/home/user/Adrian-Video-Creation-V1/clients/shell/projects/highlights-2026-12-18/versions/v001/stills/landscape-review.jpg"
+ }
+}

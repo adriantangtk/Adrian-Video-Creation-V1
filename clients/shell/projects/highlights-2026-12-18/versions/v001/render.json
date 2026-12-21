@@ -1,0 +1,23 @@
+{
+ "landscape": {
+  "file": "shell-highlights-2026-12-18-landscape-v001.mp4",
+  "fps": 30.0,
+  "size": [
+   1920,
+   1080
+  ],
+  "duration": 140.553,
+  "shots": 57,
+  "captions_events": 20,
+  "music": {
+   "id": "shell-thrive-day",
+   "title": "Thrive Day",
+   "artist": "Original composition (cvp compose)",
+   "source": "generated in this project",
+   "license": "Original work composed for this project; no third-party samples or loops; cleared for commercial and social use",
+   "license_verified": true
+  },
+  "rendered": "2026-12-21T04:04:27+00:00",
+  "renderer": "cvp-render-1"
+ }
+}

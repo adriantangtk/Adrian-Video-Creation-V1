@@ -18,3 +18,4 @@
 {"time": "2026-12-21T03:39:01+00:00", "kind": "scan", "summary": {"new": 0, "changed": 1, "moved": 0, "removed": 0, "duplicate": 0, "unchanged": 0, "skipped": 0}, "new": [], "changed": ["m11fc7c2b"], "removed": []}
 {"time": "2026-12-21T03:39:02+00:00", "kind": "index", "done": 2, "errors": []}
 {"time": "2026-12-21T03:39:15+00:00", "kind": "version", "version": "v001", "note": "v001: first highlight film, 2:21, original 121 BPM score, opening address + chant captions, 5 graphics"}
+{"time": "2026-12-21T04:04:27+00:00", "kind": "render", "version": "v001", "format": "landscape", "file": "shell-highlights-2026-12-18-landscape-v001.mp4"}
