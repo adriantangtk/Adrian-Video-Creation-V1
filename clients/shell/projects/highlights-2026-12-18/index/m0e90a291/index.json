@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4000,
+  "h": 3000,
+  "taken": "2026:12:18 16:57:23",
+  "luma_mean": 126.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m0e90a291",
+ "name": "20261218_165723.jpg",
+ "kind": "photo",
+ "sha256": "ddc329dc58974a24a2f90d4483de962de9b87cd0a6b3d28e4d387ab673cedd7e",
+ "indexed": "2026-12-21T03:20:43+00:00"
+}

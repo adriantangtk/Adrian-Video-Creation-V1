@@ -1,0 +1,83 @@
+{
+ "probe": {
+  "duration": 13.753333,
+  "size": 2505381,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:31:07.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 23.994,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 330,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 13.753
+  }
+ ],
+ "quality": {
+  "frames_decoded": 330,
+  "luma_mean": 136.8,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 12.4,
+  "audio": {
+   "lufs": -18.1,
+   "true_peak": "-1.2",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "med8b16f3",
+ "name": "Team 4 - Banana Leaf.mov",
+ "kind": "video",
+ "sha256": "a2dc24faf4a589215ca1e37b28e35eee9f6642e22eb5234dcaad64e72b2e7036",
+ "indexed": "2026-12-21T03:22:09+00:00"
+}

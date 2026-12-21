@@ -1,0 +1,58 @@
+{
+ "probe": {
+  "duration": 3.708333,
+  "size": 737999,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:55:29.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 23.989,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 89,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.708
+  }
+ ],
+ "quality": {
+  "frames_decoded": 89,
+  "luma_mean": 135.1,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 9.4,
+  "audio": {
+   "lufs": -15.5,
+   "true_peak": "-0.3",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "mb04d7eb4",
+ "name": "Team 2 - Ice.mov",
+ "kind": "video",
+ "sha256": "6743cbc52daad734c8bc5d2162a91f8d0fb3ae2493d475cb2ad1e5af242afaf0",
+ "indexed": "2026-12-21T03:22:25+00:00"
+}

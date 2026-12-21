@@ -13,5 +13,6 @@ fi
 chmod +x "$DEST/scripts/cvp.py"
 echo "installed: $DEST"
 python3 -c "import numpy, PIL" 2>/dev/null || echo "note: run  python3 -m pip install numpy pillow"
+python3 -c "import pillow_heif" 2>/dev/null || python3 -m pip install -q pillow-heif 2>/dev/null || echo "note: run  python3 -m pip install pillow-heif  (iPhone HEIC photos)"
 command -v ffmpeg >/dev/null || echo "note: install FFmpeg (macOS: brew install ffmpeg)"
 python3 "$DEST/scripts/cvp.py" doctor || true

@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 2316,
+  "h": 3088,
+  "taken": null,
+  "luma_mean": 126.4
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m3f4c29e2",
+ "name": "Team 1 - Coconut Rice.jpg",
+ "kind": "photo",
+ "sha256": "7661bb8e3b4f3302b5e05ac00e8e38ffada3551f8aedf75960ece6a71cab71b0",
+ "indexed": "2026-12-21T03:22:29+00:00"
+}

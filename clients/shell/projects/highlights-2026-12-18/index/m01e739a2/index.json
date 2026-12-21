@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3213,
+  "h": 5712,
+  "taken": null,
+  "luma_mean": 156.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m01e739a2",
+ "name": "IMG_8898.HEIC",
+ "kind": "photo",
+ "sha256": "0fbb503031936cee8550678168f2df43449bdeccd838000bce809f62f2248d1d",
+ "indexed": "2026-12-21T03:21:50+00:00"
+}

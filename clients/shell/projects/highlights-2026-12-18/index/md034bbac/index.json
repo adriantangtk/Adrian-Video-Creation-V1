@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 5.7,
+  "size": 1227298,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:48:55.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 29.991,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 171,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 5.7
+  }
+ ],
+ "quality": {
+  "frames_decoded": 171,
+  "luma_mean": 120.9,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 13.2,
+  "audio": {
+   "lufs": -12.1,
+   "true_peak": "0.2",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "md034bbac",
+ "name": "Team 4 - Ghee.mov",
+ "kind": "video",
+ "sha256": "bb0f326093b4b359344ccdf9f5a4e3733f34d77503d3ab6c3fe01476b7df26cd",
+ "indexed": "2026-12-21T03:22:03+00:00"
+}

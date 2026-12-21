@@ -8,6 +8,7 @@ LAYOUTS = {  # name: list of (x, y, w, h) as fractions of the frame
     "3x1": [(0, 0, 1 / 3, 1), (1 / 3, 0, 1 / 3, 1), (2 / 3, 0, 1 / 3, 1)],
     "2x2": [(0, 0, .5, .5), (.5, 0, .5, .5), (0, .5, .5, .5), (.5, .5, .5, .5)],
     "1+2": [(0, 0, .6, 1), (.6, 0, .4, .5), (.6, .5, .4, .5)],
+    "4x1": [(i / 4, .1, 1 / 4, .8) for i in range(4)],  # four portrait panels (e.g. one per team), room for labels
 }
 
 

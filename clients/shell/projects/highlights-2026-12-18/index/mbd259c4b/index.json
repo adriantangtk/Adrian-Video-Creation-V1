@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 5.0,
+  "size": 919658,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:52:18.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 23.992,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 120,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 5.0
+  }
+ ],
+ "quality": {
+  "frames_decoded": 120,
+  "luma_mean": 111.5,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 11.6,
+  "audio": {
+   "lufs": -15.5,
+   "true_peak": "0.0",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "mbd259c4b",
+ "name": "Team 2 - Rojak Sauce.mov",
+ "kind": "video",
+ "sha256": "cbdfcc6fb1abea89fe170fbcb4712c54c5c0523bf9f1882d0bc96a42577ed66b",
+ "indexed": "2026-12-21T03:22:23+00:00"
+}

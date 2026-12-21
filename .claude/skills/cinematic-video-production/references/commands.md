@@ -76,7 +76,7 @@ One file per format. The script checks every source in/out, computes the timelin
   {"clip": "<photo id>", "dur": 2.5, "zoom": 1.0, "zoom_to": 1.08, "transition": "dissolve"}
  ]}
 ```
-Notes: `focus` is the subject position (0-1) used to crop/reframe for each format; pick it from the contact sheet, do not centre-crop blindly. Times in a shot's `overlay`/`sfx` are relative to the shot start. `speed` ≥1.5 adds motion blur; a speed ramp is two consecutive shots at different speeds. Captions come from transcripts remapped through speed and cuts; keywords pop in the accent colour; all text is clamped to the format's safe zone (vertical x 60-940, y 250-1440).
+Notes: `"rotate": 90|-90|180` turns footage filmed sideways (degrees clockwise) before framing. `"fit": "blur"` shows a portrait (or other odd-aspect) clip or photo whole, centred over a blurred, darkened copy of itself, instead of cropping it to fill; zoom/focus still apply to the composed frame. `focus` is the subject position (0-1) used to crop/reframe for each format; pick it from the contact sheet, do not centre-crop blindly. Times in a shot's `overlay`/`sfx` are relative to the shot start. `speed` ≥1.5 adds motion blur; a speed ramp is two consecutive shots at different speeds. Captions come from transcripts remapped through speed and cuts; keywords pop in the accent colour; all text is clamped to the format's safe zone (vertical x 60-940, y 250-1440).
 
 ## Music
 | command | does |

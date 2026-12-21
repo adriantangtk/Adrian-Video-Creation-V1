@@ -1,0 +1,103 @@
+{
+ "probe": {
+  "duration": 21.045,
+  "size": 4044220,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:59:12.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 480,
+   "h": 360,
+   "fps": 23.994,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 505,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 21.045
+  }
+ ],
+ "quality": {
+  "frames_decoded": 505,
+  "luma_mean": 128.1,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 12.0,
+  "audio": {
+   "lufs": -17.0,
+   "true_peak": "-2.6",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 18.0,
+   "file": "thumbs/t0018000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 20.0,
+   "file": "thumbs/t0020000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "mf8d10c10",
+ "name": "Team 2 - Syrup.mov",
+ "kind": "video",
+ "sha256": "0b763de88fed4d9566c7251994afb477f26ca66dc47596a04fa405bf39b4a250",
+ "indexed": "2026-12-21T03:22:22+00:00"
+}

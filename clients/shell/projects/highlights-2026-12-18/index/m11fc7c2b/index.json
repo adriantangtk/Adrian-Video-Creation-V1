@@ -1,0 +1,68 @@
+{
+ "probe": {
+  "duration": 4.6,
+  "size": 5711278,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 138,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 4.6
+  }
+ ],
+ "quality": {
+  "frames_decoded": 138,
+  "luma_mean": 92.5,
+  "dark_pct": 2.2,
+  "bright_pct": 0.0,
+  "sat_mean": 11.0,
+  "audio": {
+   "lufs": -70.0,
+   "true_peak": "-inf",
+   "silences": [
+    [
+     0.0,
+     4.61
+    ]
+   ]
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m11fc7c2b",
+ "name": "rojak-b.mp4",
+ "kind": "video",
+ "sha256": "bab3b2f539de210ec2ea38794d7d813ecb34d6dffbb79a35dc73802b1f303b56",
+ "indexed": "2026-12-21T03:39:02+00:00"
+}

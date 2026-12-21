@@ -1,0 +1,73 @@
+{
+ "probe": {
+  "duration": 8.735,
+  "size": 1771727,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:29:01.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 29.994,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 262,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 8.735
+  }
+ ],
+ "quality": {
+  "frames_decoded": 262,
+  "luma_mean": 108.6,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 12.2,
+  "audio": {
+   "lufs": -11.1,
+   "true_peak": "0.2",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m4cf1c087",
+ "name": "Team 4 - Corn.mov",
+ "kind": "video",
+ "sha256": "c01c7e638cef7d3849f7898020bba963e308e73c10f5da226a3f722d6ca47fc2",
+ "indexed": "2026-12-21T03:22:07+00:00"
+}

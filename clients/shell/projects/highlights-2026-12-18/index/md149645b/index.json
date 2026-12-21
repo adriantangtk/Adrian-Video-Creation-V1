@@ -1,0 +1,78 @@
+{
+ "probe": {
+  "duration": 12.0,
+  "size": 2241393,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:57:49.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 24.0,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 288,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 12.0
+  }
+ ],
+ "quality": {
+  "frames_decoded": 288,
+  "luma_mean": 136.3,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 13.6,
+  "audio": {
+   "lufs": -20.8,
+   "true_peak": "-7.3",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "md149645b",
+ "name": "Team 4 - Curry.mov",
+ "kind": "video",
+ "sha256": "bbe0621a5c77340acce6d76887f942560b9ac8a1c2c0ee2be750d65bb706afa4",
+ "indexed": "2026-12-21T03:22:06+00:00"
+}

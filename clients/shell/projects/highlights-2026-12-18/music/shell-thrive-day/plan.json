@@ -1,0 +1,80 @@
+{
+ "bpm": 121,
+ "seed": 47,
+ "progression": "anthem",
+ "transpose": 2,
+ "title": "Thrive Day",
+ "tail": 1.2,
+ "sections": [
+  {
+   "type": "drop",
+   "bars": 4,
+   "name": "cold-open"
+  },
+  {
+   "type": "sting",
+   "bars": 2,
+   "name": "title"
+  },
+  {
+   "type": "intro",
+   "bars": 8,
+   "name": "opening"
+  },
+  {
+   "type": "build",
+   "bars": 6,
+   "name": "morning"
+  },
+  {
+   "type": "intro",
+   "bars": 3,
+   "name": "playlist"
+  },
+  {
+   "type": "drop",
+   "bars": 8,
+   "name": "fifa-dancing"
+  },
+  {
+   "type": "intro",
+   "bars": 3,
+   "name": "rojak-stats"
+  },
+  {
+   "type": "break",
+   "bars": 6,
+   "name": "rojak-teams"
+  },
+  {
+   "type": "build",
+   "bars": 6,
+   "name": "bridge-game"
+  },
+  {
+   "type": "drop",
+   "bars": 8,
+   "name": "ball-relay"
+  },
+  {
+   "type": "break",
+   "bars": 4,
+   "name": "quotes"
+  },
+  {
+   "type": "break",
+   "bars": 4,
+   "name": "the-wins"
+  },
+  {
+   "type": "drop",
+   "bars": 6,
+   "name": "finale"
+  },
+  {
+   "type": "sting",
+   "bars": 3,
+   "name": "end"
+  }
+ ]
+}

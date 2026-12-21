@@ -1,0 +1,88 @@
+{
+ "probe": {
+  "duration": 15.083333,
+  "size": 2910531,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:58:02.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 23.997,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 362,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 15.083
+  }
+ ],
+ "quality": {
+  "frames_decoded": 362,
+  "luma_mean": 121.4,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 11.5,
+  "audio": {
+   "lufs": -16.5,
+   "true_peak": "-0.3",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m6df37cc8",
+ "name": "Team 2 - Bao.mov",
+ "kind": "video",
+ "sha256": "20b3736d636d4e198cb38ce36d17692abc5bb114fc627591b381b847f8a5f2cf",
+ "indexed": "2026-12-21T03:22:29+00:00"
+}

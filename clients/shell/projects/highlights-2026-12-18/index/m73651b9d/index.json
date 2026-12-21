@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 4.958333,
+  "size": 685279,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:35:22.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 480,
+   "h": 360,
+   "fps": 24.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 119,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 4.958
+  }
+ ],
+ "quality": {
+  "frames_decoded": 119,
+  "luma_mean": 109.1,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 14.2,
+  "audio": {
+   "lufs": -14.7,
+   "true_peak": "-0.4",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m73651b9d",
+ "name": "Team 3 - Ice.mov",
+ "kind": "video",
+ "sha256": "e0a4f6e10cb44ef720a64b0d77e51502cbcb608e64978b7a8e78d74369ad8406",
+ "indexed": "2026-12-21T03:22:14+00:00"
+}

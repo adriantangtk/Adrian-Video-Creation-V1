@@ -1,0 +1,210 @@
+{
+ "model": "small",
+ "words": [
+  {
+   "w": "people",
+   "s": 0.02,
+   "e": 0.59
+  },
+  {
+   "w": "like",
+   "s": 0.59,
+   "e": 0.99
+  },
+  {
+   "w": "elephants",
+   "s": 1.0,
+   "e": 1.96
+  },
+  {
+   "w": "Elephants?",
+   "s": 2.02,
+   "e": 3.96
+  },
+  {
+   "w": "Elephants?",
+   "s": 4.02,
+   "e": 6.0
+  },
+  {
+   "w": "I",
+   "s": 6.01,
+   "e": 6.16
+  },
+  {
+   "w": "think",
+   "s": 6.16,
+   "e": 6.95
+  },
+  {
+   "w": "I",
+   "s": 7.0,
+   "e": 7.15
+  },
+  {
+   "w": "think",
+   "s": 7.15,
+   "e": 7.96
+  },
+  {
+   "w": "anything",
+   "s": 7.96,
+   "e": 8.02
+  },
+  {
+   "w": "What",
+   "s": 8.02,
+   "e": 8.75
+  },
+  {
+   "w": "is",
+   "s": 8.79,
+   "e": 9.19
+  },
+  {
+   "w": "that?",
+   "s": 9.19,
+   "e": 10.0
+  },
+  {
+   "w": "The",
+   "s": 10.0,
+   "e": 12.01
+  },
+  {
+   "w": "The",
+   "s": 10.0,
+   "e": 12.01
+  },
+  {
+   "w": "most",
+   "s": 12.01,
+   "e": 14.02
+  },
+  {
+   "w": "interesting",
+   "s": 14.02,
+   "e": 15.96
+  },
+  {
+   "w": "item",
+   "s": 15.96,
+   "e": 16.02
+  },
+  {
+   "w": "that",
+   "s": 16.02,
+   "e": 16.5
+  },
+  {
+   "w": "you've",
+   "s": 16.5,
+   "e": 17.24
+  },
+  {
+   "w": "come",
+   "s": 17.24,
+   "e": 17.74
+  },
+  {
+   "w": "to",
+   "s": 17.74,
+   "e": 17.99
+  },
+  {
+   "w": "know",
+   "s": 17.99,
+   "e": 18.02
+  },
+  {
+   "w": "Elephants",
+   "s": 18.02,
+   "e": 19.97
+  },
+  {
+   "w": "are",
+   "s": 19.97,
+   "e": 19.995
+  },
+  {
+   "w": "called",
+   "s": 19.995,
+   "e": 20.02
+  },
+  {
+   "w": "He-Man",
+   "s": 20.02,
+   "e": 21.07
+  },
+  {
+   "w": "Reman",
+   "s": 21.08,
+   "e": 21.96
+  },
+  {
+   "w": "He-Man",
+   "s": 22.02,
+   "e": 23.07
+  },
+  {
+   "w": "Reman",
+   "s": 23.08,
+   "e": 23.96
+  },
+  {
+   "w": "is",
+   "s": 23.96,
+   "e": 23.98
+  },
+  {
+   "w": "called",
+   "s": 23.98,
+   "e": 24.0
+  },
+  {
+   "w": "He-Man",
+   "s": 24.0,
+   "e": 24.31
+  },
+  {
+   "w": "Reman",
+   "s": 24.31,
+   "e": 24.57
+  },
+  {
+   "w": "is",
+   "s": 24.57,
+   "e": 24.67
+  },
+  {
+   "w": "called",
+   "s": 24.67,
+   "e": 25.02
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.02,
+   "e": 3.96,
+   "text": "people like elephants Elephants?"
+  },
+  {
+   "s": 4.02,
+   "e": 6.0,
+   "text": "Elephants?"
+  },
+  {
+   "s": 6.01,
+   "e": 10.0,
+   "text": "I think I think anything What is that?"
+  },
+  {
+   "s": 10.0,
+   "e": 25.02,
+   "text": "The The most interesting item that you've come to know Elephants are called He-Man Reman He-Man Reman is called He-Man Reman is called"
+  }
+ ],
+ "made": "2026-12-21T03:28:29+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

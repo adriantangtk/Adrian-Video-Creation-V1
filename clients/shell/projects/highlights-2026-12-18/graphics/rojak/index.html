@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+
+@font-face { font-family: Inter; font-weight: 400; src: url(fonts/inter-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: Serif; font-weight: 500; src: url(fonts/newsreader-latin-500-normal.woff2) format("woff2"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:#0D0D0B; }
+#root { position:relative; width:100%; height:100%; font-family: Inter, sans-serif; color:#FFFFFF; }
+#bg { position:absolute; inset:-40px; background:url(bg.jpg) center/cover; }
+#shade { position:absolute; inset:0; background: radial-gradient(ellipse at 50% 45%, rgba(13,13,11,.55), rgba(13,13,11,.93)); }
+.kicker { position:absolute; color:#F5C400; font-weight:600; letter-spacing:.3em; text-transform:uppercase; }
+.title { position:absolute; font-weight:700; line-height:1.0; letter-spacing:-.01em; }
+.y { color:#F5C400; }
+.bar { position:absolute; height:8px; background:#F5C400; transform-origin:left center; }
+.ring { position:absolute; width:40px; height:40px; margin:-20px 0 0 -20px; border:5px solid #F5C400; border-radius:50%; }
+#flash { position:absolute; inset:0; background:#fff; }
+
+#k { left:150px; top:120px; font-size:28px; }
+#t { left:150px; top:170px; font-size:110px; }
+.st { position:absolute; top:330px; width:330px; }
+.st b { display:block; font-size:150px; font-weight:700; color:#F5C400; line-height:1; }
+.st span { display:block; margin-top:18px; font-size:34px; font-weight:600; }
+.row { position:absolute; left:960px; width:820px; height:64px; }
+.row .n { position:absolute; left:0; top:8px; font-size:34px; font-weight:600; width:170px; }
+.row .fill { position:absolute; left:180px; top:12px; height:40px; background:#F5C400; border-radius:6px; transform-origin:left center; }
+.row .v { position:absolute; top:6px; font-size:38px; font-weight:700; }
+#cap { position:absolute; left:960px; top:300px; font-size:26px; opacity:.75; }
+#chips { position:absolute; left:150px; top:790px; width:1620px; display:flex; flex-wrap:wrap; gap:12px 14px; }
+#chips span { font-size:26px; font-weight:600; padding:8px 18px; border:2px solid rgba(245,196,0,.6); border-radius:30px; }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="6.450" data-fps="30" data-width="1920" data-height="1080">
+<div id="bg" class="clip" data-start="0" data-duration="6.450" data-track-index="0"></div>
+<div id="shade" class="clip" data-start="0" data-duration="6.450" data-track-index="1"></div>
+<div id="k" class="clip kicker" data-start="0" data-duration="6.450" data-track-index="2">The challenge</div>
+<div id="t" class="clip title" data-start="0" data-duration="6.450" data-track-index="3">Rojak <span class="y">AR</span></div>
+<div id="s1" class="clip st" style="left:150px" data-start="0" data-duration="6.450" data-track-index="4"><b>4</b><span>teams</span></div>
+<div id="s2" class="clip st" style="left:460px" data-start="0" data-duration="6.450" data-track-index="5"><b>20</b><span>ingredients</span></div>
+<div id="cap" class="clip" data-start="0" data-duration="6.450" data-track-index="6">Ingredients captured on camera, per team</div>
+<div id="row0" class="clip row" style="top:360px" data-start="0" data-duration="6.450" data-track-index="7"><div class="n">Team 1</div><div id="f0" class="fill" style="width:338px"></div><div id="v0" class="v" style="left:538px">13</div></div>
+<div id="row1" class="clip row" style="top:450px" data-start="0" data-duration="6.450" data-track-index="8"><div class="n">Team 2</div><div id="f1" class="fill" style="width:468px"></div><div id="v1" class="v" style="left:668px">18</div></div>
+<div id="row2" class="clip row" style="top:540px" data-start="0" data-duration="6.450" data-track-index="9"><div class="n">Team 3</div><div id="f2" class="fill" style="width:442px"></div><div id="v2" class="v" style="left:642px">17</div></div>
+<div id="row3" class="clip row" style="top:630px" data-start="0" data-duration="6.450" data-track-index="10"><div class="n">Team 4</div><div id="f3" class="fill" style="width:520px"></div><div id="v3" class="v" style="left:720px">20</div></div>
+<div id="chips" class="clip" data-start="0" data-duration="6.450" data-track-index="11"><span class="chip">Anchovy</span><span class="chip">Banana Leaf</span><span class="chip">Bao</span><span class="chip">Coconut Rice</span><span class="chip">Corn</span><span class="chip">Cucumber</span><span class="chip">Curry</span><span class="chip">Flour</span><span class="chip">Ghee</span><span class="chip">Har Gow</span><span class="chip">Ice</span><span class="chip">Pineapple</span><span class="chip">Red Beans</span><span class="chip">Rojak Sauce</span><span class="chip">Sambal</span><span class="chip">Siu Mai</span><span class="chip">Steamer Basket</span><span class="chip">Syrup</span><span class="chip">Tofu</span><span class="chip">Water</span></div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const B = 0.495868;
+  tl.fromTo('#bg', {scale:1.0}, {scale:1.06, duration:6.450, ease:'none'}, 0);
+  tl.from('#k', {opacity:0, y:16, duration:.3}, 0.02);
+  tl.from('#t', {opacity:0, y:40, duration:.45, ease:'expo.out'}, B*0.5);
+  tl.from('#s1', {opacity:0, y:50, duration:.4, ease:'back.out(1.7)'}, B*2);
+  tl.from('#s2', {opacity:0, y:50, duration:.4, ease:'back.out(1.7)'}, B*3);
+  tl.from('#cap', {opacity:0, duration:.4}, B*4);
+  tl.from('#f0', {scaleX:0, duration:B*1.5, ease:'power3.out'}, B*4.5);
+  tl.from('#v0', {opacity:0, x:-20, duration:.3}, B*5.5);
+  tl.from('#f1', {scaleX:0, duration:B*1.5, ease:'power3.out'}, B*5.25);
+  tl.from('#v1', {opacity:0, x:-20, duration:.3}, B*6.25);
+  tl.from('#f2', {scaleX:0, duration:B*1.5, ease:'power3.out'}, B*6.0);
+  tl.from('#v2', {opacity:0, x:-20, duration:.3}, B*7.0);
+  tl.from('#f3', {scaleX:0, duration:B*1.5, ease:'power3.out'}, B*6.75);
+  tl.from('#v3', {opacity:0, x:-20, duration:.3}, B*7.75);
+  tl.from('#chips .chip', {opacity:0, y:14, duration:.25, stagger:0.06, ease:'power2.out'}, B*6);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

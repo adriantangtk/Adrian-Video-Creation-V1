@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 6.0,
+  "size": 1159749,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:56:17.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 23.993,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 144,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 6.0
+  }
+ ],
+ "quality": {
+  "frames_decoded": 144,
+  "luma_mean": 125.5,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 15.5,
+  "audio": {
+   "lufs": -16.1,
+   "true_peak": "-0.2",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "mf039be4a",
+ "name": "Team 4 - Tofu.mov",
+ "kind": "video",
+ "sha256": "f132adeb5214f66e02a1fd29d428a7639d11d65a2dc9ddd286e0fb940c89149d",
+ "indexed": "2026-12-21T03:21:52+00:00"
+}

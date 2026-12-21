@@ -1,0 +1,68 @@
+{
+ "probe": {
+  "duration": 6.958333,
+  "size": 1292706,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:59:45.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 24.0,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 167,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 6.958
+  }
+ ],
+ "quality": {
+  "frames_decoded": 167,
+  "luma_mean": 122.4,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 10.0,
+  "audio": {
+   "lufs": -16.4,
+   "true_peak": "-2.8",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m5ee25616",
+ "name": "Team 4 - Bao.mov",
+ "kind": "video",
+ "sha256": "cb427dfe1e05397d156574c3ee297901a4adc7f7443dafb4505d0a1b39fb2387",
+ "indexed": "2026-12-21T03:22:07+00:00"
+}

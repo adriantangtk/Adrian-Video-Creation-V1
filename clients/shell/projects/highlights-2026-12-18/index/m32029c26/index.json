@@ -1,0 +1,68 @@
+{
+ "probe": {
+  "duration": 7.935,
+  "size": 1036027,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:51:57.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 29.994,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 238,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 7.935
+  }
+ ],
+ "quality": {
+  "frames_decoded": 238,
+  "luma_mean": 128.4,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 15.7,
+  "audio": {
+   "lufs": -14.7,
+   "true_peak": "-0.3",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m32029c26",
+ "name": "Team 1 - Siu Mai.mov",
+ "kind": "video",
+ "sha256": "b10bf91675028caa38cb994fcfbdea9c11c8b79484f1ff66f395eb46d86eb4db",
+ "indexed": "2026-12-21T03:22:31+00:00"
+}

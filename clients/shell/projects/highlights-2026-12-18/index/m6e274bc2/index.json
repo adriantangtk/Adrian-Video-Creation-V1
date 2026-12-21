@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 5712,
+  "h": 3213,
+  "taken": null,
+  "luma_mean": 139.8
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m6e274bc2",
+ "name": "IMG_8813.HEIC",
+ "kind": "photo",
+ "sha256": "5743525e4686bafc5a485a8b86c1b17f0ced5049d5dda6b44a62d05f48fe76d0",
+ "indexed": "2026-12-21T03:21:48+00:00"
+}

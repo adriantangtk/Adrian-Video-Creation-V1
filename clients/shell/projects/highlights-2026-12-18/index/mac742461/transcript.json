@@ -1,0 +1,45 @@
+{
+ "model": "small",
+ "words": [
+  {
+   "w": "T-S-O-K-L!",
+   "s": 0.15,
+   "e": 1.77
+  },
+  {
+   "w": "Connect",
+   "s": 2.2,
+   "e": 3.61
+  },
+  {
+   "w": "good",
+   "s": 3.76,
+   "e": 4.72
+  },
+  {
+   "w": "and",
+   "s": 4.72,
+   "e": 5.51
+  },
+  {
+   "w": "try!",
+   "s": 5.51,
+   "e": 7.12
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.15,
+   "e": 1.77,
+   "text": "T-S-O-K-L!"
+  },
+  {
+   "s": 2.2,
+   "e": 7.12,
+   "text": "Connect good and try!"
+  }
+ ],
+ "made": "2026-12-21T03:26:51+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

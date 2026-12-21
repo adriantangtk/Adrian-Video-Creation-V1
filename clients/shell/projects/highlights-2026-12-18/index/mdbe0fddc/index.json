@@ -1,0 +1,58 @@
+{
+ "probe": {
+  "duration": 2.54,
+  "size": 513578,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:50:11.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 24.0,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 61,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.54
+  }
+ ],
+ "quality": {
+  "frames_decoded": 61,
+  "luma_mean": 118.7,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 11.3,
+  "audio": {
+   "lufs": -22.3,
+   "true_peak": "0.5",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "mdbe0fddc",
+ "name": "Team 2 - Tofu.mov",
+ "kind": "video",
+ "sha256": "df342e18ae05da3dbf2137809070d692ca86a02983d08eb6253c9ca6b914fb4b",
+ "indexed": "2026-12-21T03:22:20+00:00"
+}

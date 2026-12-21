@@ -1,0 +1,78 @@
+{
+ "probe": {
+  "duration": 11.001667,
+  "size": 1487217,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:55:27.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 29.991,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 330,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 11.002
+  }
+ ],
+ "quality": {
+  "frames_decoded": 330,
+  "luma_mean": 117.8,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 13.7,
+  "audio": {
+   "lufs": -19.9,
+   "true_peak": "-1.0",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m7c2775bd",
+ "name": "Team 1 - Ice.mov",
+ "kind": "video",
+ "sha256": "c407ae74558cac0d8ffe092d23ca85957c59db57aba43ac961c9972e369b4197",
+ "indexed": "2026-12-21T03:22:34+00:00"
+}

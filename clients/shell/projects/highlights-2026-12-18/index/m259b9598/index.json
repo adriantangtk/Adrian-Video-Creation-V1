@@ -1,0 +1,98 @@
+{
+ "probe": {
+  "duration": 19.97,
+  "size": 2601488,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:43:31.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 29.992,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 599,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 19.97
+  }
+ ],
+ "quality": {
+  "frames_decoded": 599,
+  "luma_mean": 126.7,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 11.7,
+  "audio": {
+   "lufs": -16.6,
+   "true_peak": "-0.2",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 18.0,
+   "file": "thumbs/t0018000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m259b9598",
+ "name": "Team 1 - Banana Leaf.mov",
+ "kind": "video",
+ "sha256": "d597209cdb1cb6f11ea321d48621d6c68a232ecd5feeb4aec60619c5f4ff22d9",
+ "indexed": "2026-12-21T03:22:36+00:00"
+}

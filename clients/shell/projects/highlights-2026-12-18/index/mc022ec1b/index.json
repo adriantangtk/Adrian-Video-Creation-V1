@@ -1,0 +1,93 @@
+{
+ "probe": {
+  "duration": 16.586667,
+  "size": 3106720,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:53:55.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 23.993,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 398,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 16.587
+  }
+ ],
+ "quality": {
+  "frames_decoded": 398,
+  "luma_mean": 128.1,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 12.9,
+  "audio": {
+   "lufs": -17.5,
+   "true_peak": "-4.9",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "mc022ec1b",
+ "name": "Team 2 - Red Beans.mov",
+ "kind": "video",
+ "sha256": "27004993e608e8f59e98e9132aa1f007ad7dba20d27db458a376543911870826",
+ "indexed": "2026-12-21T03:22:25+00:00"
+}

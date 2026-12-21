@@ -1,0 +1,78 @@
+{
+ "probe": {
+  "duration": 10.301667,
+  "size": 1375102,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:40:15.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 29.995,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 309,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 10.302
+  }
+ ],
+ "quality": {
+  "frames_decoded": 309,
+  "luma_mean": 117.5,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 11.5,
+  "audio": {
+   "lufs": -21.1,
+   "true_peak": "-0.6",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m6e4e85ef",
+ "name": "Team 1 - Corn.mov",
+ "kind": "video",
+ "sha256": "fd29e9355626fb096ef640a0bbaae12b59a85d4200bce86bdb6e65397b7e57af",
+ "indexed": "2026-12-21T03:22:36+00:00"
+}

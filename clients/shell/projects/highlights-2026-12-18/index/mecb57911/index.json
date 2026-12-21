@@ -1,0 +1,58 @@
+{
+ "probe": {
+  "duration": 6.466667,
+  "size": 1263481,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 194,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 6.467
+  }
+ ],
+ "quality": {
+  "frames_decoded": 194,
+  "luma_mean": 59.4,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 3.5
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "mecb57911",
+ "name": "shell-playlist.mp4",
+ "kind": "video",
+ "sha256": "bb1b5babc6f9f45ab437dc7fa2490583d71d633580d32529eb724e22e6b7726a",
+ "indexed": "2026-12-21T03:37:14+00:00"
+}

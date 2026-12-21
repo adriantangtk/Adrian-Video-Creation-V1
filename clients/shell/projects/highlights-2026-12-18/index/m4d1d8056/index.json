@@ -1,0 +1,68 @@
+{
+ "probe": {
+  "duration": 7.301667,
+  "size": 997711,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:29:13.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 29.993,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 219,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 7.302
+  }
+ ],
+ "quality": {
+  "frames_decoded": 219,
+  "luma_mean": 114.8,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 17.8,
+  "audio": {
+   "lufs": -15.5,
+   "true_peak": "-0.4",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m4d1d8056",
+ "name": "Team 1 - Ghee.mov",
+ "kind": "video",
+ "sha256": "879c48a06463e29cfd9ede25a48a002cb9940706bac3151fefc1725e85922b61",
+ "indexed": "2026-12-21T03:22:34+00:00"
+}

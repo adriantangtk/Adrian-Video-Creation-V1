@@ -1,0 +1,1123 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "brand": {
+  "accent": "#F5C400",
+  "text": "#FFFFFF",
+  "box": "#111111",
+  "font": "Inter"
+ },
+ "captions": {
+  "enabled": true,
+  "max_words": 5,
+  "size": 56
+ },
+ "loudness": -14,
+ "music": {
+  "track": "shell-thrive-day",
+  "start": 0,
+  "gain_db": -10,
+  "fade_out": 0.6,
+  "duck_threshold": 0.015,
+  "duck_ratio": 12
+ },
+ "leaks": [
+  {
+   "at": 0.0,
+   "opacity": 0.35
+  },
+  {
+   "at": 7.933884297520661,
+   "opacity": 0.6
+  },
+  {
+   "at": 45.6198347107438,
+   "opacity": 0.55
+  },
+  {
+   "at": 91.2396694214876,
+   "opacity": 0.6
+  },
+  {
+   "at": 122.97520661157026,
+   "opacity": 0.75
+  },
+  {
+   "at": 134.87603305785123,
+   "opacity": 0.9
+  }
+ ],
+ "shots": [
+  {
+   "clip": "mba5ffda2",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 24.0,
+   "out": 25.142,
+   "audio_gain_db": -14,
+   "purpose": "hook: FIFA dance",
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -7
+    }
+   ],
+   "overlay": [
+    {
+     "text": "CONNECT.",
+     "style": "hook",
+     "start": 0.05,
+     "dur": 0.9,
+     "highlight": [
+      "CONNECT."
+     ]
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m5fd57b03",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 48.0,
+   "out": 49.112,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "hook: ball relay",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "ma4565b28",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 1.142,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "zoom": 1.0,
+   "zoom_to": 1.06,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "overlay": [
+    {
+     "text": "LEARN.",
+     "style": "hook",
+     "start": 0.05,
+     "dur": 0.9,
+     "highlight": [
+      "LEARN."
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "me081b9e0",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 2.0,
+   "out": 2.992,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m362258ad",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 120.0,
+   "out": 121.112,
+   "audio_gain_db": -14,
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "md3937c76",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 1.142,
+   "audio_gain_db": -14,
+   "zoom": 1.05,
+   "zoom_to": 1.12,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "overlay": [
+    {
+     "text": "THRIVE.",
+     "style": "hook",
+     "start": 0.05,
+     "dur": 0.9,
+     "highlight": [
+      "THRIVE."
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "mc916e80b",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 4.0,
+   "out": 4.992,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m8e9e4d6c",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.3,
+   "out": 1.442,
+   "audio_gain_db": -14,
+   "sfx": [
+    {
+     "file": "sfx/sx-riser.wav",
+     "at": 0.0,
+     "gain_db": -14,
+     "dur": 1.0
+    }
+   ],
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "ma480159f",
+   "captions": "none",
+   "in": 0,
+   "out": 4.367,
+   "audio_gain_db": -40,
+   "transition": "flash",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -7
+    }
+   ]
+  },
+  {
+   "clip": "m12172031",
+   "captions": [
+    {
+     "text": "For today, it's not so much about talking about our achievement,",
+     "start": 0.0,
+     "end": 4.1
+    },
+    {
+     "text": "but really talking about our community.",
+     "start": 4.2,
+     "end": 6.9
+    },
+    {
+     "text": "How we have enjoyed being in the TSO community.",
+     "start": 7.0,
+     "end": 11.9
+    },
+    {
+     "text": "And being in TSO KL is not only about us.",
+     "start": 12.0,
+     "end": 14.85
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.0,
+   "out": 14.876,
+   "audio_gain_db": 6,
+   "speech": true,
+   "voice_fx": true,
+   "fit": "blur",
+   "zoom": 1.0,
+   "zoom_to": 1.04,
+   "transition": "dissolve",
+   "transition_dur": 0.4,
+   "purpose": "opening address"
+  },
+  {
+   "clip": "m26161417",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 2.0,
+   "out": 3.142,
+   "audio_gain_db": -14,
+   "purpose": "the room",
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "maada04d5",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 12.0,
+   "out": 13.983,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "icebreaker mingling",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "mbff7e32a",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 40.0,
+   "out": 41.983,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "purpose": "sharing with the mic",
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m92b49f08",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 24.0,
+   "out": 26.283,
+   "audio_gain_db": -14,
+   "purpose": "facilitator talk",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m3bf8c0ea",
+   "captions": [
+    {
+     "text": "How many of you guys are interested in the more fun part?",
+     "start": 0.1,
+     "end": 3.0
+    },
+    {
+     "text": "Yes or no?",
+     "start": 3.1,
+     "end": 4.0
+    },
+    {
+     "text": "Yes.",
+     "start": 4.1,
+     "end": 5.0
+    },
+    {
+     "text": "More fun.",
+     "start": 5.1,
+     "end": 5.95
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 37.0,
+   "out": 43.25,
+   "audio_gain_db": 6,
+   "speech": true,
+   "voice_fx": true,
+   "rotate": -90,
+   "transition": "dissolve",
+   "transition_dur": 0.3,
+   "purpose": "'more fun' question (filmed sideways: rotated)",
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "mecb57911",
+   "captions": "none",
+   "in": 0,
+   "out": 6.07,
+   "audio_gain_db": -40,
+   "transition": "slide",
+   "transition_dur": 0.3,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    },
+    {
+     "file": "sfx/sx-pop.wav",
+     "at": 1.487603305785124,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-2.wav",
+     "at": 2.479338842975207,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-3.wav",
+     "at": 3.4710743801652892,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-4.wav",
+     "at": 4.462809917355372,
+     "gain_db": -10
+    }
+   ]
+  },
+  {
+   "clip": "mba5ffda2",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 4.0,
+   "out": 6.133,
+   "audio_gain_db": -14,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -7
+    }
+   ],
+   "music_cue": "drop",
+   "overlay": [
+    {
+     "text": "FIFA DANCING",
+     "style": "lower",
+     "start": 0.15,
+     "dur": 1.8
+    }
+   ],
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "me3a8b2b0",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.5,
+   "out": 2.483,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "me081b9e0",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 14.0,
+   "out": 16.133,
+   "audio_gain_db": -14,
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "mc916e80b",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 4.5,
+   "out": 6.483,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "mba5ffda2",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 96.0,
+   "out": 98.133,
+   "audio_gain_db": -14,
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m53fa574e",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.3,
+   "out": 2.283,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m8b335d29",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 20.0,
+   "out": 22.103,
+   "audio_gain_db": -14,
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m59df0046",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 0.992,
+   "audio_gain_db": -14,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "transition": "flash",
+   "transition_dur": 0.12
+  },
+  {
+   "clip": "m74b4269c",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 1.292,
+   "audio_gain_db": -14,
+   "zoom": 1.1,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "mdc7b210e",
+   "captions": "none",
+   "in": 0,
+   "out": 6.25,
+   "audio_gain_db": -40,
+   "transition": "slide",
+   "transition_dur": 0.3,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    },
+    {
+     "file": "sfx/sx-pop.wav",
+     "at": 0.9917355371900827,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-2.wav",
+     "at": 1.487603305785124,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-sparkle.wav",
+     "at": 2.975206611570248,
+     "gain_db": -14
+    }
+   ]
+  },
+  {
+   "clip": "m743602b7",
+   "captions": "none",
+   "in": 0,
+   "out": 4.267,
+   "audio_gain_db": -40,
+   "transition": "dissolve",
+   "transition_dur": 0.3,
+   "sfx": [
+    {
+     "file": "sfx/sx-pop.wav",
+     "at": 0.0,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-2.wav",
+     "at": 0.12,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-3.wav",
+     "at": 0.24,
+     "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-4.wav",
+     "at": 0.36,
+     "gain_db": -10
+    }
+   ],
+   "overlay": [
+    {
+     "text": "TEAM 1",
+     "style": "callout",
+     "start": 0.2,
+     "dur": 3.6,
+     "anim": "pop",
+     "pos": [
+      240,
+      1030
+     ]
+    },
+    {
+     "text": "TEAM 2",
+     "style": "callout",
+     "start": 0.32,
+     "dur": 3.6,
+     "anim": "pop",
+     "pos": [
+      720,
+      1030
+     ]
+    },
+    {
+     "text": "TEAM 3",
+     "style": "callout",
+     "start": 0.44,
+     "dur": 3.6,
+     "anim": "pop",
+     "pos": [
+      1200,
+      1030
+     ]
+    },
+    {
+     "text": "TEAM 4",
+     "style": "callout",
+     "start": 0.56,
+     "dur": 3.6,
+     "anim": "pop",
+     "pos": [
+      1680,
+      1030
+     ]
+    }
+   ],
+   "purpose": "one ingredient per team"
+  },
+  {
+   "clip": "m11fc7c2b",
+   "captions": "none",
+   "in": 0,
+   "out": 4.087,
+   "audio_gain_db": -40,
+   "transition": "wipe",
+   "transition_dur": 0.3,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-soft.wav",
+     "at": 0.0,
+     "gain_db": -13,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "clip": "ma066a88a",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 0.992,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "purpose": "team pose: Flour",
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m3f4c29e2",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 0.992,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "mf4924df0",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 0.992,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m9ff88c43",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 1.112,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "sfx": [
+    {
+     "file": "sfx/sx-riser.wav",
+     "at": 0.0,
+     "gain_db": -14,
+     "dur": 1.0
+    }
+   ],
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m892a3701",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.5,
+   "out": 2.483,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "purpose": "planning on paper",
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m5bc7fabd",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 8.0,
+   "out": 10.133,
+   "audio_gain_db": -14,
+   "overlay": [
+    {
+     "text": "THE BRIDGE GAME",
+     "style": "lower",
+     "start": 0.15,
+     "dur": 1.8
+    }
+   ],
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m5bc7fabd",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 48.0,
+   "out": 49.983,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m5bc7fabd",
+   "captions": [
+    {
+     "text": "\u20262, 1, go!",
+     "start": 2.7,
+     "end": 3.9
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 58.1,
+   "out": 62.067,
+   "audio_gain_db": 5,
+   "speech": true,
+   "voice_fx": true,
+   "purpose": "countdown",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m5bc7fabd",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 104.0,
+   "out": 106.103,
+   "audio_gain_db": -14,
+   "sfx": [
+    {
+     "file": "sfx/sx-riser.wav",
+     "at": 0.0,
+     "gain_db": -13,
+     "dur": 1.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m5fd57b03",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 32.0,
+   "out": 34.133,
+   "audio_gain_db": -14,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -7
+    }
+   ],
+   "music_cue": "drop",
+   "purpose": "ball relay on paper half-pipes",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m1639f1b0",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 30.0,
+   "out": 31.983,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m2a07ecbe",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 40.0,
+   "out": 42.133,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m362258ad",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 40.0,
+   "out": 41.983,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m5fd57b03",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 100.0,
+   "out": 102.103,
+   "audio_gain_db": -14,
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m309bb746",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 0.992,
+   "audio_gain_db": -14,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "transition": "flash",
+   "transition_dur": 0.12
+  },
+  {
+   "clip": "mc8bdcbbf",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 1.142,
+   "audio_gain_db": -14,
+   "zoom": 1.1,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m1639f1b0",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 100.0,
+   "out": 101.983,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m7c5ac0c7",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 2.383,
+   "audio_gain_db": -14,
+   "zoom": 1.0,
+   "zoom_to": 1.12
+  },
+  {
+   "clip": "me12f0d43",
+   "captions": "none",
+   "in": 0,
+   "out": 8.234,
+   "audio_gain_db": -40,
+   "transition": "dissolve",
+   "transition_dur": 0.4,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-soft.wav",
+     "at": 0.0,
+     "gain_db": -13,
+     "dur": 0.7
+    },
+    {
+     "file": "sfx/sx-pop.wav",
+     "at": 1.9834710743801653,
+     "gain_db": -14
+    },
+    {
+     "file": "sfx/sx-pop-2.wav",
+     "at": 3.9669421487603307,
+     "gain_db": -14
+    },
+    {
+     "file": "sfx/sx-pop-3.wav",
+     "at": 5.950413223140496,
+     "gain_db": -14
+    }
+   ]
+  },
+  {
+   "clip": "m6fdaeb71",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 1.983,
+   "audio_gain_db": -14,
+   "zoom": 1.0,
+   "zoom_to": 1.08,
+   "transition": "dissolve",
+   "transition_dur": 0.3,
+   "purpose": "prize moment"
+  },
+  {
+   "clip": "m0af86dae",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 1.983,
+   "audio_gain_db": -14,
+   "zoom": 1.08,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m4fe34806",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 0.992,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m57cbeea9",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 0.992,
+   "audio_gain_db": -14,
+   "fit": "blur",
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m6e274bc2",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 2.133,
+   "audio_gain_db": -14,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "sfx": [
+    {
+     "file": "sfx/sx-riser.wav",
+     "at": 0.0,
+     "gain_db": -13,
+     "dur": 1.9
+    }
+   ]
+  },
+  {
+   "clip": "mac742461",
+   "captions": [
+    {
+     "text": "T-S-O-K-L!",
+     "start": 0.1,
+     "end": 1.9
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.0,
+   "out": 6.942,
+   "audio_gain_db": 3,
+   "speech": true,
+   "voice_fx": true,
+   "transition": "flash",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -7
+    }
+   ],
+   "music_cue": "drop",
+   "overlay": [
+    {
+     "text": "CONNECT. LEARN. THRIVE.",
+     "style": "kinetic",
+     "start": 2.2,
+     "dur": 4.5,
+     "highlight": [
+      "THRIVE."
+     ]
+    }
+   ],
+   "purpose": "group photo chant",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m8e9e4d6c",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.2,
+   "out": 1.342,
+   "audio_gain_db": -14,
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m42ad2938",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "dur": 1.983,
+   "audio_gain_db": -14,
+   "zoom": 1.0,
+   "zoom_to": 1.1,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "clip": "me081b9e0",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 2.0,
+   "out": 4.103,
+   "audio_gain_db": -14,
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "macd0bf90",
+   "captions": "none",
+   "in": 0,
+   "out": 5.95,
+   "audio_gain_db": -40,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": -0.36,
+     "gain_db": -4
+    },
+    {
+     "file": "sfx/sx-sparkle.wav",
+     "at": 0.4,
+     "gain_db": -10
+    }
+   ]
+  }
+ ]
+}

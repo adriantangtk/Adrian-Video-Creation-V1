@@ -247,6 +247,22 @@ def mark_duplicates(man):
     return dups
 
 
+def _heic_to_jpg(src, jpg):
+    """pillow-heif first (bundles an HEVC decoder; `pip install pillow-heif`), then ImageMagick. Returns an error or ''."""
+    try:
+        import pillow_heif
+        from PIL import Image, ImageOps
+        pillow_heif.register_heif_opener()
+        ImageOps.exif_transpose(Image.open(src)).convert("RGB").save(jpg, quality=92)
+        return ""
+    except Exception as ex:  # missing module or decode error: try ImageMagick
+        first = str(ex)
+    r = subprocess.run(["convert", f"{src}[0]", "-auto-orient", "-quality", "92", str(jpg)], capture_output=True, text=True)
+    if r.returncode == 0 and jpg.exists():
+        return ""
+    return (first + " | " + r.stderr)[-200:]
+
+
 def normalize_stills(pr, man):
     """HEIC/HEIF (iPhone) stills -> JPEG next to the original (kept), so FFmpeg/Pillow can use them. Needs ImageMagick."""
     done = []
@@ -256,10 +272,11 @@ def normalize_stills(pr, man):
             continue
         jpg = lp.with_suffix(".jpg")
         if not jpg.exists():
-            r = subprocess.run(["convert", f"{lp}[0]", "-auto-orient", "-quality", "92", str(jpg)], capture_output=True, text=True)
-            if r.returncode != 0 or not jpg.exists():
-                e["last_error"] = "HEIC conversion failed: " + r.stderr[-200:]
+            err = _heic_to_jpg(lp, jpg)
+            if err:
+                e["last_error"] = "HEIC conversion failed: " + err
                 continue
+            e.pop("last_error", None)
         e["original_local"] = e["local"]
         e["local"] = str(jpg.relative_to(pr.dir))
         done.append(e["id"])

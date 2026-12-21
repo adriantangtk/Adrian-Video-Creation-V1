@@ -11,10 +11,17 @@
    "size": "64865646",
    "modified": "2026-12-21T02:34:07.851Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m12172031.mp4",
+   "sha256": "5e397ebe82e4d8a58a893490ede12284e7ca766a79375657940c5442294965a0",
+   "downloaded": "2026-12-21T03:00:55+00:00",
+   "stages": {
+    "index": "5e397ebe82e4d8a58a893490ede12284e7ca766a79375657940c5442294965a0",
+    "transcribe": "5e397ebe82e4d8a58a893490ede12284e7ca766a79375657940c5442294965a0"
+   }
   },
   "m26161417": {
    "id": "m26161417",
@@ -27,10 +34,16 @@
    "size": "53349671",
    "modified": "2026-12-21T02:34:07.644Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m26161417.mp4",
+   "sha256": "0d4da21c0af12a7556c086b883506fa364b33edada5794a565a5efa53e776606",
+   "downloaded": "2026-12-21T03:00:55+00:00",
+   "stages": {
+    "index": "0d4da21c0af12a7556c086b883506fa364b33edada5794a565a5efa53e776606"
+   }
   },
   "maada04d5": {
    "id": "maada04d5",
@@ -43,10 +56,17 @@
    "size": "238297130",
    "modified": "2026-12-21T02:34:07.453Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/maada04d5.mp4",
+   "sha256": "c3f39f7a84474261b9a2e98ee69885690a17bc3c5d8d2085eb284d5a4284bba2",
+   "downloaded": "2026-12-21T03:01:00+00:00",
+   "stages": {
+    "index": "c3f39f7a84474261b9a2e98ee69885690a17bc3c5d8d2085eb284d5a4284bba2",
+    "transcribe": "c3f39f7a84474261b9a2e98ee69885690a17bc3c5d8d2085eb284d5a4284bba2"
+   }
   },
   "mbff7e32a": {
    "id": "mbff7e32a",
@@ -59,10 +79,17 @@
    "size": "487972683",
    "modified": "2026-12-21T02:34:06.738Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mbff7e32a.mp4",
+   "sha256": "9d600a31a433b3394be620386bdef10519071a12fc6c39d0ebb9b957a1f109ab",
+   "downloaded": "2026-12-21T03:01:14+00:00",
+   "stages": {
+    "index": "9d600a31a433b3394be620386bdef10519071a12fc6c39d0ebb9b957a1f109ab",
+    "transcribe": "9d600a31a433b3394be620386bdef10519071a12fc6c39d0ebb9b957a1f109ab"
+   }
   },
   "m173dcb07": {
    "id": "m173dcb07",
@@ -75,10 +102,17 @@
    "size": "118878878",
    "modified": "2026-12-21T02:34:05.329Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m173dcb07.mp4",
+   "sha256": "acc01cc553d38b056209dea3dcbeeb84352e8cf6bb34afc0d2f4bebd4dd6cbda",
+   "downloaded": "2026-12-21T03:01:14+00:00",
+   "stages": {
+    "index": "acc01cc553d38b056209dea3dcbeeb84352e8cf6bb34afc0d2f4bebd4dd6cbda",
+    "transcribe": "acc01cc553d38b056209dea3dcbeeb84352e8cf6bb34afc0d2f4bebd4dd6cbda"
+   }
   },
   "mba5ffda2": {
    "id": "mba5ffda2",
@@ -91,10 +125,16 @@
    "size": "463505430",
    "modified": "2026-12-21T02:34:04.982Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mba5ffda2.mp4",
+   "sha256": "084a8073ca1417d49d946c7a8a4aa65bfdaa086e00ffd10b944ce1bd5d9d2b9a",
+   "downloaded": "2026-12-21T03:01:18+00:00",
+   "stages": {
+    "index": "084a8073ca1417d49d946c7a8a4aa65bfdaa086e00ffd10b944ce1bd5d9d2b9a"
+   }
   },
   "m8b335d29": {
    "id": "m8b335d29",
@@ -107,10 +147,16 @@
    "size": "178527317",
    "modified": "2026-12-21T02:34:03.702Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m8b335d29.mp4",
+   "sha256": "52a74c2bc631424de8a4ffa7de6d2409685fcd6deae30fca2a60ff0fe5e38f2f",
+   "downloaded": "2026-12-21T03:01:19+00:00",
+   "stages": {
+    "index": "52a74c2bc631424de8a4ffa7de6d2409685fcd6deae30fca2a60ff0fe5e38f2f"
+   }
   },
   "me3a8b2b0": {
    "id": "me3a8b2b0",
@@ -123,10 +169,16 @@
    "size": "62678498",
    "modified": "2026-12-21T02:34:03.207Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/me3a8b2b0.mp4",
+   "sha256": "acea1df97b4c2bff7afdec0956d1d14c8848b40e31ad003ea21a89bf06a21aa8",
+   "downloaded": "2026-12-21T03:01:19+00:00",
+   "stages": {
+    "index": "acea1df97b4c2bff7afdec0956d1d14c8848b40e31ad003ea21a89bf06a21aa8"
+   }
   },
   "m3bf8c0ea": {
    "id": "m3bf8c0ea",
@@ -139,10 +191,17 @@
    "size": "324123565",
    "modified": "2026-12-21T02:34:03.016Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m3bf8c0ea.mp4",
+   "sha256": "aef37b6d4328b370c2af28c504e930fc3a3d0dbc227ba4a467b70e3c81bdf8f6",
+   "downloaded": "2026-12-21T03:01:25+00:00",
+   "stages": {
+    "index": "aef37b6d4328b370c2af28c504e930fc3a3d0dbc227ba4a467b70e3c81bdf8f6",
+    "transcribe": "aef37b6d4328b370c2af28c504e930fc3a3d0dbc227ba4a467b70e3c81bdf8f6"
+   }
   },
   "m92b49f08": {
    "id": "m92b49f08",
@@ -155,10 +214,17 @@
    "size": "428930605",
    "modified": "2026-12-21T02:34:02.153Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m92b49f08.mp4",
+   "sha256": "18ee512f6def1f1284830d06b3aec74d1ca87252c4c5a514981fa17d654c7740",
+   "downloaded": "2026-12-21T03:01:30+00:00",
+   "stages": {
+    "index": "18ee512f6def1f1284830d06b3aec74d1ca87252c4c5a514981fa17d654c7740",
+    "transcribe": "18ee512f6def1f1284830d06b3aec74d1ca87252c4c5a514981fa17d654c7740"
+   }
   },
   "mac742461": {
    "id": "mac742461",
@@ -171,10 +237,17 @@
    "size": "30504032",
    "modified": "2026-12-21T02:34:01.003Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mac742461.mp4",
+   "sha256": "ded7ad695632f250771dfab1e9a0219de74c7789a6d54c229d9fafb2d7e9efa9",
+   "downloaded": "2026-12-21T03:01:30+00:00",
+   "stages": {
+    "index": "ded7ad695632f250771dfab1e9a0219de74c7789a6d54c229d9fafb2d7e9efa9",
+    "transcribe": "ded7ad695632f250771dfab1e9a0219de74c7789a6d54c229d9fafb2d7e9efa9"
+   }
   },
   "m892a3701": {
    "id": "m892a3701",
@@ -187,10 +260,16 @@
    "size": "115757292",
    "modified": "2026-12-21T02:34:00.903Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m892a3701.mp4",
+   "sha256": "02956ca0dff8b8087ae0a2813788fce1976312a771887eabbf24e0cf8fcfe966",
+   "downloaded": "2026-12-21T03:01:30+00:00",
+   "stages": {
+    "index": "02956ca0dff8b8087ae0a2813788fce1976312a771887eabbf24e0cf8fcfe966"
+   }
   },
   "m2a07ecbe": {
    "id": "m2a07ecbe",
@@ -203,10 +282,17 @@
    "size": "363631804",
    "modified": "2026-12-21T02:34:00.561Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m2a07ecbe.mp4",
+   "sha256": "64ae8e4a8495af44cc2830111b39df4361206e25d296a8ef7e02f5086ff48d84",
+   "downloaded": "2026-12-21T03:01:40+00:00",
+   "stages": {
+    "index": "64ae8e4a8495af44cc2830111b39df4361206e25d296a8ef7e02f5086ff48d84",
+    "transcribe": "64ae8e4a8495af44cc2830111b39df4361206e25d296a8ef7e02f5086ff48d84"
+   }
   },
   "m1639f1b0": {
    "id": "m1639f1b0",
@@ -219,10 +305,16 @@
    "size": "624830018",
    "modified": "2026-12-21T02:33:59.482Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m1639f1b0.mp4",
+   "sha256": "83d988503a19f738adc93e84a44522220c2e5683d186bfba2f31adefd141731f",
+   "downloaded": "2026-12-21T03:01:51+00:00",
+   "stages": {
+    "index": "83d988503a19f738adc93e84a44522220c2e5683d186bfba2f31adefd141731f"
+   }
   },
   "m362258ad": {
    "id": "m362258ad",
@@ -235,10 +327,16 @@
    "size": "726305442",
    "modified": "2026-12-21T02:33:57.849Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m362258ad.mp4",
+   "sha256": "dcabcbf61e04d4968f99155e03c35a4ffc6627a781e5e510f45e66884a7cc841",
+   "downloaded": "2026-12-21T03:01:59+00:00",
+   "stages": {
+    "index": "dcabcbf61e04d4968f99155e03c35a4ffc6627a781e5e510f45e66884a7cc841"
+   }
   },
   "m5fd57b03": {
    "id": "m5fd57b03",
@@ -251,10 +349,16 @@
    "size": "649867977",
    "modified": "2026-12-21T02:33:55.922Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m5fd57b03.mp4",
+   "sha256": "8543254f426e562fae892868173a44b63b4d905463bbc8f42fd69368f6219f59",
+   "downloaded": "2026-12-21T03:02:04+00:00",
+   "stages": {
+    "index": "8543254f426e562fae892868173a44b63b4d905463bbc8f42fd69368f6219f59"
+   }
   },
   "m5bc7fabd": {
    "id": "m5bc7fabd",
@@ -267,10 +371,17 @@
    "size": "480030495",
    "modified": "2026-12-21T02:33:54.071Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m5bc7fabd.mp4",
+   "sha256": "9ab88d1ea008e9391540a725db4a5204d7a1131d7075330839ee4ed4482b2a01",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "9ab88d1ea008e9391540a725db4a5204d7a1131d7075330839ee4ed4482b2a01",
+    "transcribe": "9ab88d1ea008e9391540a725db4a5204d7a1131d7075330839ee4ed4482b2a01"
+   }
   },
   "m42ad2938": {
    "id": "m42ad2938",
@@ -283,10 +394,16 @@
    "size": "2320987",
    "modified": "2026-12-21T02:33:52.730Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m42ad2938.jpg",
+   "sha256": "12b48b785852f8b2041ba78537210a394a7378399487e95a5ca391b6ba4cd441",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "12b48b785852f8b2041ba78537210a394a7378399487e95a5ca391b6ba4cd441"
+   }
   },
   "m8e9e4d6c": {
    "id": "m8e9e4d6c",
@@ -299,10 +416,17 @@
    "size": "17056994",
    "modified": "2026-12-21T02:33:52.695Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m8e9e4d6c.mp4",
+   "sha256": "0fcca54203d053dc621783e8afcac9ce567540bdef8859ba025c05e465138f95",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "0fcca54203d053dc621783e8afcac9ce567540bdef8859ba025c05e465138f95",
+    "transcribe": "0fcca54203d053dc621783e8afcac9ce567540bdef8859ba025c05e465138f95"
+   }
   },
   "m6fdaeb71": {
    "id": "m6fdaeb71",
@@ -315,10 +439,16 @@
    "size": "2057076",
    "modified": "2026-12-21T02:33:52.607Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m6fdaeb71.jpg",
+   "sha256": "6398ebc80eb79a54826b61cad11c4c1f88e82d353427ac430daecfd8da975cac",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "6398ebc80eb79a54826b61cad11c4c1f88e82d353427ac430daecfd8da975cac"
+   }
   },
   "m0e90a291": {
    "id": "m0e90a291",
@@ -331,10 +461,16 @@
    "size": "2046960",
    "modified": "2026-12-21T02:33:52.571Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m0e90a291.jpg",
+   "sha256": "ddc329dc58974a24a2f90d4483de962de9b87cd0a6b3d28e4d387ab673cedd7e",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "ddc329dc58974a24a2f90d4483de962de9b87cd0a6b3d28e4d387ab673cedd7e"
+   }
   },
   "m0af86dae": {
    "id": "m0af86dae",
@@ -347,10 +483,16 @@
    "size": "2352584",
    "modified": "2026-12-21T02:33:52.529Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m0af86dae.jpg",
+   "sha256": "04e45b263fd66db744fb14ef88fa79e74bc1e0e9277d72ad005289ff4efc0f9b",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "04e45b263fd66db744fb14ef88fa79e74bc1e0e9277d72ad005289ff4efc0f9b"
+   }
   },
   "m52beea33": {
    "id": "m52beea33",
@@ -363,10 +505,16 @@
    "size": "2385265",
    "modified": "2026-12-21T02:33:52.488Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m52beea33.jpg",
+   "sha256": "9ae06a0778990129b4db90ab3e893aa0768b778a6c5b0105cd8369e2d16199dc",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "9ae06a0778990129b4db90ab3e893aa0768b778a6c5b0105cd8369e2d16199dc"
+   }
   },
   "md7a3a153": {
    "id": "md7a3a153",
@@ -379,10 +527,16 @@
    "size": "2417194",
    "modified": "2026-12-21T02:33:52.430Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/md7a3a153.jpg",
+   "sha256": "b8d47102f5ce89ed7e870f768505582a64428bc9f07a72d9f8822f7035a87df7",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "b8d47102f5ce89ed7e870f768505582a64428bc9f07a72d9f8822f7035a87df7"
+   }
   },
   "m8ef71a01": {
    "id": "m8ef71a01",
@@ -395,10 +549,16 @@
    "size": "2457764",
    "modified": "2026-12-21T02:33:52.387Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m8ef71a01.jpg",
+   "sha256": "71297609ede1ff1ec7f3b417f041da5cc6e67253d5cf4d66c7d6999c8b408bf7",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "71297609ede1ff1ec7f3b417f041da5cc6e67253d5cf4d66c7d6999c8b408bf7"
+   }
   },
   "m49a20230": {
    "id": "m49a20230",
@@ -411,10 +571,16 @@
    "size": "2599536",
    "modified": "2026-12-21T02:33:52.308Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m49a20230.jpg",
+   "sha256": "c67c53b7db526793e0a606f82b8c5d41a1a43b313995800254e26310f81c1dca",
+   "downloaded": "2026-12-21T03:02:09+00:00",
+   "stages": {
+    "index": "c67c53b7db526793e0a606f82b8c5d41a1a43b313995800254e26310f81c1dca"
+   }
   },
   "me29e21f8": {
    "id": "me29e21f8",
@@ -427,10 +593,17 @@
    "size": "170428038",
    "modified": "2026-12-21T02:32:49.103Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/me29e21f8.mp4",
+   "sha256": "959a460f619f98e7af517b924c0f37da10c2c40ae66c4a430638d175d2108460",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "stages": {
+    "index": "959a460f619f98e7af517b924c0f37da10c2c40ae66c4a430638d175d2108460",
+    "transcribe": "959a460f619f98e7af517b924c0f37da10c2c40ae66c4a430638d175d2108460"
+   }
   },
   "me081b9e0": {
    "id": "me081b9e0",
@@ -443,10 +616,16 @@
    "size": "24010241",
    "modified": "2026-12-18T10:00:08.742Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/me081b9e0.mov",
+   "sha256": "c997c857ea47008b2e900e02f1a630f94ab1fdf0059a4813f523f165c99636d5",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "stages": {
+    "index": "c997c857ea47008b2e900e02f1a630f94ab1fdf0059a4813f523f165c99636d5"
+   }
   },
   "mc916e80b": {
    "id": "mc916e80b",
@@ -459,10 +638,16 @@
    "size": "10371896",
    "modified": "2026-12-18T10:00:01.694Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mc916e80b.mov",
+   "sha256": "932a57d472dbbc77a8cb6b02a96c97b047e22fb1583fbee6c16065f891bbb383",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "stages": {
+    "index": "932a57d472dbbc77a8cb6b02a96c97b047e22fb1583fbee6c16065f891bbb383"
+   }
   },
   "m53fa574e": {
    "id": "m53fa574e",
@@ -475,10 +660,16 @@
    "size": "8100990",
    "modified": "2026-12-18T09:59:57.576Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m53fa574e.mov",
+   "sha256": "0689bdb98cd00d7442f07ccf4fc631d680ad4b283811660bb1836c3152be7dd8",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "stages": {
+    "index": "0689bdb98cd00d7442f07ccf4fc631d680ad4b283811660bb1836c3152be7dd8"
+   }
   },
   "mc8bdcbbf": {
    "id": "mc8bdcbbf",
@@ -491,10 +682,16 @@
    "size": "1862102",
    "modified": "2026-12-18T09:59:52.737Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/mc8bdcbbf.jpg",
+   "sha256": "5b1d5818f6f61dc359893e83fe2d4e9699a9842144cb388ef70fafe2f0e6d31e",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/mc8bdcbbf.heic",
+   "stages": {
+    "index": "5b1d5818f6f61dc359893e83fe2d4e9699a9842144cb388ef70fafe2f0e6d31e"
+   }
   },
   "m309bb746": {
    "id": "m309bb746",
@@ -507,10 +704,16 @@
    "size": "1809807",
    "modified": "2026-12-18T09:59:48.987Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m309bb746.jpg",
+   "sha256": "71603e55cf6c2a0c5bfc8c810351caecde2f6b5fcd0c0c8f140908c2e61c2090",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/m309bb746.heic",
+   "stages": {
+    "index": "71603e55cf6c2a0c5bfc8c810351caecde2f6b5fcd0c0c8f140908c2e61c2090"
+   }
   },
   "m6e274bc2": {
    "id": "m6e274bc2",
@@ -523,10 +726,16 @@
    "size": "1738057",
    "modified": "2026-12-18T09:59:45.170Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m6e274bc2.jpg",
+   "sha256": "5743525e4686bafc5a485a8b86c1b17f0ced5049d5dda6b44a62d05f48fe76d0",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/m6e274bc2.heic",
+   "stages": {
+    "index": "5743525e4686bafc5a485a8b86c1b17f0ced5049d5dda6b44a62d05f48fe76d0"
+   }
   },
   "m4fe34806": {
    "id": "m4fe34806",
@@ -539,10 +748,16 @@
    "size": "1683953",
    "modified": "2026-12-18T09:59:41.493Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m4fe34806.jpg",
+   "sha256": "365fa6848902f5a24bea2e6caf3e25dbf4af8f0e7ec1a8d44115045a1f35d34a",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/m4fe34806.heic",
+   "stages": {
+    "index": "365fa6848902f5a24bea2e6caf3e25dbf4af8f0e7ec1a8d44115045a1f35d34a"
+   }
   },
   "md3937c76": {
    "id": "md3937c76",
@@ -555,10 +770,16 @@
    "size": "1701376",
    "modified": "2026-12-18T09:59:37.854Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/md3937c76.jpg",
+   "sha256": "6a7b776c9d93b7eff3a15b5a514d72148153b9aaaea9a6e81e8ba398d5249f79",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/md3937c76.heic",
+   "stages": {
+    "index": "6a7b776c9d93b7eff3a15b5a514d72148153b9aaaea9a6e81e8ba398d5249f79"
+   }
   },
   "m57cbeea9": {
    "id": "m57cbeea9",
@@ -571,10 +792,16 @@
    "size": "1652340",
    "modified": "2026-12-18T09:59:33.548Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m57cbeea9.jpg",
+   "sha256": "dafae2d67cb48cc4bc91a5806d0ab88bc56cd7d2c93b2094d15aa63467b6443b",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/m57cbeea9.heic",
+   "stages": {
+    "index": "dafae2d67cb48cc4bc91a5806d0ab88bc56cd7d2c93b2094d15aa63467b6443b"
+   }
   },
   "m7c5ac0c7": {
    "id": "m7c5ac0c7",
@@ -587,10 +814,16 @@
    "size": "1754519",
    "modified": "2026-12-18T09:59:29.877Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m7c5ac0c7.jpg",
+   "sha256": "e11f6997e2237fba223fba991456a461490293f94daf9fb97eb292ec43a53a7b",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/m7c5ac0c7.heic",
+   "stages": {
+    "index": "e11f6997e2237fba223fba991456a461490293f94daf9fb97eb292ec43a53a7b"
+   }
   },
   "m6097f82c": {
    "id": "m6097f82c",
@@ -603,10 +836,16 @@
    "size": "1696634",
    "modified": "2026-12-18T09:59:25.740Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m6097f82c.jpg",
+   "sha256": "b3e54af46c934a5eca2d551a2856e9ed2c9835d5bf39cc1c020b58534ae33052",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/m6097f82c.heic",
+   "stages": {
+    "index": "b3e54af46c934a5eca2d551a2856e9ed2c9835d5bf39cc1c020b58534ae33052"
+   }
   },
   "ma6d4ab30": {
    "id": "ma6d4ab30",
@@ -619,10 +858,16 @@
    "size": "1761056",
    "modified": "2026-12-18T09:59:22.041Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/ma6d4ab30.jpg",
+   "sha256": "f02c9f775a5b9d74f9a0ef457eaffeded9cc57ed4670a83cbac0fcc0282561d2",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/ma6d4ab30.heic",
+   "stages": {
+    "index": "f02c9f775a5b9d74f9a0ef457eaffeded9cc57ed4670a83cbac0fcc0282561d2"
+   }
   },
   "maaf7aa47": {
    "id": "maaf7aa47",
@@ -635,10 +880,16 @@
    "size": "1706506",
    "modified": "2026-12-18T09:59:18.448Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/maaf7aa47.jpg",
+   "sha256": "5e786d28280a72d51b9a50757f8aafd921c158f24ed782e9a61e1f02975b1b5b",
+   "downloaded": "2026-12-21T03:02:15+00:00",
+   "original_local": "cache/media/maaf7aa47.heic",
+   "stages": {
+    "index": "5e786d28280a72d51b9a50757f8aafd921c158f24ed782e9a61e1f02975b1b5b"
+   }
   },
   "m59df0046": {
    "id": "m59df0046",
@@ -651,10 +902,16 @@
    "size": "1521385",
    "modified": "2026-12-18T09:59:13.463Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m59df0046.jpg",
+   "sha256": "617366195c0a93a9f8fda391c10f80afc9785e458884e052c87539add83fb393",
+   "downloaded": "2026-12-21T03:02:16+00:00",
+   "original_local": "cache/media/m59df0046.heic",
+   "stages": {
+    "index": "617366195c0a93a9f8fda391c10f80afc9785e458884e052c87539add83fb393"
+   }
   },
   "m01e739a2": {
    "id": "m01e739a2",
@@ -667,10 +924,16 @@
    "size": "1821215",
    "modified": "2026-12-18T09:59:09.290Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m01e739a2.jpg",
+   "sha256": "0fbb503031936cee8550678168f2df43449bdeccd838000bce809f62f2248d1d",
+   "downloaded": "2026-12-21T03:02:17+00:00",
+   "original_local": "cache/media/m01e739a2.heic",
+   "stages": {
+    "index": "0fbb503031936cee8550678168f2df43449bdeccd838000bce809f62f2248d1d"
+   }
   },
   "m74b4269c": {
    "id": "m74b4269c",
@@ -683,10 +946,16 @@
    "size": "1608859",
    "modified": "2026-12-18T09:59:05.437Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m74b4269c.jpg",
+   "sha256": "f060a8b7f9d347f11bb5ab775ae1ecf6424dfa7de12eb43ed751b41b98a6f535",
+   "downloaded": "2026-12-21T03:02:17+00:00",
+   "original_local": "cache/media/m74b4269c.heic",
+   "stages": {
+    "index": "f060a8b7f9d347f11bb5ab775ae1ecf6424dfa7de12eb43ed751b41b98a6f535"
+   }
   },
   "m7c20f5a0": {
    "id": "m7c20f5a0",
@@ -699,10 +968,16 @@
    "size": "1627909",
    "modified": "2026-12-18T09:59:00.700Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m7c20f5a0.jpg",
+   "sha256": "f116fbd25db73ea431f7b68abe845cb85b7d7b481ceb751b2aa29881bb950066",
+   "downloaded": "2026-12-21T03:02:17+00:00",
+   "original_local": "cache/media/m7c20f5a0.heic",
+   "stages": {
+    "index": "f116fbd25db73ea431f7b68abe845cb85b7d7b481ceb751b2aa29881bb950066"
+   }
   },
   "m56ec1780": {
    "id": "m56ec1780",
@@ -715,10 +990,16 @@
    "size": "1458705",
    "modified": "2026-12-18T09:58:56.774Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m56ec1780.jpg",
+   "sha256": "59fba63e85a05a22570cf68365f12a1de61c1e74ca5f9c546eda94b0b422dc78",
+   "downloaded": "2026-12-21T03:02:17+00:00",
+   "original_local": "cache/media/m56ec1780.heic",
+   "stages": {
+    "index": "59fba63e85a05a22570cf68365f12a1de61c1e74ca5f9c546eda94b0b422dc78"
+   }
   },
   "ma422f96c": {
    "id": "ma422f96c",
@@ -731,10 +1012,16 @@
    "size": "1283356",
    "modified": "2026-12-18T09:58:52.514Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/ma422f96c.jpg",
+   "sha256": "f889ecd42c6a62c7bb564381c44b1e7278cd3bc48426de09f5191f6c5d1abff5",
+   "downloaded": "2026-12-21T03:02:18+00:00",
+   "original_local": "cache/media/ma422f96c.heic",
+   "stages": {
+    "index": "f889ecd42c6a62c7bb564381c44b1e7278cd3bc48426de09f5191f6c5d1abff5"
+   }
   },
   "m61d346fe": {
    "id": "m61d346fe",
@@ -747,10 +1034,16 @@
    "size": "1264612",
    "modified": "2026-12-18T09:58:48.458Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m61d346fe.jpg",
+   "sha256": "67ecbf14715183a1d1eee70e992e7dd88c679606abbc5af17495d2a0e020412e",
+   "downloaded": "2026-12-21T03:02:18+00:00",
+   "original_local": "cache/media/m61d346fe.heic",
+   "stages": {
+    "index": "67ecbf14715183a1d1eee70e992e7dd88c679606abbc5af17495d2a0e020412e"
+   }
   },
   "m7df24364": {
    "id": "m7df24364",
@@ -763,10 +1056,16 @@
    "size": "1059896",
    "modified": "2026-12-18T09:58:44.971Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m7df24364.jpg",
+   "sha256": "57ed2712b7e56e8e5e73d482bb8cf7f61f8bbd7c833828b57150d79365283fe9",
+   "downloaded": "2026-12-21T03:02:18+00:00",
+   "original_local": "cache/media/m7df24364.heic",
+   "stages": {
+    "index": "57ed2712b7e56e8e5e73d482bb8cf7f61f8bbd7c833828b57150d79365283fe9"
+   }
   },
   "m80b40f43": {
    "id": "m80b40f43",
@@ -779,10 +1078,16 @@
    "size": "1013982",
    "modified": "2026-12-18T09:58:39.274Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m80b40f43.jpg",
+   "sha256": "b0760b8c9e558337a05012ed9f5f70de36a12ab8912d5ae27b205660e5b0d6ee",
+   "downloaded": "2026-12-21T03:02:18+00:00",
+   "original_local": "cache/media/m80b40f43.heic",
+   "stages": {
+    "index": "b0760b8c9e558337a05012ed9f5f70de36a12ab8912d5ae27b205660e5b0d6ee"
+   }
   },
   "m7dd24304": {
    "id": "m7dd24304",
@@ -795,10 +1100,16 @@
    "size": "914253",
    "modified": "2026-12-18T09:58:35.670Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "local": "cache/media/m7dd24304.jpg",
+   "sha256": "3ef8cd7f1299ef7a32fe00ef3738aac0efd73111dd968c161429e8c307f54307",
+   "downloaded": "2026-12-21T03:02:19+00:00",
+   "original_local": "cache/media/m7dd24304.heic",
+   "stages": {
+    "index": "3ef8cd7f1299ef7a32fe00ef3738aac0efd73111dd968c161429e8c307f54307"
+   }
   },
   "mab1f5cbd": {
    "id": "mab1f5cbd",
@@ -811,10 +1122,16 @@
    "size": "903187",
    "modified": "2026-12-18T06:56:04.988Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mab1f5cbd.mov",
+   "sha256": "d20f1df548f2dfeda92720eaf98100a5e2864943168a420970eb311110633cbc",
+   "downloaded": "2026-12-21T03:02:19+00:00",
+   "stages": {
+    "index": "d20f1df548f2dfeda92720eaf98100a5e2864943168a420970eb311110633cbc"
+   }
   },
   "mf039be4a": {
    "id": "mf039be4a",
@@ -827,10 +1144,16 @@
    "size": "1159749",
    "modified": "2026-12-18T06:56:02.498Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mf039be4a.mov",
+   "sha256": "f132adeb5214f66e02a1fd29d428a7639d11d65a2dc9ddd286e0fb940c89149d",
+   "downloaded": "2026-12-21T03:02:19+00:00",
+   "stages": {
+    "index": "f132adeb5214f66e02a1fd29d428a7639d11d65a2dc9ddd286e0fb940c89149d"
+   }
   },
   "maf2c21b5": {
    "id": "maf2c21b5",
@@ -843,10 +1166,16 @@
    "size": "3940553",
    "modified": "2026-12-18T06:56:00.542Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/maf2c21b5.mov",
+   "sha256": "7902d04e0a63a684cb0c6fb85970415c0b00060a6ab969c932d17f976d484ab3",
+   "downloaded": "2026-12-21T03:02:19+00:00",
+   "stages": {
+    "index": "7902d04e0a63a684cb0c6fb85970415c0b00060a6ab969c932d17f976d484ab3"
+   }
   },
   "m8f75dbc2": {
    "id": "m8f75dbc2",
@@ -859,10 +1188,16 @@
    "size": "1187617",
    "modified": "2026-12-18T06:55:56.710Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m8f75dbc2.mov",
+   "sha256": "ccac1543128374aff362967ccf04b2e0f68e662072ba6b30b1bc57b7f64784f3",
+   "downloaded": "2026-12-21T03:02:19+00:00",
+   "stages": {
+    "index": "ccac1543128374aff362967ccf04b2e0f68e662072ba6b30b1bc57b7f64784f3"
+   }
   },
   "m3543f5bd": {
    "id": "m3543f5bd",
@@ -875,10 +1210,16 @@
    "size": "2751326",
    "modified": "2026-12-18T06:55:54.517Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m3543f5bd.mov",
+   "sha256": "1f4ea0c72e893f1436011ad0097eb017b41a0fdf106fbfb09ccdae97efd790e7",
+   "downloaded": "2026-12-21T03:02:19+00:00",
+   "stages": {
+    "index": "1f4ea0c72e893f1436011ad0097eb017b41a0fdf106fbfb09ccdae97efd790e7"
+   }
   },
   "me98f408b": {
    "id": "me98f408b",
@@ -891,10 +1232,16 @@
    "size": "2709670",
    "modified": "2026-12-18T06:55:51.284Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/me98f408b.mov",
+   "sha256": "9e429d8c9ebd9fac71df3707bd1ae2dc2224ea6b3d6b7d9bcdb6fea638ed72a1",
+   "downloaded": "2026-12-21T03:02:20+00:00",
+   "stages": {
+    "index": "9e429d8c9ebd9fac71df3707bd1ae2dc2224ea6b3d6b7d9bcdb6fea638ed72a1"
+   }
   },
   "m8855b125": {
    "id": "m8855b125",
@@ -907,10 +1254,16 @@
    "size": "1031644",
    "modified": "2026-12-18T06:55:47.595Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m8855b125.mov",
+   "sha256": "36e57cba2587cb634bf8616b6a7b06f2d86b9e2319aeb5788fd9bea5e8d473c0",
+   "downloaded": "2026-12-21T03:02:20+00:00",
+   "stages": {
+    "index": "36e57cba2587cb634bf8616b6a7b06f2d86b9e2319aeb5788fd9bea5e8d473c0"
+   }
   },
   "m541b6fe4": {
    "id": "m541b6fe4",
@@ -923,10 +1276,16 @@
    "size": "2767301",
    "modified": "2026-12-18T06:55:45.440Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m541b6fe4.mov",
+   "sha256": "ee0e47181c5fb3f5b2b58927179babb4d3ebe51b03bc6cfaf70210250279712d",
+   "downloaded": "2026-12-21T03:02:20+00:00",
+   "stages": {
+    "index": "ee0e47181c5fb3f5b2b58927179babb4d3ebe51b03bc6cfaf70210250279712d"
+   }
   },
   "m5638b993": {
    "id": "m5638b993",
@@ -939,10 +1298,16 @@
    "size": "2433537",
    "modified": "2026-12-18T06:55:42.732Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m5638b993.mov",
+   "sha256": "999bdcb66e3f4a2cc6487fef3b84ec8c0e9b366c32e0a36aba5313f14c03b9fc",
+   "downloaded": "2026-12-21T03:02:20+00:00",
+   "stages": {
+    "index": "999bdcb66e3f4a2cc6487fef3b84ec8c0e9b366c32e0a36aba5313f14c03b9fc"
+   }
   },
   "m457dd66a": {
    "id": "m457dd66a",
@@ -955,10 +1320,16 @@
    "size": "6196858",
    "modified": "2026-12-18T06:55:39.357Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m457dd66a.mp4",
+   "sha256": "a1625081bafebd54ee5e125c4972ac751e087bbd46c0d822618b8b16742c5043",
+   "downloaded": "2026-12-21T03:02:20+00:00",
+   "stages": {
+    "index": "a1625081bafebd54ee5e125c4972ac751e087bbd46c0d822618b8b16742c5043"
+   }
   },
   "m0d263a31": {
    "id": "m0d263a31",
@@ -971,10 +1342,16 @@
    "size": "1020971",
    "modified": "2026-12-18T06:55:33.685Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m0d263a31.mov",
+   "sha256": "514954c945ebe6a4476701f9db61087b98321afa7aefef7ef2c2b8d8fd90df51",
+   "downloaded": "2026-12-21T03:02:20+00:00",
+   "stages": {
+    "index": "514954c945ebe6a4476701f9db61087b98321afa7aefef7ef2c2b8d8fd90df51"
+   }
   },
   "md034bbac": {
    "id": "md034bbac",
@@ -987,10 +1364,16 @@
    "size": "1227298",
    "modified": "2026-12-18T06:55:30.810Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/md034bbac.mov",
+   "sha256": "bb0f326093b4b359344ccdf9f5a4e3733f34d77503d3ab6c3fe01476b7df26cd",
+   "downloaded": "2026-12-21T03:02:21+00:00",
+   "stages": {
+    "index": "bb0f326093b4b359344ccdf9f5a4e3733f34d77503d3ab6c3fe01476b7df26cd"
+   }
   },
   "m9ff88c43": {
    "id": "m9ff88c43",
@@ -1003,10 +1386,16 @@
    "size": "2265359",
    "modified": "2026-12-18T06:55:27.306Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m9ff88c43.jpg",
+   "sha256": "666eeb37f65f27e9aaec66c19a7cb00ac1314d31ad4bd1930a15590e12bfbb94",
+   "downloaded": "2026-12-21T03:02:21+00:00",
+   "stages": {
+    "index": "666eeb37f65f27e9aaec66c19a7cb00ac1314d31ad4bd1930a15590e12bfbb94"
+   }
   },
   "md149645b": {
    "id": "md149645b",
@@ -1019,10 +1408,16 @@
    "size": "2241393",
    "modified": "2026-12-18T06:55:24.566Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/md149645b.mov",
+   "sha256": "bbe0621a5c77340acce6d76887f942560b9ac8a1c2c0ee2be750d65bb706afa4",
+   "downloaded": "2026-12-21T03:02:21+00:00",
+   "stages": {
+    "index": "bbe0621a5c77340acce6d76887f942560b9ac8a1c2c0ee2be750d65bb706afa4"
+   }
   },
   "md052ee5b": {
    "id": "md052ee5b",
@@ -1035,10 +1430,16 @@
    "size": "1742181",
    "modified": "2026-12-18T06:55:21.882Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/md052ee5b.mov",
+   "sha256": "fb9897a584b40b1cd70d3ab796184575a331b306422583990f32d00a0003ec8b",
+   "downloaded": "2026-12-21T03:02:21+00:00",
+   "stages": {
+    "index": "fb9897a584b40b1cd70d3ab796184575a331b306422583990f32d00a0003ec8b"
+   }
   },
   "m4cf1c087": {
    "id": "m4cf1c087",
@@ -1051,10 +1452,16 @@
    "size": "1771727",
    "modified": "2026-12-18T06:55:19.455Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m4cf1c087.mov",
+   "sha256": "c01c7e638cef7d3849f7898020bba963e308e73c10f5da226a3f722d6ca47fc2",
+   "downloaded": "2026-12-21T03:02:21+00:00",
+   "stages": {
+    "index": "c01c7e638cef7d3849f7898020bba963e308e73c10f5da226a3f722d6ca47fc2"
+   }
   },
   "m331556cc": {
    "id": "m331556cc",
@@ -1067,10 +1474,16 @@
    "size": "1131993",
    "modified": "2026-12-18T06:55:15.845Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m331556cc.jpg",
+   "sha256": "91b90d5eb3668117dc1e24f086689f8f4e1a0904171539a7cd231a274a48f2f3",
+   "downloaded": "2026-12-21T03:02:21+00:00",
+   "stages": {
+    "index": "91b90d5eb3668117dc1e24f086689f8f4e1a0904171539a7cd231a274a48f2f3"
+   }
   },
   "m5ee25616": {
    "id": "m5ee25616",
@@ -1083,10 +1496,16 @@
    "size": "1292706",
    "modified": "2026-12-18T06:55:13.544Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m5ee25616.mov",
+   "sha256": "cb427dfe1e05397d156574c3ee297901a4adc7f7443dafb4505d0a1b39fb2387",
+   "downloaded": "2026-12-21T03:02:22+00:00",
+   "stages": {
+    "index": "cb427dfe1e05397d156574c3ee297901a4adc7f7443dafb4505d0a1b39fb2387"
+   }
   },
   "med8b16f3": {
    "id": "med8b16f3",
@@ -1099,10 +1518,16 @@
    "size": "2505381",
    "modified": "2026-12-18T06:55:10.942Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/med8b16f3.mov",
+   "sha256": "a2dc24faf4a589215ca1e37b28e35eee9f6642e22eb5234dcaad64e72b2e7036",
+   "downloaded": "2026-12-21T03:02:22+00:00",
+   "stages": {
+    "index": "a2dc24faf4a589215ca1e37b28e35eee9f6642e22eb5234dcaad64e72b2e7036"
+   }
   },
   "m0b7169ab": {
    "id": "m0b7169ab",
@@ -1115,10 +1540,16 @@
    "size": "2987397",
    "modified": "2026-12-18T06:55:08.255Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m0b7169ab.mov",
+   "sha256": "0b34108b98c8da2700ccd7d39b510b52cd9065ff9ba0a2654930297ad4aaa1d8",
+   "downloaded": "2026-12-21T03:02:22+00:00",
+   "stages": {
+    "index": "0b34108b98c8da2700ccd7d39b510b52cd9065ff9ba0a2654930297ad4aaa1d8"
+   }
   },
   "m4868d625": {
    "id": "m4868d625",
@@ -1131,10 +1562,16 @@
    "size": "370155",
    "modified": "2026-12-18T06:54:27.973Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m4868d625.mov",
+   "sha256": "1436273c0e7824996bc5b9a0d8904a7b35e8adb42f9d9901537b31050dd09efa",
+   "downloaded": "2026-12-21T03:02:22+00:00",
+   "stages": {
+    "index": "1436273c0e7824996bc5b9a0d8904a7b35e8adb42f9d9901537b31050dd09efa"
+   }
   },
   "mc3fb7525": {
    "id": "mc3fb7525",
@@ -1147,10 +1584,16 @@
    "size": "819070",
    "modified": "2026-12-18T06:54:26.189Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mc3fb7525.mov",
+   "sha256": "af41526442a0dfcb17a2060ff2627fc6bfbc09fb85837785ec741d587401225a",
+   "downloaded": "2026-12-21T03:02:22+00:00",
+   "stages": {
+    "index": "af41526442a0dfcb17a2060ff2627fc6bfbc09fb85837785ec741d587401225a"
+   }
   },
   "m4d67c68e": {
    "id": "m4d67c68e",
@@ -1163,10 +1606,16 @@
    "size": "2481686",
    "modified": "2026-12-18T06:54:23.752Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m4d67c68e.mov",
+   "sha256": "b00c8b4f326e3d7b019d5fdd3be04bbc73d6312ab14221f646a6f62f58c3bebe",
+   "downloaded": "2026-12-21T03:02:23+00:00",
+   "stages": {
+    "index": "b00c8b4f326e3d7b019d5fdd3be04bbc73d6312ab14221f646a6f62f58c3bebe"
+   }
   },
   "m36c5d79d": {
    "id": "m36c5d79d",
@@ -1179,10 +1628,16 @@
    "size": "2824203",
    "modified": "2026-12-18T06:54:20.277Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m36c5d79d.mov",
+   "sha256": "ded53b78924c7137e6e46a02d1260b2fab3dd14033bfd72fbe0d7c58f7924c3a",
+   "downloaded": "2026-12-21T03:02:23+00:00",
+   "stages": {
+    "index": "ded53b78924c7137e6e46a02d1260b2fab3dd14033bfd72fbe0d7c58f7924c3a"
+   }
   },
   "mf2bc0d1d": {
    "id": "mf2bc0d1d",
@@ -1195,10 +1650,16 @@
    "size": "679358",
    "modified": "2026-12-18T06:54:17.697Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mf2bc0d1d.mov",
+   "sha256": "291ab6c9412b5cfbce60e55d417830747a094f48be4f01ebde1872e4ac19d2db",
+   "downloaded": "2026-12-21T03:02:23+00:00",
+   "stages": {
+    "index": "291ab6c9412b5cfbce60e55d417830747a094f48be4f01ebde1872e4ac19d2db"
+   }
   },
   "m60ca4c49": {
    "id": "m60ca4c49",
@@ -1211,10 +1672,16 @@
    "size": "1768106",
    "modified": "2026-12-18T06:54:15.472Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m60ca4c49.mov",
+   "sha256": "8a8b2ecf6fbca53cadf625a74e26c53d38071dd3ca751d4fc7872c237607a9b0",
+   "downloaded": "2026-12-21T03:02:23+00:00",
+   "stages": {
+    "index": "8a8b2ecf6fbca53cadf625a74e26c53d38071dd3ca751d4fc7872c237607a9b0"
+   }
   },
   "m305d5079": {
    "id": "m305d5079",
@@ -1227,10 +1694,16 @@
    "size": "1263153",
    "modified": "2026-12-18T06:54:12.432Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m305d5079.mov",
+   "sha256": "d784e6d2e43a73bb41156715d3b734b166733f9963b10c85bc673042fef8bd88",
+   "downloaded": "2026-12-21T03:02:23+00:00",
+   "stages": {
+    "index": "d784e6d2e43a73bb41156715d3b734b166733f9963b10c85bc673042fef8bd88"
+   }
   },
   "m73651b9d": {
    "id": "m73651b9d",
@@ -1243,10 +1716,16 @@
    "size": "685279",
    "modified": "2026-12-18T06:54:09.543Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m73651b9d.mov",
+   "sha256": "e0a4f6e10cb44ef720a64b0d77e51502cbcb608e64978b7a8e78d74369ad8406",
+   "downloaded": "2026-12-21T03:02:23+00:00",
+   "stages": {
+    "index": "e0a4f6e10cb44ef720a64b0d77e51502cbcb608e64978b7a8e78d74369ad8406"
+   }
   },
   "m94dc6b62": {
    "id": "m94dc6b62",
@@ -1259,10 +1738,16 @@
    "size": "1058535",
    "modified": "2026-12-18T06:54:07.256Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m94dc6b62.mov",
+   "sha256": "606b26db5297da8579880550706dbc9bfab47199848088b8d7abc9f08f291ae9",
+   "downloaded": "2026-12-21T03:02:24+00:00",
+   "stages": {
+    "index": "606b26db5297da8579880550706dbc9bfab47199848088b8d7abc9f08f291ae9"
+   }
   },
   "mdb611f7b": {
    "id": "mdb611f7b",
@@ -1275,10 +1760,16 @@
    "size": "804894",
    "modified": "2026-12-18T06:54:05.070Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mdb611f7b.mov",
+   "sha256": "e444cb750ccd50ce791c97123b45499582631160218f29a788d14e2922cc0931",
+   "downloaded": "2026-12-21T03:02:24+00:00",
+   "stages": {
+    "index": "e444cb750ccd50ce791c97123b45499582631160218f29a788d14e2922cc0931"
+   }
   },
   "meb8ff29e": {
    "id": "meb8ff29e",
@@ -1291,10 +1782,16 @@
    "size": "377780",
    "modified": "2026-12-18T06:54:02.936Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/meb8ff29e.mov",
+   "sha256": "0d28e793616b7ca3d835614e7b56bcb71865ab3c6628ddb68174fad3c2f30bec",
+   "downloaded": "2026-12-21T03:02:24+00:00",
+   "stages": {
+    "index": "0d28e793616b7ca3d835614e7b56bcb71865ab3c6628ddb68174fad3c2f30bec"
+   }
   },
   "ma0e660a0": {
    "id": "ma0e660a0",
@@ -1307,10 +1804,16 @@
    "size": "2460595",
    "modified": "2026-12-18T06:54:01.399Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/ma0e660a0.mov",
+   "sha256": "9400b122d580508ca228a759bbd641d8b9e9b324b09d43bec3bb400c4f9cf0de",
+   "downloaded": "2026-12-21T03:02:24+00:00",
+   "stages": {
+    "index": "9400b122d580508ca228a759bbd641d8b9e9b324b09d43bec3bb400c4f9cf0de"
+   }
   },
   "m97fccb26": {
    "id": "m97fccb26",
@@ -1323,10 +1826,16 @@
    "size": "2159247",
    "modified": "2026-12-18T06:53:58.684Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m97fccb26.mov",
+   "sha256": "e38f38774bacaae8266a404e4408b5a081fb5afede4b77789a234f1aff9b4086",
+   "downloaded": "2026-12-21T03:02:24+00:00",
+   "stages": {
+    "index": "e38f38774bacaae8266a404e4408b5a081fb5afede4b77789a234f1aff9b4086"
+   }
   },
   "md6b2d60d": {
    "id": "md6b2d60d",
@@ -1339,10 +1848,16 @@
    "size": "3555588",
    "modified": "2026-12-18T06:53:55.642Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/md6b2d60d.mov",
+   "sha256": "80803336e9f5a84fd2c7a879b5db5e5743ca6f86f7e0bc6e02133b969c7fa828",
+   "downloaded": "2026-12-21T03:02:25+00:00",
+   "stages": {
+    "index": "80803336e9f5a84fd2c7a879b5db5e5743ca6f86f7e0bc6e02133b969c7fa828"
+   }
   },
   "mf4924df0": {
    "id": "mf4924df0",
@@ -1355,10 +1870,16 @@
    "size": "2506623",
    "modified": "2026-12-18T06:53:51.468Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mf4924df0.jpg",
+   "sha256": "9644a9d702cbe08c9063b9530239ef2f75a87384424b930f70db50e245e5108c",
+   "downloaded": "2026-12-21T03:02:25+00:00",
+   "stages": {
+    "index": "9644a9d702cbe08c9063b9530239ef2f75a87384424b930f70db50e245e5108c"
+   }
   },
   "mf2a758c4": {
    "id": "mf2a758c4",
@@ -1371,10 +1892,16 @@
    "size": "2057147",
    "modified": "2026-12-18T06:53:47.885Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mf2a758c4.mov",
+   "sha256": "add5248d418a60ef469518b3ad7dd5da766aff2374a81ab5fdbab483d2ccd09b",
+   "downloaded": "2026-12-21T03:02:25+00:00",
+   "stages": {
+    "index": "add5248d418a60ef469518b3ad7dd5da766aff2374a81ab5fdbab483d2ccd09b"
+   }
   },
   "me9971003": {
    "id": "me9971003",
@@ -1387,10 +1914,16 @@
    "size": "2110096",
    "modified": "2026-12-18T06:53:44.942Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/me9971003.mov",
+   "sha256": "1c06cda75e685a29556dc8bb555bfd8e9a0f715154e7132b7fe2b8d51baa45dd",
+   "downloaded": "2026-12-21T03:02:25+00:00",
+   "stages": {
+    "index": "1c06cda75e685a29556dc8bb555bfd8e9a0f715154e7132b7fe2b8d51baa45dd"
+   }
   },
   "m6e830782": {
    "id": "m6e830782",
@@ -1403,10 +1936,16 @@
    "size": "202702",
    "modified": "2026-12-18T06:53:07.312Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m6e830782.mov",
+   "sha256": "e003d101d62cd0e8984f86403f6e89f37130a3b65758182d7232e888e4b9a80e",
+   "downloaded": "2026-12-21T03:02:25+00:00",
+   "stages": {
+    "index": "e003d101d62cd0e8984f86403f6e89f37130a3b65758182d7232e888e4b9a80e"
+   }
   },
   "mdbe0fddc": {
    "id": "mdbe0fddc",
@@ -1419,10 +1958,16 @@
    "size": "513578",
    "modified": "2026-12-18T06:53:05.518Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mdbe0fddc.mov",
+   "sha256": "df342e18ae05da3dbf2137809070d692ca86a02983d08eb6253c9ca6b914fb4b",
+   "downloaded": "2026-12-21T03:02:25+00:00",
+   "stages": {
+    "index": "df342e18ae05da3dbf2137809070d692ca86a02983d08eb6253c9ca6b914fb4b"
+   }
   },
   "mf8d10c10": {
    "id": "mf8d10c10",
@@ -1435,10 +1980,16 @@
    "size": "4044220",
    "modified": "2026-12-18T06:53:03.527Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mf8d10c10.mov",
+   "sha256": "0b763de88fed4d9566c7251994afb477f26ca66dc47596a04fa405bf39b4a250",
+   "downloaded": "2026-12-21T03:02:26+00:00",
+   "stages": {
+    "index": "0b763de88fed4d9566c7251994afb477f26ca66dc47596a04fa405bf39b4a250"
+   }
   },
   "mccbfa146": {
    "id": "mccbfa146",
@@ -1451,10 +2002,16 @@
    "size": "4731317",
    "modified": "2026-12-18T06:53:00.023Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mccbfa146.mov",
+   "sha256": "e87ff104f455a7a7d6cdc2e3825125b0977c765a0d7f54154bcea0e0713e6a12",
+   "downloaded": "2026-12-21T03:02:26+00:00",
+   "stages": {
+    "index": "e87ff104f455a7a7d6cdc2e3825125b0977c765a0d7f54154bcea0e0713e6a12"
+   }
   },
   "ma5626cb6": {
    "id": "ma5626cb6",
@@ -1467,10 +2024,16 @@
    "size": "3204671",
    "modified": "2026-12-18T06:52:56.604Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/ma5626cb6.mov",
+   "sha256": "90ebcbf602c8cba992204c9b6e3c3bb667c2a43621c051de9bedb3556017dbc9",
+   "downloaded": "2026-12-21T03:02:26+00:00",
+   "stages": {
+    "index": "90ebcbf602c8cba992204c9b6e3c3bb667c2a43621c051de9bedb3556017dbc9"
+   }
   },
   "mbd259c4b": {
    "id": "mbd259c4b",
@@ -1483,10 +2046,16 @@
    "size": "919658",
    "modified": "2026-12-18T06:52:53.359Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mbd259c4b.mov",
+   "sha256": "cbdfcc6fb1abea89fe170fbcb4712c54c5c0523bf9f1882d0bc96a42577ed66b",
+   "downloaded": "2026-12-21T03:02:26+00:00",
+   "stages": {
+    "index": "cbdfcc6fb1abea89fe170fbcb4712c54c5c0523bf9f1882d0bc96a42577ed66b"
+   }
   },
   "mc022ec1b": {
    "id": "mc022ec1b",
@@ -1499,10 +2068,16 @@
    "size": "3106720",
    "modified": "2026-12-18T06:52:51.183Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mc022ec1b.mov",
+   "sha256": "27004993e608e8f59e98e9132aa1f007ad7dba20d27db458a376543911870826",
+   "downloaded": "2026-12-21T03:02:27+00:00",
+   "stages": {
+    "index": "27004993e608e8f59e98e9132aa1f007ad7dba20d27db458a376543911870826"
+   }
   },
   "m935c6e2f": {
    "id": "m935c6e2f",
@@ -1515,10 +2090,16 @@
    "size": "2587633",
    "modified": "2026-12-18T06:52:48.328Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m935c6e2f.mov",
+   "sha256": "3be4ad98c3aaf0aa9c29ded54abdc7e3ebc4988ad5654b6ac2e012ea29aa8e35",
+   "downloaded": "2026-12-21T03:02:27+00:00",
+   "stages": {
+    "index": "3be4ad98c3aaf0aa9c29ded54abdc7e3ebc4988ad5654b6ac2e012ea29aa8e35"
+   }
   },
   "mb04d7eb4": {
    "id": "mb04d7eb4",
@@ -1531,10 +2112,16 @@
    "size": "737999",
    "modified": "2026-12-18T06:52:45.666Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mb04d7eb4.mov",
+   "sha256": "6743cbc52daad734c8bc5d2162a91f8d0fb3ae2493d475cb2ad1e5af242afaf0",
+   "downloaded": "2026-12-21T03:02:27+00:00",
+   "stages": {
+    "index": "6743cbc52daad734c8bc5d2162a91f8d0fb3ae2493d475cb2ad1e5af242afaf0"
+   }
   },
   "m85aded60": {
    "id": "m85aded60",
@@ -1547,10 +2134,16 @@
    "size": "1591224",
    "modified": "2026-12-18T06:52:43.978Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m85aded60.mov",
+   "sha256": "5423f3cca95492be17b7746b37c1508f30a045b57e1d7b2d6de69a59c64f7ac3",
+   "downloaded": "2026-12-21T03:02:27+00:00",
+   "stages": {
+    "index": "5423f3cca95492be17b7746b37c1508f30a045b57e1d7b2d6de69a59c64f7ac3"
+   }
   },
   "m078add7a": {
    "id": "m078add7a",
@@ -1563,10 +2156,16 @@
    "size": "720614",
    "modified": "2026-12-18T06:52:41.654Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m078add7a.mov",
+   "sha256": "16a45d372b0ca0ec702b4353891ec822f68646faa16447e744f77ef7d4dee6fe",
+   "downloaded": "2026-12-21T03:02:27+00:00",
+   "stages": {
+    "index": "16a45d372b0ca0ec702b4353891ec822f68646faa16447e744f77ef7d4dee6fe"
+   }
   },
   "ma066a88a": {
    "id": "ma066a88a",
@@ -1579,10 +2178,16 @@
    "size": "2328154",
    "modified": "2026-12-18T06:52:39.202Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/ma066a88a.jpg",
+   "sha256": "7e15ee63a78f2e1e38de94d44d1a4ea16e4ac1fc9a5dd6404c628ad28fa601b4",
+   "downloaded": "2026-12-21T03:02:27+00:00",
+   "stages": {
+    "index": "7e15ee63a78f2e1e38de94d44d1a4ea16e4ac1fc9a5dd6404c628ad28fa601b4"
+   }
   },
   "m1f8687a7": {
    "id": "m1f8687a7",
@@ -1595,10 +2200,16 @@
    "size": "3238071",
    "modified": "2026-12-18T06:52:36.608Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m1f8687a7.mov",
+   "sha256": "e2d95b5e84f7b34274839a73448c530c174b18e391d4d686b220c4c62eff752b",
+   "downloaded": "2026-12-21T03:02:28+00:00",
+   "stages": {
+    "index": "e2d95b5e84f7b34274839a73448c530c174b18e391d4d686b220c4c62eff752b"
+   }
   },
   "maedd9001": {
    "id": "maedd9001",
@@ -1611,10 +2222,16 @@
    "size": "2513462",
    "modified": "2026-12-18T06:52:33.807Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/maedd9001.mov",
+   "sha256": "658ee7a250c67b000da1af13549f0fe083ae9df3f4d782aa79f9a5cb8be2e363",
+   "downloaded": "2026-12-21T03:02:28+00:00",
+   "stages": {
+    "index": "658ee7a250c67b000da1af13549f0fe083ae9df3f4d782aa79f9a5cb8be2e363"
+   }
   },
   "ma4565b28": {
    "id": "ma4565b28",
@@ -1627,10 +2244,16 @@
    "size": "2191732",
    "modified": "2026-12-18T06:52:30.494Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/ma4565b28.jpg",
+   "sha256": "2613114ae53a23b851b6549bc06509d2a2533db1f186a9d2c8696c25bfe36f40",
+   "downloaded": "2026-12-21T03:02:28+00:00",
+   "stages": {
+    "index": "2613114ae53a23b851b6549bc06509d2a2533db1f186a9d2c8696c25bfe36f40"
+   }
   },
   "m6df37cc8": {
    "id": "m6df37cc8",
@@ -1643,10 +2266,16 @@
    "size": "2910531",
    "modified": "2026-12-18T06:52:27.913Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m6df37cc8.mov",
+   "sha256": "20b3736d636d4e198cb38ce36d17692abc5bb114fc627591b381b847f8a5f2cf",
+   "downloaded": "2026-12-21T03:02:28+00:00",
+   "stages": {
+    "index": "20b3736d636d4e198cb38ce36d17692abc5bb114fc627591b381b847f8a5f2cf"
+   }
   },
   "mb9d1912b": {
    "id": "mb9d1912b",
@@ -1659,10 +2288,16 @@
    "size": "2338949",
    "modified": "2026-12-18T06:52:25.010Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mb9d1912b.mov",
+   "sha256": "290429e8b1660a692f5409d079ae21c9a04e1a41c8ec3138b88269f0c4822b0d",
+   "downloaded": "2026-12-21T03:02:28+00:00",
+   "stages": {
+    "index": "290429e8b1660a692f5409d079ae21c9a04e1a41c8ec3138b88269f0c4822b0d"
+   }
   },
   "maa1affd1": {
    "id": "maa1affd1",
@@ -1675,10 +2310,16 @@
    "size": "3031850",
    "modified": "2026-12-18T06:52:22.287Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/maa1affd1.mov",
+   "sha256": "cfe781c0008a6b578ca538a4ee0d2fd4459cc80d58c32878aaf0391315e05822",
+   "downloaded": "2026-12-21T03:02:29+00:00",
+   "stages": {
+    "index": "cfe781c0008a6b578ca538a4ee0d2fd4459cc80d58c32878aaf0391315e05822"
+   }
   },
   "mbba21ce3": {
    "id": "mbba21ce3",
@@ -1691,10 +2332,16 @@
    "size": "2307247",
    "modified": "2026-12-18T06:52:18.582Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mbba21ce3.jpg",
+   "sha256": "96dc3497e3b2bf0da083181405419ef76c02d001b19e749af8151f8099637c0b",
+   "downloaded": "2026-12-21T03:02:29+00:00",
+   "stages": {
+    "index": "96dc3497e3b2bf0da083181405419ef76c02d001b19e749af8151f8099637c0b"
+   }
   },
   "m3f4c29e2": {
    "id": "m3f4c29e2",
@@ -1707,10 +2354,16 @@
    "size": "2290553",
    "modified": "2026-12-18T06:52:15.655Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m3f4c29e2.jpg",
+   "sha256": "7661bb8e3b4f3302b5e05ac00e8e38ffada3551f8aedf75960ece6a71cab71b0",
+   "downloaded": "2026-12-21T03:02:29+00:00",
+   "stages": {
+    "index": "7661bb8e3b4f3302b5e05ac00e8e38ffada3551f8aedf75960ece6a71cab71b0"
+   }
   },
   "mde9a8ef4": {
    "id": "mde9a8ef4",
@@ -1723,10 +2376,16 @@
    "size": "2500609",
    "modified": "2026-12-18T06:51:19Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mde9a8ef4.mov",
+   "sha256": "abb9127282d9797f097f2609bf0c0311da9d26ae7b6950929f8c7e8384ebd7cc",
+   "downloaded": "2026-12-21T03:02:29+00:00",
+   "stages": {
+    "index": "abb9127282d9797f097f2609bf0c0311da9d26ae7b6950929f8c7e8384ebd7cc"
+   }
   },
   "m32029c26": {
    "id": "m32029c26",
@@ -1739,10 +2398,16 @@
    "size": "1036027",
    "modified": "2026-12-18T06:51:10.800Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m32029c26.mov",
+   "sha256": "b10bf91675028caa38cb994fcfbdea9c11c8b79484f1ff66f395eb46d86eb4db",
+   "downloaded": "2026-12-21T03:02:29+00:00",
+   "stages": {
+    "index": "b10bf91675028caa38cb994fcfbdea9c11c8b79484f1ff66f395eb46d86eb4db"
+   }
   },
   "m69dcbfd4": {
    "id": "m69dcbfd4",
@@ -1755,10 +2420,16 @@
    "size": "2068066",
    "modified": "2026-12-18T06:51:08.574Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m69dcbfd4.mov",
+   "sha256": "815e5dce4cb288f1ea4bc11aa45153c12172652d49196cc7e0f0d57e14ac79a5",
+   "downloaded": "2026-12-21T03:02:29+00:00",
+   "stages": {
+    "index": "815e5dce4cb288f1ea4bc11aa45153c12172652d49196cc7e0f0d57e14ac79a5"
+   }
   },
   "mc6e8fb81": {
    "id": "mc6e8fb81",
@@ -1771,10 +2442,16 @@
    "size": "2707616",
    "modified": "2026-12-18T06:51:06.199Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mc6e8fb81.mov",
+   "sha256": "6160b8a87b10a4a1df72ee9fb7523c64c7ea5642ca827dff18e8930b99ceb5ab",
+   "downloaded": "2026-12-21T03:02:30+00:00",
+   "stages": {
+    "index": "6160b8a87b10a4a1df72ee9fb7523c64c7ea5642ca827dff18e8930b99ceb5ab"
+   }
   },
   "maa2ddeb3": {
    "id": "maa2ddeb3",
@@ -1787,10 +2464,16 @@
    "size": "1402934",
    "modified": "2026-12-18T06:51:03.360Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/maa2ddeb3.mov",
+   "sha256": "76b434022abd852bfbf10ef6425fc0a28733b3acc324f2392975206bc2f22f76",
+   "downloaded": "2026-12-21T03:02:30+00:00",
+   "stages": {
+    "index": "76b434022abd852bfbf10ef6425fc0a28733b3acc324f2392975206bc2f22f76"
+   }
   },
   "m7c2775bd": {
    "id": "m7c2775bd",
@@ -1803,10 +2486,16 @@
    "size": "1487217",
    "modified": "2026-12-18T06:51:01.017Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m7c2775bd.mov",
+   "sha256": "c407ae74558cac0d8ffe092d23ca85957c59db57aba43ac961c9972e369b4197",
+   "downloaded": "2026-12-21T03:02:30+00:00",
+   "stages": {
+    "index": "c407ae74558cac0d8ffe092d23ca85957c59db57aba43ac961c9972e369b4197"
+   }
   },
   "m4d1d8056": {
    "id": "m4d1d8056",
@@ -1819,10 +2508,16 @@
    "size": "997711",
    "modified": "2026-12-18T06:50:58.510Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m4d1d8056.mov",
+   "sha256": "879c48a06463e29cfd9ede25a48a002cb9940706bac3151fefc1725e85922b61",
+   "downloaded": "2026-12-21T03:02:30+00:00",
+   "stages": {
+    "index": "879c48a06463e29cfd9ede25a48a002cb9940706bac3151fefc1725e85922b61"
+   }
   },
   "m20c8e456": {
    "id": "m20c8e456",
@@ -1835,10 +2530,16 @@
    "size": "2023541",
    "modified": "2026-12-18T06:50:56.420Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m20c8e456.mov",
+   "sha256": "555c08023da73ed254d601ee22656638f856c03028874dba67ea0c318f1a7a03",
+   "downloaded": "2026-12-21T03:02:31+00:00",
+   "stages": {
+    "index": "555c08023da73ed254d601ee22656638f856c03028874dba67ea0c318f1a7a03"
+   }
   },
   "m6e4e85ef": {
    "id": "m6e4e85ef",
@@ -1851,10 +2552,16 @@
    "size": "1375102",
    "modified": "2026-12-18T06:50:54.020Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m6e4e85ef.mov",
+   "sha256": "fd29e9355626fb096ef640a0bbaae12b59a85d4200bce86bdb6e65397b7e57af",
+   "downloaded": "2026-12-21T03:02:31+00:00",
+   "stages": {
+    "index": "fd29e9355626fb096ef640a0bbaae12b59a85d4200bce86bdb6e65397b7e57af"
+   }
   },
   "m259b9598": {
    "id": "m259b9598",
@@ -1867,10 +2574,16 @@
    "size": "2601488",
    "modified": "2026-12-18T06:50:46.361Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/m259b9598.mov",
+   "sha256": "d597209cdb1cb6f11ea321d48621d6c68a232ecd5feeb4aec60619c5f4ff22d9",
+   "downloaded": "2026-12-21T03:02:31+00:00",
+   "stages": {
+    "index": "d597209cdb1cb6f11ea321d48621d6c68a232ecd5feeb4aec60619c5f4ff22d9"
+   }
   },
   "mf040517d": {
    "id": "mf040517d",
@@ -1883,10 +2596,172 @@
    "size": "966535",
    "modified": "2026-12-18T06:50:18.260Z",
    "md5": null,
-   "status": "pending",
+   "status": "indexed",
    "first_seen": "2026-12-21T02:46:05+00:00",
    "history": [],
-   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)"
+   "last_error": "Drive returned a web page: share the file/folder as 'Anyone with the link' (or download it into the source folder)",
+   "local": "cache/media/mf040517d.mov",
+   "sha256": "de7b0e606a8d4ea6c8cfc089726485f58873debe0817f531c78afc396021c4f5",
+   "downloaded": "2026-12-21T03:02:31+00:00",
+   "stages": {
+    "index": "de7b0e606a8d4ea6c8cfc089726485f58873debe0817f531c78afc396021c4f5"
+   }
+  },
+  "ma480159f": {
+   "id": "ma480159f",
+   "source_id": "file:shell-title.mp4",
+   "name": "shell-title.mp4",
+   "kind": "video",
+   "path": "uploads/shell-title.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "1196813",
+   "modified": "1797824134",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T03:36:59+00:00",
+   "history": [],
+   "local": "cache/media/ma480159f.mp4",
+   "sha256": "ae186d8bb5064089bc2c2f6cb952779d9252ed601f74ac78732313194a32a385",
+   "stages": {
+    "index": "ae186d8bb5064089bc2c2f6cb952779d9252ed601f74ac78732313194a32a385"
+   }
+  },
+  "mecb57911": {
+   "id": "mecb57911",
+   "source_id": "file:shell-playlist.mp4",
+   "name": "shell-playlist.mp4",
+   "kind": "video",
+   "path": "uploads/shell-playlist.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "1263481",
+   "modified": "1797824152",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T03:36:59+00:00",
+   "history": [],
+   "local": "cache/media/mecb57911.mp4",
+   "sha256": "bb1b5babc6f9f45ab437dc7fa2490583d71d633580d32529eb724e22e6b7726a",
+   "stages": {
+    "index": "bb1b5babc6f9f45ab437dc7fa2490583d71d633580d32529eb724e22e6b7726a"
+   }
+  },
+  "mdc7b210e": {
+   "id": "mdc7b210e",
+   "source_id": "file:shell-rojak.mp4",
+   "name": "shell-rojak.mp4",
+   "kind": "video",
+   "path": "uploads/shell-rojak.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "1301097",
+   "modified": "1797824170",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T03:36:59+00:00",
+   "history": [],
+   "local": "cache/media/mdc7b210e.mp4",
+   "sha256": "8a76336713c86b81d5ac5b041102b2f5a456bd6954524267a6124aecf654572a",
+   "stages": {
+    "index": "8a76336713c86b81d5ac5b041102b2f5a456bd6954524267a6124aecf654572a"
+   }
+  },
+  "me12f0d43": {
+   "id": "me12f0d43",
+   "source_id": "file:shell-quotes.mp4",
+   "name": "shell-quotes.mp4",
+   "kind": "video",
+   "path": "uploads/shell-quotes.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "1857326",
+   "modified": "1797824193",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T03:36:59+00:00",
+   "history": [],
+   "local": "cache/media/me12f0d43.mp4",
+   "sha256": "7cde1fa44597db53063e34122a52e5018080c39b539a9efd605236621ef09884",
+   "stages": {
+    "index": "7cde1fa44597db53063e34122a52e5018080c39b539a9efd605236621ef09884"
+   }
+  },
+  "macd0bf90": {
+   "id": "macd0bf90",
+   "source_id": "file:shell-end.mp4",
+   "name": "shell-end.mp4",
+   "kind": "video",
+   "path": "uploads/shell-end.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "1806528",
+   "modified": "1797824213",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T03:36:59+00:00",
+   "history": [],
+   "local": "cache/media/macd0bf90.mp4",
+   "sha256": "8987ac8c26521fa874fc91c35423d279f60e5f43ae0cb5b0f12ace1e97f13eae",
+   "stages": {
+    "index": "8987ac8c26521fa874fc91c35423d279f60e5f43ae0cb5b0f12ace1e97f13eae"
+   }
+  },
+  "m743602b7": {
+   "id": "m743602b7",
+   "source_id": "file:rojak-a.mp4",
+   "name": "rojak-a.mp4",
+   "kind": "video",
+   "path": "uploads/rojak-a.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "5614438",
+   "modified": "1797824338",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T03:37:02+00:00",
+   "history": [
+    {
+     "size": "4985682",
+     "modified": "1797824222",
+     "md5": null,
+     "sha256": "096e1a5c8a271392d3098e7cfb5acabeac1ddb0bc60e2b6c379ca9d1d5fe8521",
+     "replaced": "2026-12-21T03:38:58+00:00"
+    }
+   ],
+   "local": "cache/media/m743602b7.mp4",
+   "stages": {
+    "index": "dce493fcf0df480ee434e6f117d82bdc542d36992c26f81113aaafe31c4cd45a"
+   },
+   "sha256": "dce493fcf0df480ee434e6f117d82bdc542d36992c26f81113aaafe31c4cd45a"
+  },
+  "m11fc7c2b": {
+   "id": "m11fc7c2b",
+   "source_id": "file:rojak-b.mp4",
+   "name": "rojak-b.mp4",
+   "kind": "video",
+   "path": "uploads/rojak-b.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "5711278",
+   "modified": "1797824341",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T03:37:04+00:00",
+   "history": [
+    {
+     "size": "5093928",
+     "modified": "1797824224",
+     "md5": null,
+     "sha256": "c5fee515db2824ed2533e00f11b6ec52a306183314b0276a641ab6e288d835dd",
+     "replaced": "2026-12-21T03:39:01+00:00"
+    }
+   ],
+   "local": "cache/media/m11fc7c2b.mp4",
+   "stages": {
+    "index": "bab3b2f539de210ec2ea38794d7d813ecb34d6dffbb79a35dc73802b1f303b56"
+   },
+   "sha256": "bab3b2f539de210ec2ea38794d7d813ecb34d6dffbb79a35dc73802b1f303b56"
   }
  },
  "scans": [
@@ -1903,7 +2778,133 @@
     "unchanged": 0,
     "skipped": 0
    }
+  },
+  {
+   "time": "2026-12-21T03:36:59+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T03:36:59+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T03:36:59+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T03:36:59+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T03:36:59+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T03:37:02+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T03:37:04+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T03:38:58+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 0,
+    "changed": 1,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T03:39:01+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 0,
+    "changed": 1,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
   }
  ],
- "updated": "2026-12-21T02:46:38+00:00"
+ "updated": "2026-12-21T03:39:02+00:00"
 }

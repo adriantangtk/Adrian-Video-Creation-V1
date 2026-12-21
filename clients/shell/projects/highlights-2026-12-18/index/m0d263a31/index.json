@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 5.5417,
+  "size": 1020971,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:52:05.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 23.993,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 133,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 5.542
+  }
+ ],
+ "quality": {
+  "frames_decoded": 133,
+  "luma_mean": 121.0,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 14.4,
+  "audio": {
+   "lufs": -13.4,
+   "true_peak": "-0.4",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m0d263a31",
+ "name": "Team 4 - Har Gow.mov",
+ "kind": "video",
+ "sha256": "514954c945ebe6a4476701f9db61087b98321afa7aefef7ef2c2b8d8fd90df51",
+ "indexed": "2026-12-21T03:22:02+00:00"
+}

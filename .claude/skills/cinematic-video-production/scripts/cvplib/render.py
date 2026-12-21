@@ -64,16 +64,25 @@ def _shot(pr, s, fmt, fps, draft, man):
     has_audio = "audio" in ix["probe"] and not photo and s.get("audio", "source") != "mute"
     gain = s.get("audio_gain_db", 0 if _has_speech(pr, s) else -8)
     key = dict(r=RENDERER, sha=e.get("sha256"), s={k: s.get(k) for k in ("in", "out", "dur", "speed", "zoom", "zoom_to", "focus",
-               "focus_to", "grade", "audio", "motion_blur", "voice_fx")}, gain=gain, W=W, H=H, fps=fps, draft=draft)
+               "focus_to", "grade", "audio", "motion_blur", "voice_fx", "fit", "rotate")}, gain=gain, W=W, H=H, fps=fps, draft=draft)
     out = pr.cache / "shots" / f"{short_hash(key)}.mkv"
     if out.exists():
         return out, N / fps
     out.parent.mkdir(parents=True, exist_ok=True)
     vf = []
+    rot = {90: "transpose=1", -90: "transpose=2", 270: "transpose=2", 180: "hflip,vflip"}.get(int(s.get("rotate", 0) or 0))
+    if rot:  # footage filmed sideways: degrees clockwise
+        vf.append(rot)
     if not photo:
         vf.append(f"setpts=(PTS-STARTPTS)/{speed}")
         if speed >= 1.5 and s.get("motion_blur", True):
             vf.append("tmix=frames=3:weights='1 2 1'")
+    pre = ""
+    if s.get("fit") == "blur":  # portrait/odd-aspect source: whole frame centred over a blurred, darkened copy of itself
+        pre = (f"{','.join(vf) + ',' if vf else ''}split[fa][fb];[fa]scale={W // 4}:{H // 4}:force_original_aspect_ratio=increase,"
+               f"crop={W // 4}:{H // 4},boxblur=12:3,eq=brightness=-0.12:saturation=0.85,scale={W}:{H}[fbg];"
+               f"[fb]scale={W}:{H}:force_original_aspect_ratio=decrease:flags=lanczos[ffg];[fbg][ffg]overlay=(W-w)/2:(H-h)/2,")
+        vf = []
     zm = max(z0, z1)
     pan = (fx0, fy0) != (fx1, fy1)
     if zm <= 1.0001 and not pan:
@@ -106,7 +115,7 @@ def _shot(pr, s, fmt, fps, draft, man):
     else:
         cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
         af = f"[1:a]atrim=0:{N / fps:.4f}[a]"
-    graph = f"[0:v]{','.join(vf)}[v];{af}"
+    graph = f"[0:v]{pre}{','.join(vf)}[v];{af}"
     enc = ["-c:v", "libx264", "-preset", "ultrafast" if draft else "veryfast", "-crf", "26" if draft else "12", "-g", str(int(fps))]
     cmd += ["-filter_complex", graph, "-map", "[v]", "-map", "[a]", "-frames:v", str(N), *enc, "-c:a", "pcm_s16le", str(out)]
     run(cmd)

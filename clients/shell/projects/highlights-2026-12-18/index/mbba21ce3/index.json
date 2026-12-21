@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": null,
+  "luma_mean": 149.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mbba21ce3",
+ "name": "Team 1 - Steamer Basket.jpg",
+ "kind": "photo",
+ "sha256": "96dc3497e3b2bf0da083181405419ef76c02d001b19e749af8151f8099637c0b",
+ "indexed": "2026-12-21T03:22:29+00:00"
+}

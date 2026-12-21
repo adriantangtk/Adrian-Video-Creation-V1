@@ -1,0 +1,103 @@
+{
+ "probe": {
+  "duration": 20.503333,
+  "size": 2707616,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:57:16.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 29.993,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 615,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 20.503
+  }
+ ],
+ "quality": {
+  "frames_decoded": 615,
+  "luma_mean": 113.5,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 13.6,
+  "audio": {
+   "lufs": -15.7,
+   "true_peak": "-0.8",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 18.0,
+   "file": "thumbs/t0018000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 20.0,
+   "file": "thumbs/t0020000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "mc6e8fb81",
+ "name": "Team 1 - Red Beans.mov",
+ "kind": "video",
+ "sha256": "6160b8a87b10a4a1df72ee9fb7523c64c7ea5642ca827dff18e8930b99ceb5ab",
+ "indexed": "2026-12-21T03:22:34+00:00"
+}

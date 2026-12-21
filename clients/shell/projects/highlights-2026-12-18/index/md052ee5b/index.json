@@ -1,0 +1,73 @@
+{
+ "probe": {
+  "duration": 9.168333,
+  "size": 1742181,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:50:28.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 23.996,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 220,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 9.168
+  }
+ ],
+ "quality": {
+  "frames_decoded": 220,
+  "luma_mean": 135.0,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 13.3,
+  "audio": {
+   "lufs": -14.6,
+   "true_peak": "0.2",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "md052ee5b",
+ "name": "Team 4 - Cucumber.mov",
+ "kind": "video",
+ "sha256": "fb9897a584b40b1cd70d3ab796184575a331b306422583990f32d00a0003ec8b",
+ "indexed": "2026-12-21T03:22:05+00:00"
+}

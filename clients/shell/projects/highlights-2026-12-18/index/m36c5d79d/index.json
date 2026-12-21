@@ -1,0 +1,103 @@
+{
+ "probe": {
+  "duration": 22.001667,
+  "size": 2824203,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:39:06.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 480,
+   "h": 360,
+   "fps": 23.998,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 528,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 22.002
+  }
+ ],
+ "quality": {
+  "frames_decoded": 528,
+  "luma_mean": 109.9,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 13.2,
+  "audio": {
+   "lufs": -16.6,
+   "true_peak": "-0.4",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 18.0,
+   "file": "thumbs/t0018000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 20.0,
+   "file": "thumbs/t0020000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m36c5d79d",
+ "name": "Team 3 - Sambal.mov",
+ "kind": "video",
+ "sha256": "ded53b78924c7137e6e46a02d1260b2fab3dd14033bfd72fbe0d7c58f7924c3a",
+ "indexed": "2026-12-21T03:22:13+00:00"
+}

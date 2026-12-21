@@ -1,0 +1,68 @@
+{
+ "probe": {
+  "duration": 6.166667,
+  "size": 1187617,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:53:52.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 24.0,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 148,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 6.167
+  }
+ ],
+ "quality": {
+  "frames_decoded": 148,
+  "luma_mean": 130.1,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 10.3,
+  "audio": {
+   "lufs": -19.4,
+   "true_peak": "-6.3",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m8f75dbc2",
+ "name": "Team 4 - Steamer Basket.mov",
+ "kind": "video",
+ "sha256": "ccac1543128374aff362967ccf04b2e0f68e662072ba6b30b1bc57b7f64784f3",
+ "indexed": "2026-12-21T03:21:54+00:00"
+}

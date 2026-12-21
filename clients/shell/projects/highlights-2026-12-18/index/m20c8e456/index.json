@@ -1,0 +1,88 @@
+{
+ "probe": {
+  "duration": 15.67,
+  "size": 2023541,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:59:35.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 29.994,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 470,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 15.67
+  }
+ ],
+ "quality": {
+  "frames_decoded": 470,
+  "luma_mean": 122.0,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 13.7,
+  "audio": {
+   "lufs": -16.3,
+   "true_peak": "-0.5",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m20c8e456",
+ "name": "Team 1 - Flour.mov",
+ "kind": "video",
+ "sha256": "555c08023da73ed254d601ee22656638f856c03028874dba67ea0c318f1a7a03",
+ "indexed": "2026-12-21T03:22:36+00:00"
+}

@@ -1,0 +1,118 @@
+{
+ "probe": {
+  "duration": 27.918333,
+  "size": 3555588,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:52:27.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 480,
+   "h": 360,
+   "fps": 23.997,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 670,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 27.918
+  }
+ ],
+ "quality": {
+  "frames_decoded": 670,
+  "luma_mean": 105.1,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 14.0,
+  "audio": {
+   "lufs": -17.2,
+   "true_peak": "-0.6",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 18.0,
+   "file": "thumbs/t0018000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 20.0,
+   "file": "thumbs/t0020000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 22.0,
+   "file": "thumbs/t0022000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 24.0,
+   "file": "thumbs/t0024000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 26.0,
+   "file": "thumbs/t0026000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "md6b2d60d",
+ "name": "Team 3 - Corn.mov",
+ "kind": "video",
+ "sha256": "80803336e9f5a84fd2c7a879b5db5e5743ca6f86f7e0bc6e02133b969c7fa828",
+ "indexed": "2026-12-21T03:22:19+00:00"
+}

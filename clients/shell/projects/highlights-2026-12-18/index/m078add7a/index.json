@@ -1,0 +1,58 @@
+{
+ "probe": {
+  "duration": 3.625,
+  "size": 720614,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-12-18T02:56:28.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 360,
+   "h": 480,
+   "fps": 23.989,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 87,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.625
+  }
+ ],
+ "quality": {
+  "frames_decoded": 87,
+  "luma_mean": 137.9,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 11.8,
+  "audio": {
+   "lufs": -16.1,
+   "true_peak": "-2.8",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m078add7a",
+ "name": "Team 2 - Ghee.mov",
+ "kind": "video",
+ "sha256": "16a45d372b0ca0ec702b4353891ec822f68646faa16447e744f77ef7d4dee6fe",
+ "indexed": "2026-12-21T03:22:26+00:00"
+}

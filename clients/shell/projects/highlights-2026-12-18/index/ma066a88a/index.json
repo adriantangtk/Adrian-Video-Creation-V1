@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": null,
+  "luma_mean": 146.8
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "ma066a88a",
+ "name": "Team 2 - Flour.jpg",
+ "kind": "photo",
+ "sha256": "7e15ee63a78f2e1e38de94d44d1a4ea16e4ac1fc9a5dd6404c628ad28fa601b4",
+ "indexed": "2026-12-21T03:22:25+00:00"
+}

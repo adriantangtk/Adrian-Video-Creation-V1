@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 2754,
+  "h": 4896,
+  "taken": null,
+  "luma_mean": 146.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m80b40f43",
+ "name": "IMG_8892.HEIC",
+ "kind": "photo",
+ "sha256": "b0760b8c9e558337a05012ed9f5f70de36a12ab8912d5ae27b205660e5b0d6ee",
+ "indexed": "2026-12-21T03:21:51+00:00"
+}

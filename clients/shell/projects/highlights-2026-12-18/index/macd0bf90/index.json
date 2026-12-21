@@ -1,0 +1,58 @@
+{
+ "probe": {
+  "duration": 7.166667,
+  "size": 1806528,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 215,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 7.167
+  }
+ ],
+ "quality": {
+  "frames_decoded": 215,
+  "luma_mean": 61.4,
+  "dark_pct": 0.0,
+  "bright_pct": 0.5,
+  "sat_mean": 6.6
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "macd0bf90",
+ "name": "shell-end.mp4",
+ "kind": "video",
+ "sha256": "8987ac8c26521fa874fc91c35423d279f60e5f43ae0cb5b0f12ace1e97f13eae",
+ "indexed": "2026-12-21T03:37:16+00:00"
+}

@@ -1,0 +1,30 @@
+{
+ "model": "small",
+ "words": [
+  {
+   "w": "I",
+   "s": 0.13,
+   "e": 2.0
+  },
+  {
+   "w": "I",
+   "s": 30.13,
+   "e": 50.0
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.13,
+   "e": 2.0,
+   "text": "I"
+  },
+  {
+   "s": 30.13,
+   "e": 50.0,
+   "text": "I"
+  }
+ ],
+ "made": "2026-12-21T03:25:07+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

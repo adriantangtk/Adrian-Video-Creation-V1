@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 8.433333,
+  "size": 1857326,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 253,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 8.433
+  }
+ ],
+ "quality": {
+  "frames_decoded": 253,
+  "luma_mean": 54.1,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 3.4
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "me12f0d43",
+ "name": "shell-quotes.mp4",
+ "kind": "video",
+ "sha256": "7cde1fa44597db53063e34122a52e5018080c39b539a9efd605236621ef09884",
+ "indexed": "2026-12-21T03:37:15+00:00"
+}
