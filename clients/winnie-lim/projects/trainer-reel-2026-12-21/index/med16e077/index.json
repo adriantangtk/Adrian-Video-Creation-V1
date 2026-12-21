@@ -1,0 +1,68 @@
+{
+ "probe": {
+  "duration": 4.6,
+  "size": 14433823,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 138,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 4.6
+  }
+ ],
+ "quality": {
+  "frames_decoded": 138,
+  "luma_mean": 84.0,
+  "dark_pct": 1.4,
+  "bright_pct": 0.0,
+  "sat_mean": 12.8,
+  "audio": {
+   "lufs": -70.0,
+   "true_peak": "-inf",
+   "silences": [
+    [
+     0.0,
+     4.61
+    ]
+   ]
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "med16e077",
+ "name": "energy.mp4",
+ "kind": "video",
+ "sha256": "07b69e2fea3f0f4bde28a3ed123bcb5c4fef20a4fe59c760871922f02dd09657",
+ "indexed": "2026-12-21T05:31:54+00:00"
+}

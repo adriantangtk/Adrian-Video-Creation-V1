@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+
+@font-face { font-family: Inter; font-weight: 400; src: url(fonts/inter-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; src: url(fonts/inter-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; src: url(fonts/inter-latin-700-normal.woff2) format("woff2"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:#0F1622; }
+#root { position:relative; width:100%; height:100%; font-family: Inter, sans-serif; color:#FFFFFF; }
+#bg { position:absolute; inset:-40px; background:url(bg.jpg) center/cover; }
+#shade { position:absolute; inset:0; background: linear-gradient(90deg, rgba(15,22,34,.96) 0%, rgba(15,22,34,.85) 45%, rgba(15,22,34,.45) 100%); }
+.kicker { position:absolute; color:#FF9F43; font-weight:600; letter-spacing:.28em; text-transform:uppercase; }
+.title { position:absolute; font-weight:700; line-height:1.0; letter-spacing:-.01em; }
+.a { color:#FF9F43; }
+.bar { position:absolute; height:10px; background:#FF9F43; transform-origin:left center; }
+.ring { position:absolute; width:40px; height:40px; margin:-20px 0 0 -20px; border:5px solid #FF9F43; border-radius:50%; }
+#flash { position:absolute; inset:0; background:#fff; }
+
+#shade { background: linear-gradient(90deg, rgba(15,22,34,.95) 0%, rgba(15,22,34,.8) 40%, rgba(15,22,34,0) 72%) !important; }
+#k { left:90px; top:250px; font-size:46px; }
+#t1 { left:90px; top:320px; font-size:230px; }
+#t2 { left:90px; top:560px; font-size:230px; }
+#d { position:absolute; left:90px; top:820px; font-size:56px; font-weight:700; }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="2.000" data-fps="30" data-width="1920" data-height="1080">
+<div id="bg" class="clip" data-start="0" data-duration="2.000" data-track-index="0"></div>
+<div id="shade" class="clip" data-start="0" data-duration="2.000" data-track-index="1"></div>
+<div id="k" class="clip kicker" data-start="0" data-duration="2.000" data-track-index="3">Trainer reel</div>
+<div id="t1" class="clip title" data-start="0" data-duration="2.000" data-track-index="4">WINNIE</div>
+<div id="t2" class="clip title a" data-start="0" data-duration="2.000" data-track-index="5">LIM</div>
+<div id="d" class="clip" data-start="0" data-duration="2.000" data-track-index="6">Energy. Insight. Heart.</div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const B = 0.500000;
+  tl.fromTo('#bg', {scale:1.0}, {scale:1.07, duration:2.000, ease:'none'}, 0);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

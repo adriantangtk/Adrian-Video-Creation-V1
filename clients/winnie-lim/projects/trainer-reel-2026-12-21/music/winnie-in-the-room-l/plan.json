@@ -1,0 +1,60 @@
+{
+ "bpm": 120,
+ "seed": 61,
+ "progression": "anthem",
+ "transpose": 0,
+ "title": "In the Room (landscape)",
+ "tail": 1.2,
+ "sections": [
+  {
+   "type": "drop",
+   "bars": 6,
+   "name": "cold-open"
+  },
+  {
+   "type": "sting",
+   "bars": 2,
+   "name": "title"
+  },
+  {
+   "type": "intro",
+   "bars": 9,
+   "name": "intro"
+  },
+  {
+   "type": "build",
+   "bars": 5,
+   "name": "rooms"
+  },
+  {
+   "type": "drop",
+   "bars": 8,
+   "name": "energy"
+  },
+  {
+   "type": "break",
+   "bars": 10,
+   "name": "insight"
+  },
+  {
+   "type": "build",
+   "bars": 13,
+   "name": "heart"
+  },
+  {
+   "type": "sting",
+   "bars": 3,
+   "name": "pillars"
+  },
+  {
+   "type": "drop",
+   "bars": 4,
+   "name": "finale"
+  },
+  {
+   "type": "sting",
+   "bars": 4,
+   "name": "end"
+  }
+ ]
+}

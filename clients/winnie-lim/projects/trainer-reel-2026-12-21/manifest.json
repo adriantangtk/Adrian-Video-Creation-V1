@@ -3663,6 +3663,146 @@
    "stages": {
     "index": "52fc8f2e259eab4d90c7ac6d98f091c3fe85bfa3ce89ee1330142703161ed0dc"
    }
+  },
+  "med16e077": {
+   "id": "med16e077",
+   "source_id": "file:energy.mp4",
+   "name": "energy.mp4",
+   "kind": "video",
+   "path": "uploads/energy.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "14433823",
+   "modified": "1797830774",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T05:26:14+00:00",
+   "history": [],
+   "local": "cache/media/med16e077.mp4",
+   "sha256": "07b69e2fea3f0f4bde28a3ed123bcb5c4fef20a4fe59c760871922f02dd09657",
+   "stages": {
+    "index": "07b69e2fea3f0f4bde28a3ed123bcb5c4fef20a4fe59c760871922f02dd09657"
+   }
+  },
+  "mad668429": {
+   "id": "mad668429",
+   "source_id": "file:rooms4.mp4",
+   "name": "rooms4.mp4",
+   "kind": "video",
+   "path": "uploads/rooms4.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "10409512",
+   "modified": "1797830789",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T05:26:29+00:00",
+   "history": [],
+   "local": "cache/media/mad668429.mp4",
+   "sha256": "f12c439cb3a29d3c7af5a4ca54ab087bd3bae5537d587af8f005e70f64883cc6",
+   "stages": {
+    "index": "f12c439cb3a29d3c7af5a4ca54ab087bd3bae5537d587af8f005e70f64883cc6"
+   }
+  },
+  "m83557ef6": {
+   "id": "m83557ef6",
+   "source_id": "file:finale.mp4",
+   "name": "finale.mp4",
+   "kind": "video",
+   "path": "uploads/finale.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "16574562",
+   "modified": "1797830797",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T05:26:37+00:00",
+   "history": [],
+   "local": "cache/media/m83557ef6.mp4",
+   "sha256": "d72c4f3cdf17edeed16eca79e12a40bd5f771ec1bcb10b1c1a65139215bb494f",
+   "stages": {
+    "index": "d72c4f3cdf17edeed16eca79e12a40bd5f771ec1bcb10b1c1a65139215bb494f"
+   }
+  },
+  "m9c0896cd": {
+   "id": "m9c0896cd",
+   "source_id": "file:winnie-title-l.mp4",
+   "name": "winnie-title-l.mp4",
+   "kind": "video",
+   "path": "uploads/winnie-title-l.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "1367237",
+   "modified": "1797831041",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T05:30:41+00:00",
+   "history": [],
+   "local": "cache/media/m9c0896cd.mp4",
+   "sha256": "97824beb3c5a25c0d184a7491200019e00bc1f7fcdcf26112caf3ab9763501db",
+   "stages": {
+    "index": "97824beb3c5a25c0d184a7491200019e00bc1f7fcdcf26112caf3ab9763501db"
+   }
+  },
+  "mba91fa85": {
+   "id": "mba91fa85",
+   "source_id": "file:winnie-rooms-l.mp4",
+   "name": "winnie-rooms-l.mp4",
+   "kind": "video",
+   "path": "uploads/winnie-rooms-l.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "1833890",
+   "modified": "1797831060",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T05:31:00+00:00",
+   "history": [],
+   "local": "cache/media/mba91fa85.mp4",
+   "sha256": "b07ebd868df22e412c216cbab8df0cfe0210a15d0dfbe95b180572b5d3ef852d",
+   "stages": {
+    "index": "b07ebd868df22e412c216cbab8df0cfe0210a15d0dfbe95b180572b5d3ef852d"
+   }
+  },
+  "m13afc577": {
+   "id": "m13afc577",
+   "source_id": "file:winnie-pillars-l.mp4",
+   "name": "winnie-pillars-l.mp4",
+   "kind": "video",
+   "path": "uploads/winnie-pillars-l.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "1889990",
+   "modified": "1797831080",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T05:31:20+00:00",
+   "history": [],
+   "local": "cache/media/m13afc577.mp4",
+   "sha256": "38f0e5c7224290da5286d97cb580717a5382e6cf2faf4a52b832fae1950f0202",
+   "stages": {
+    "index": "38f0e5c7224290da5286d97cb580717a5382e6cf2faf4a52b832fae1950f0202"
+   }
+  },
+  "m0b199db3": {
+   "id": "m0b199db3",
+   "source_id": "file:winnie-end-l.mp4",
+   "name": "winnie-end-l.mp4",
+   "kind": "video",
+   "path": "uploads/winnie-end-l.mp4",
+   "parent": "uploads",
+   "mime": null,
+   "size": "2926274",
+   "modified": "1797831107",
+   "md5": null,
+   "status": "indexed",
+   "first_seen": "2026-12-21T05:31:48+00:00",
+   "history": [],
+   "local": "cache/media/m0b199db3.mp4",
+   "sha256": "47282b909ba0d38ad550f3a4bb8f1163596cd87ff3c12b6a21260b957eafa5fc",
+   "stages": {
+    "index": "47282b909ba0d38ad550f3a4bb8f1163596cd87ff3c12b6a21260b957eafa5fc"
+   }
   }
  },
  "scans": [
@@ -3721,7 +3861,105 @@
     "unchanged": 0,
     "skipped": 0
    }
+  },
+  {
+   "time": "2026-12-21T05:26:14+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T05:26:29+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T05:26:37+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T05:30:41+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T05:31:00+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T05:31:20+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
+  },
+  {
+   "time": "2026-12-21T05:31:48+00:00",
+   "source": "upload",
+   "complete": false,
+   "summary": {
+    "new": 1,
+    "changed": 0,
+    "moved": 0,
+    "removed": 0,
+    "duplicate": 0,
+    "unchanged": 0,
+    "skipped": 0
+   }
   }
  ],
- "updated": "2026-12-21T04:54:10+00:00"
+ "updated": "2026-12-21T05:31:58+00:00"
 }

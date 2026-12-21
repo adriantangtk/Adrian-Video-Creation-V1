@@ -1,0 +1,58 @@
+{
+ "probe": {
+  "duration": 6.5,
+  "size": 1889990,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 195,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 6.5
+  }
+ ],
+ "quality": {
+  "frames_decoded": 195,
+  "luma_mean": 50.9,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 5.7
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m13afc577",
+ "name": "winnie-pillars-l.mp4",
+ "kind": "video",
+ "sha256": "38f0e5c7224290da5286d97cb580717a5382e6cf2faf4a52b832fae1950f0202",
+ "indexed": "2026-12-21T05:31:57+00:00"
+}

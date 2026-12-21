@@ -1,0 +1,53 @@
+{
+ "probe": {
+  "duration": 4.5,
+  "size": 1367237,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 135,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 4.5
+  }
+ ],
+ "quality": {
+  "frames_decoded": 135,
+  "luma_mean": 62.9,
+  "dark_pct": 0.0,
+  "bright_pct": 0.7,
+  "sat_mean": 5.8
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m9c0896cd",
+ "name": "winnie-title-l.mp4",
+ "kind": "video",
+ "sha256": "97824beb3c5a25c0d184a7491200019e00bc1f7fcdcf26112caf3ab9763501db",
+ "indexed": "2026-12-21T05:31:51+00:00"
+}

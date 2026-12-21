@@ -1,0 +1,23 @@
+{
+ "landscape": {
+  "file": "winnie-lim-trainer-reel-2026-12-21-landscape-v002.mp4",
+  "fps": 30.0,
+  "size": [
+   1920,
+   1080
+  ],
+  "duration": 128.023,
+  "shots": 26,
+  "captions_events": 44,
+  "music": {
+   "id": "winnie-in-the-room-l",
+   "title": "In the Room (landscape)",
+   "artist": "Original composition (cvp compose)",
+   "source": "generated in this project",
+   "license": "Original work composed for this project; no third-party samples or loops; cleared for commercial and social use",
+   "license_verified": true
+  },
+  "rendered": "2026-12-21T06:01:34+00:00",
+  "renderer": "cvp-render-1"
+ }
+}
