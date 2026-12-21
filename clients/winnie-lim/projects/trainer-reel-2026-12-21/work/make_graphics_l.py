@@ -48,23 +48,27 @@ def title():
     return dur, page(dur, css, "\n".join(body), js)
 
 
+# v003 adds Shell (TSOKL Away Day, 18 Dec 2026: "CONNECT, LEARN, & THRIVE DAY" slide, Shell project footage)
+ROOMS_L = g.ROOMS + [("2026", "Shell", "TSOKL Away Day")]
+
+
 def rooms():
     dur = 12 * B + 0.5
     css = f"""
 #k {{ left:140px; top:150px; font-size:32px; }}
 #t {{ left:140px; top:205px; font-size:104px; }}
-.c {{ position:absolute; top:470px; width:385px; height:400px; border-top:8px solid {ACC}; background:rgba(15,22,34,.72); padding:36px 30px; }}
+.c {{ position:absolute; top:470px; width:312px; height:420px; border-top:8px solid {ACC}; background:rgba(15,22,34,.72); padding:36px 30px; }}
 .c b {{ display:block; font-size:46px; font-weight:700; color:{ACC}; }}
-.c .n {{ display:block; margin-top:26px; font-size:62px; font-weight:700; line-height:1.05; }}
-.c .s {{ display:block; margin-top:22px; font-size:32px; line-height:1.25; opacity:.88; }}
+.c .n {{ display:block; margin-top:26px; font-size:52px; font-weight:700; line-height:1.05; }}
+.c .s {{ display:block; margin-top:22px; font-size:29px; line-height:1.25; opacity:.88; }}
 """
     body = base(dur) + [clip(2, dur, '<div id="k" class="kicker" CLIPATTR>In the room with</div>'),
                         clip(3, dur, '<div id="t" class="title" CLIPATTR>Teams she <span class="a">has led</span></div>')]
     js = ["  tl.from('#k', {opacity:0, y:16, duration:.3}, 0.02);", "  tl.from('#t', {opacity:0, y:40, duration:.45, ease:'expo.out'}, B);"]
-    for i, (y, n, s) in enumerate(g.ROOMS):
-        body.append(clip(4 + i, dur, f'<div id="c{i}" class="c" style="left:{140 + i * 415}px" CLIPATTR><b>{y}</b>'
+    for i, (y, n, s) in enumerate(ROOMS_L):
+        body.append(clip(4 + i, dur, f'<div id="c{i}" class="c" style="left:{140 + i * 332}px" CLIPATTR><b>{y}</b>'
                                      f'<span class="n">{n}</span><span class="s">{s}</span></div>'))
-        js.append(f"  tl.from('#c{i}', {{opacity:0, y:90, duration:.45, ease:'back.out(1.6)'}}, B*{3 + i * 2});")
+        js.append(f"  tl.from('#c{i}', {{opacity:0, y:90, duration:.45, ease:'back.out(1.6)'}}, B*{2.5 + i * 1.6:.2f});")
     return dur, page(dur, css, "\n".join(body), "\n".join(js))
 
 

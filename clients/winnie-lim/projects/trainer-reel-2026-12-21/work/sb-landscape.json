@@ -14,7 +14,7 @@
  },
  "loudness": -14,
  "music": {
-  "track": "winnie-in-the-room-l",
+  "track": "winnie-in-the-room-l3",
   "start": 0,
   "gain_db": -10,
   "fade_out": 0.6,
@@ -24,27 +24,27 @@
  "leaks": [
   {
    "at": 0.0,
-   "opacity": 0.35
-  },
-  {
-   "at": 12.0,
-   "opacity": 0.6
-  },
-  {
-   "at": 44.0,
    "opacity": 0.55
   },
   {
-   "at": 80.0,
-   "opacity": 0.6
+   "at": 42.0,
+   "opacity": 0.55
   },
   {
-   "at": 112.0,
+   "at": 58.0,
+   "opacity": 0.55
+  },
+  {
+   "at": 82.0,
+   "opacity": 0.55
+  },
+  {
+   "at": 108.0,
+   "opacity": 0.55
+  },
+  {
+   "at": 114.0,
    "opacity": 0.85
-  },
-  {
-   "at": 120.0,
-   "opacity": 0.9
   }
  ],
  "shots": [
@@ -53,28 +53,28 @@
    "captions": [
     {
      "text": "3\u2026",
-     "start": 0.16,
-     "end": 1.0
+     "start": 0.14,
+     "end": 0.98
     },
     {
      "text": "2\u2026",
-     "start": 1.23,
-     "end": 1.98
+     "start": 1.21,
+     "end": 1.96
     },
     {
      "text": "1\u2026",
-     "start": 1.98,
-     "end": 2.71
+     "start": 1.96,
+     "end": 2.69
     },
     {
      "text": "Let's go!",
-     "start": 2.71,
-     "end": 3.7
+     "start": 2.69,
+     "end": 3.3
     }
    ],
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 8.9,
-   "out": 13.02,
+   "in": 8.92,
+   "out": 12.41,
    "audio_gain_db": 5,
    "speech": true,
    "voice_fx": true,
@@ -187,7 +187,7 @@
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
    "in": 20.0,
-   "out": 22.15,
+   "out": 22.78,
    "audio_gain_db": -14,
    "transition": "flash",
    "transition_dur": 0.12,
@@ -224,28 +224,23 @@
    "captions": [
     {
      "text": "Before we start,",
-     "start": 0.84,
-     "end": 1.84
+     "start": 0.06,
+     "end": 1.06
     },
     {
      "text": "I'll just take one minute to introduce a bit",
-     "start": 1.84,
-     "end": 4.7
+     "start": 1.06,
+     "end": 3.92
     },
     {
-     "text": "on what we do and also about myself,",
-     "start": 4.7,
-     "end": 7.43
-    },
-    {
-     "text": "and then after that we will start.",
-     "start": 7.43,
-     "end": 8.25
+     "text": "on what we do and also about myself.",
+     "start": 3.92,
+     "end": 6.42
     }
    ],
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 4.0,
-   "out": 12.3,
+   "in": 5.08,
+   "out": 11.56,
    "audio_gain_db": 4,
    "speech": true,
    "voice_fx": true,
@@ -303,7 +298,7 @@
    ],
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
    "in": 0.0,
-   "out": 10.3,
+   "out": 10.09,
    "audio_gain_db": 4,
    "speech": true,
    "voice_fx": true,
@@ -336,10 +331,10 @@
    "zoom_to": 1.0
   },
   {
-   "clip": "mba91fa85",
+   "clip": "m5c84be35",
    "captions": "none",
    "in": 0,
-   "out": 6.12,
+   "out": 6.135,
    "audio_gain_db": -40,
    "transition": "slide",
    "transition_dur": 0.3,
@@ -352,23 +347,28 @@
     },
     {
      "file": "sfx/sx-pop.wav",
-     "at": 1.5,
+     "at": 1.25,
      "gain_db": -10
     },
     {
      "file": "sfx/sx-pop-2.wav",
-     "at": 2.5,
+     "at": 2.05,
      "gain_db": -10
     },
     {
      "file": "sfx/sx-pop-3.wav",
-     "at": 3.5,
+     "at": 2.85,
      "gain_db": -10
     },
     {
      "file": "sfx/sx-pop-4.wav",
-     "at": 4.5,
+     "at": 3.65,
      "gain_db": -10
+    },
+    {
+     "file": "sfx/sx-pop-4.wav",
+     "at": 4.45,
+     "gain_db": -12
     }
    ]
   },
@@ -377,7 +377,7 @@
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
    "in": 0.1,
-   "out": 4.22,
+   "out": 4.235,
    "audio_gain_db": -14,
    "zoom": 1.0,
    "zoom_to": 1.03,
@@ -392,7 +392,7 @@
    ],
    "overlay": [
     {
-     "text": "FOUR ROOMS.\\NONE FACILITATOR.",
+     "text": "EVERY ROOM.\\NONE FACILITATOR.",
      "style": "kinetic",
      "start": 0.2,
      "dur": 3.4,
@@ -514,23 +514,23 @@
    "captions": [
     {
      "text": "They are the leader,",
-     "start": 0.19,
-     "end": 2.03
+     "start": 0.14,
+     "end": 1.98
     },
     {
-     "text": "they are the goal getter,",
-     "start": 2.03,
-     "end": 4.01
+     "text": "they are the go-getter,",
+     "start": 1.98,
+     "end": 3.96
     },
     {
      "text": "they must make things happen.",
-     "start": 4.01,
-     "end": 6.0
+     "start": 3.96,
+     "end": 5.74
     }
    ],
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 13.2,
-   "out": 19.35,
+   "in": 13.25,
+   "out": 19.16,
    "audio_gain_db": 4,
    "speech": true,
    "voice_fx": true,
@@ -568,7 +568,7 @@
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
    "in": 1.0,
-   "out": 3.15,
+   "out": 3.285,
    "audio_gain_db": -14,
    "fit": "blur",
    "transition": "whip",
@@ -590,18 +590,18 @@
    "captions": [
     {
      "text": "Don't tell them you cannot do it.",
-     "start": 0.02,
-     "end": 1.47
+     "start": 0.11,
+     "end": 1.56
     },
     {
      "text": "Or don't promise them you can do it.",
-     "start": 1.62,
-     "end": 5.98
+     "start": 1.71,
+     "end": 6.07
     }
    ],
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 3.4,
-   "out": 9.5,
+   "in": 3.31,
+   "out": 9.47,
    "audio_gain_db": 4,
    "speech": true,
    "voice_fx": true,
@@ -637,24 +637,24 @@
    "clip": "m2a90866e",
    "captions": [
     {
-     "text": "\u2026you need to tell them you cannot do it,",
-     "start": 0.1,
-     "end": 1.3
+     "text": "So if let's say you need to tell them you cannot do it,",
+     "start": 0.12,
+     "end": 1.96
     },
     {
-     "text": "make sure you give them plan B,",
-     "start": 1.42,
-     "end": 2.64
+     "text": "make sure you give them plan B, contingency plan.",
+     "start": 2.1,
+     "end": 4.36
     },
     {
-     "text": "contingency plan.",
-     "start": 2.64,
-     "end": 3.9
+     "text": "Tell them what works. They care what works.",
+     "start": 4.36,
+     "end": 7.96
     }
    ],
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 14.0,
-   "out": 18.15,
+   "in": 13.32,
+   "out": 21.38,
    "audio_gain_db": 4,
    "speech": true,
    "voice_fx": true,
@@ -670,7 +670,7 @@
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
    "in": 30.0,
-   "out": 32.12,
+   "out": 32.255,
    "audio_gain_db": -14,
    "transition": "whip",
    "transition_dur": 0.15,
@@ -691,18 +691,18 @@
    "captions": [
     {
      "text": "Just participate as many as you can",
-     "start": 0.11,
-     "end": 1.9
+     "start": 0.19,
+     "end": 1.98
     },
     {
      "text": "because you're going to have a different experience.",
-     "start": 2.03,
-     "end": 5.6
+     "start": 2.11,
+     "end": 5.68
     }
    ],
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 4.0,
-   "out": 10.15,
+   "in": 3.92,
+   "out": 9.92,
    "audio_gain_db": 16,
    "speech": true,
    "voice_fx": true,
@@ -730,17 +730,6 @@
       960,
       300
      ]
-    },
-    {
-     "text": "Cagamas \u00b7 Aspiration & Development \u00b7 2026",
-     "style": "lower",
-     "start": 2.6,
-     "dur": 3.0,
-     "anim": "slide",
-     "pos": [
-      106,
-      150
-     ]
     }
    ],
    "fit": "blur",
@@ -752,7 +741,7 @@
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
    "in": 18.0,
-   "out": 20.4,
+   "out": 19.943,
    "audio_gain_db": -14,
    "fit": "blur",
    "transition": "whip",
@@ -766,6 +755,19 @@
     }
    ],
    "purpose": "Cagamas scholars sharing",
+   "overlay": [
+    {
+     "text": "Cagamas \u00b7 Aspiration & Development \u00b7 2026",
+     "style": "lower",
+     "start": 0.15,
+     "dur": 2.2,
+     "anim": "slide",
+     "pos": [
+      106,
+      150
+     ]
+    }
+   ],
    "zoom": 1.0,
    "zoom_to": 1.07
   },
@@ -774,18 +776,18 @@
    "captions": [
     {
      "text": "I want you to go back to a moment",
-     "start": 0.11,
-     "end": 2.94
+     "start": 0.09,
+     "end": 2.92
     },
     {
      "text": "that you feel so grateful.",
-     "start": 3.26,
-     "end": 7.9
+     "start": 3.24,
+     "end": 8.73
     }
    ],
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 0.0,
-   "out": 8.4,
+   "in": 0.02,
+   "out": 8.815,
    "audio_gain_db": 5,
    "speech": true,
    "voice_fx": true,
@@ -822,18 +824,18 @@
    "captions": [
     {
      "text": "I want you to make the picture brighter,",
-     "start": 0.02,
-     "end": 5.0
+     "start": 0.1,
+     "end": 5.08
     },
     {
      "text": "make the picture bigger.",
-     "start": 5.11,
+     "start": 5.19,
      "end": 9.0
     }
    ],
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 13.0,
-   "out": 23.3,
+   "in": 12.92,
+   "out": 21.99,
    "audio_gain_db": 5,
    "speech": true,
    "voice_fx": true,
@@ -843,6 +845,19 @@
    "fit": "blur",
    "zoom": 1.0,
    "zoom_to": 1.07
+  },
+  {
+   "clip": "m42011cfd",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 1.0,
+   "out": 2.843,
+   "audio_gain_db": -14,
+   "transition": "dissolve",
+   "transition_dur": 0.4,
+   "purpose": "Dutch Lady ball game (breath)",
+   "zoom": 1.07,
+   "zoom_to": 1.0
   },
   {
    "clip": "m13afc577",
@@ -877,6 +892,113 @@
    ]
   },
   {
+   "clip": "m5b9cbf94",
+   "captions": [
+    {
+     "text": "Okay,",
+     "start": 0.33,
+     "end": 1.74
+    },
+    {
+     "text": "three, two and one,",
+     "start": 2.3,
+     "end": 3.66
+    },
+    {
+     "text": "let's go!",
+     "start": 3.66,
+     "end": 4.04
+    }
+   ],
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 0.14,
+   "out": 4.44,
+   "audio_gain_db": 5,
+   "speech": true,
+   "voice_fx": true,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "sfx": [
+    {
+     "file": "sfx/sx-impact-bass-2.wav",
+     "at": 0.0,
+     "gain_db": -7
+    }
+   ],
+   "music_cue": "drop",
+   "purpose": "Shell: Winnie starts the bridge game",
+   "overlay": [
+    {
+     "text": "Shell \u00b7 TSOKL Away Day \u00b7 2026",
+     "style": "lower",
+     "start": 0.2,
+     "dur": 2.8,
+     "anim": "slide",
+     "pos": [
+      106,
+      150
+     ]
+    }
+   ],
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "m857ba047",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 24.0,
+   "out": 26.075,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "Shell: FIFA dancing",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
+   "clip": "m11c90001",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 32.0,
+   "out": 34.045,
+   "audio_gain_db": -14,
+   "transition": "whip",
+   "transition_dur": 0.15,
+   "sfx": [
+    {
+     "file": "sfx/sx-whoosh-cinematic.wav",
+     "at": 0.0,
+     "gain_db": -11,
+     "dur": 0.9
+    }
+   ],
+   "purpose": "Shell: ball relay",
+   "zoom": 1.0,
+   "zoom_to": 1.07
+  },
+  {
+   "clip": "ma920f9da",
+   "captions": "none",
+   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
+   "in": 24.0,
+   "out": 26.12,
+   "audio_gain_db": -30,
+   "transition": "flash",
+   "transition_dur": 0.12,
+   "purpose": "Shell: Winnie leads the sharing",
+   "zoom": 1.07,
+   "zoom_to": 1.0
+  },
+  {
    "clip": "m83557ef6",
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
@@ -893,37 +1015,15 @@
      "at": 0.0,
      "gain_db": -7
     }
-   ],
-   "music_cue": "drop"
+   ]
   },
   {
-   "clip": "m42011cfd",
+   "clip": "md1a056d8",
    "captions": "none",
    "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 1.0,
-   "out": 3.15,
-   "audio_gain_db": -14,
-   "transition": "whip",
-   "transition_dur": 0.15,
-   "sfx": [
-    {
-     "file": "sfx/sx-whoosh-cinematic.wav",
-     "at": 0.0,
-     "gain_db": -11,
-     "dur": 0.9
-    }
-   ],
-   "purpose": "Dutch Lady ball game",
-   "zoom": 1.07,
-   "zoom_to": 1.0
-  },
-  {
-   "clip": "m140af23a",
-   "captions": "none",
-   "grade": "eq=contrast=1.09:saturation=1.13:gamma=0.96,colorbalance=rm=0.03:bm=-0.03:rh=0.02:bh=-0.02,unsharp=5:5:0.55,vignette=angle=PI/6",
-   "in": 20.0,
-   "out": 22.12,
-   "audio_gain_db": -14,
+   "in": 0.0,
+   "out": 2.12,
+   "audio_gain_db": -6,
    "transition": "whip",
    "transition_dur": 0.15,
    "sfx": [
@@ -940,7 +1040,7 @@
      "dur": 1.9
     }
    ],
-   "purpose": "SLB room",
+   "purpose": "Shell: the team chant",
    "zoom": 1.0,
    "zoom_to": 1.07
   },

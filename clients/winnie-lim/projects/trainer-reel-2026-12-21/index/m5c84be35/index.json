@@ -1,0 +1,58 @@
+{
+ "probe": {
+  "duration": 6.5,
+  "size": 1854318,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": null,
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 195,
+   "hdr": false
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 6.5
+  }
+ ],
+ "quality": {
+  "frames_decoded": 195,
+  "luma_mean": 50.7,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 6.0
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m5c84be35",
+ "name": "winnie-rooms-l5.mp4",
+ "kind": "video",
+ "sha256": "7ff35476911bc58f4f50681107ea7de34fcd9eec55d2afe40b0b9fc7d7e46425",
+ "indexed": "2026-12-21T08:17:01+00:00"
+}
