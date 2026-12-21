@@ -247,6 +247,25 @@ def mark_duplicates(man):
     return dups
 
 
+def normalize_stills(pr, man):
+    """HEIC/HEIF (iPhone) stills -> JPEG next to the original (kept), so FFmpeg/Pillow can use them. Needs ImageMagick."""
+    done = []
+    for e in man["media"].values():
+        lp = pr.local_file(e)
+        if e["kind"] != "photo" or not lp or lp.suffix.lower() not in (".heic", ".heif") or not lp.exists():
+            continue
+        jpg = lp.with_suffix(".jpg")
+        if not jpg.exists():
+            r = subprocess.run(["convert", f"{lp}[0]", "-auto-orient", "-quality", "92", str(jpg)], capture_output=True, text=True)
+            if r.returncode != 0 or not jpg.exists():
+                e["last_error"] = "HEIC conversion failed: " + r.stderr[-200:]
+                continue
+        e["original_local"] = e["local"]
+        e["local"] = str(jpg.relative_to(pr.dir))
+        done.append(e["id"])
+    return done
+
+
 def cmd_fetch(a):
     pr = active_project(a.project)
     man = pr.manifest()
@@ -273,6 +292,9 @@ def cmd_fetch(a):
                 e["last_error"] = res
                 bad.append((e["name"], res))
     dups = mark_duplicates(man)
+    heic = normalize_stills(pr, man)
+    if heic:
+        print(f"converted {len(heic)} HEIC photo(s) to JPEG (originals kept)")
     pr.save_manifest(man)
     pr.log("fetch", {"ok": ok, "failed": [b[0] for b in bad], "duplicates": dups})
     if dups:
