@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 1980,
+  "h": 3520,
+  "taken": "2023:05:10 10:49:03",
+  "luma_mean": 94.6
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m1eac3737",
+ "name": "IMG_7396.JPG",
+ "kind": "photo",
+ "sha256": "9ffe81b8e17f1318405fd69e2b26ea8997b46714f15f284f8d069fdf47ae8962",
+ "indexed": "2026-12-21T04:37:04+00:00"
+}

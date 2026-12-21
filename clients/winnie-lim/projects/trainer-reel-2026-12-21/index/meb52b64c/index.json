@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 1980,
+  "h": 3520,
+  "taken": "2023:05:10 10:49:02",
+  "luma_mean": 94.9
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "meb52b64c",
+ "name": "IMG_7395.JPG",
+ "kind": "photo",
+ "sha256": "df3f7de7973927790fe2618d4aa78d32b6a19df19b009061db19b5c925e6e7bf",
+ "indexed": "2026-12-21T04:37:04+00:00"
+}

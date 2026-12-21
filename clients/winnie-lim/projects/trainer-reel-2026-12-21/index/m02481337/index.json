@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": "2025:06:19 15:50:41",
+  "luma_mean": 89.5
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m02481337",
+ "name": "IMG_8485.JPG",
+ "kind": "photo",
+ "sha256": "50ec87acbed30a52a5ff6973dc78949b0f35e233356732d0fe75d4c63c0fdc93",
+ "indexed": "2026-12-21T04:35:55+00:00"
+}

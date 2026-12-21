@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4284,
+  "h": 5712,
+  "taken": "2025:06:19 16:04:32",
+  "luma_mean": 81.7
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m8e20cc68",
+ "name": "IMG_8492.JPG",
+ "kind": "photo",
+ "sha256": "d80cf71aa07a553bc0629ab834509cab0fe09b3bda9790baf4595934d6265f0a",
+ "indexed": "2026-12-21T04:35:49+00:00"
+}

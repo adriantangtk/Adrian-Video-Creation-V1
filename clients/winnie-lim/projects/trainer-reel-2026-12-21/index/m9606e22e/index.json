@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4284,
+  "h": 5712,
+  "taken": "2025:06:19 16:02:32",
+  "luma_mean": 95.3
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m9606e22e",
+ "name": "IMG_8489.JPG",
+ "kind": "photo",
+ "sha256": "6f2e21604c176d0ad80c58256eebd9712d464c98117487637015b3f99db88945",
+ "indexed": "2026-12-21T04:35:50+00:00"
+}

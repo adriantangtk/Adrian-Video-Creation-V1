@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 2252,
+  "h": 4000,
+  "taken": "2025:10:23 12:36:33",
+  "luma_mean": 76.5
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "md02787bd",
+ "name": "20251023_123632.jpg",
+ "kind": "photo",
+ "sha256": "f91658a20e61c5f322be5791d786cdecf9f24d76a412ba98d64a2c05968755cd",
+ "indexed": "2026-12-21T04:32:30+00:00"
+}

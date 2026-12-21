@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4284,
+  "h": 5712,
+  "taken": "2025:06:19 16:24:19",
+  "luma_mean": 90.8
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m127679bc",
+ "name": "IMG_8512.JPG",
+ "kind": "photo",
+ "sha256": "256af8a60523a4f267f59ce7cd45b6aa73499bd1c5500d1715b9b7bac82abd94",
+ "indexed": "2026-12-21T04:35:38+00:00"
+}

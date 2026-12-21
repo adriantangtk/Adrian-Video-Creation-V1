@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4284,
+  "h": 5712,
+  "taken": "2025:06:19 16:04:33",
+  "luma_mean": 76.3
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m0d6746e3",
+ "name": "IMG_8493.JPG",
+ "kind": "photo",
+ "sha256": "eeab994d6c08c9d7473cadbcb77cf3e84e9b74764cd6afd4d675e20f7e19f18a",
+ "indexed": "2026-12-21T04:35:48+00:00"
+}

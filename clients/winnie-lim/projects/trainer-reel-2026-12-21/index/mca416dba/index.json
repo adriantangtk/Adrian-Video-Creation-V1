@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3000,
+  "h": 4000,
+  "taken": "2025:10:23 12:48:45",
+  "luma_mean": 109.1
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mca416dba",
+ "name": "20251023_124845.jpg",
+ "kind": "photo",
+ "sha256": "be0bd933dde82b9cf362f81ea01f67f6d44076ff7b247203286c2fe2195896f0",
+ "indexed": "2026-12-21T04:32:51+00:00"
+}

@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 5.1307,
+  "size": 22562391,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-11-14T01:39:52.000000Z",
+  "video": {
+   "codec": "hevc",
+   "w": 2160,
+   "h": 3840,
+   "fps": 30.015,
+   "rotation": -90,
+   "pix_fmt": "yuv420p10le",
+   "frames": 154,
+   "hdr": true
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 5.131
+  }
+ ],
+ "quality": {
+  "frames_decoded": 154,
+  "luma_mean": 567.2,
+  "dark_pct": 0.0,
+  "bright_pct": 100.0,
+  "sat_mean": 17.8,
+  "audio": {
+   "lufs": -10.7,
+   "true_peak": "-0.9",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m11fdb853",
+ "name": "20261114_093945.mp4",
+ "kind": "video",
+ "sha256": "522999ee29be9c6c4a39dc5d751e4b46198bdcdd369b8c95db21b5bfd95ecc37",
+ "indexed": "2026-12-21T04:38:05+00:00"
+}

@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": "2025:06:19 16:04:38",
+  "luma_mean": 76.8
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m61258ae6",
+ "name": "IMG_8497.JPG",
+ "kind": "photo",
+ "sha256": "ec66364c7f4d12445ffb8c60ad7d8b6dd495f01d48673e37c2f463b253b372cc",
+ "indexed": "2026-12-21T04:35:46+00:00"
+}

@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4032,
+  "h": 3024,
+  "taken": "2025:06:19 15:44:19",
+  "luma_mean": 79.2
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m655c0e3c",
+ "name": "IMG_8470.JPG",
+ "kind": "photo",
+ "sha256": "f6915237d02e1bf9960056c06d3f06ea159b2453ca03f9b771cca7d043266f92",
+ "indexed": "2026-12-21T04:36:26+00:00"
+}

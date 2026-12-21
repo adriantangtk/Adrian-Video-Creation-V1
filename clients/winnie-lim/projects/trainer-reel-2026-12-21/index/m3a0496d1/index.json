@@ -1,0 +1,436 @@
+{
+ "probe": {
+  "duration": 135.366667,
+  "size": 406479847,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-11-14T14:07:10.000000Z",
+  "video": {
+   "codec": "hevc",
+   "w": 1920,
+   "h": 1080,
+   "fps": 30.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p10le",
+   "frames": 4061,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.733
+  },
+  {
+   "start": 2.733,
+   "end": 5.033
+  },
+  {
+   "start": 5.033,
+   "end": 9.667
+  },
+  {
+   "start": 9.667,
+   "end": 16.567
+  },
+  {
+   "start": 16.567,
+   "end": 23.567
+  },
+  {
+   "start": 23.567,
+   "end": 25.867
+  },
+  {
+   "start": 25.867,
+   "end": 28.167
+  },
+  {
+   "start": 28.167,
+   "end": 32.767
+  },
+  {
+   "start": 32.767,
+   "end": 35.1
+  },
+  {
+   "start": 35.1,
+   "end": 44.3
+  },
+  {
+   "start": 44.3,
+   "end": 46.6
+  },
+  {
+   "start": 46.6,
+   "end": 48.9
+  },
+  {
+   "start": 48.9,
+   "end": 51.2
+  },
+  {
+   "start": 51.2,
+   "end": 53.533
+  },
+  {
+   "start": 53.533,
+   "end": 55.833
+  },
+  {
+   "start": 55.833,
+   "end": 60.433
+  },
+  {
+   "start": 60.433,
+   "end": 62.6
+  },
+  {
+   "start": 62.6,
+   "end": 65.067
+  },
+  {
+   "start": 65.067,
+   "end": 67.4
+  },
+  {
+   "start": 67.4,
+   "end": 72.633
+  },
+  {
+   "start": 72.633,
+   "end": 75.4
+  },
+  {
+   "start": 75.4,
+   "end": 77.7
+  },
+  {
+   "start": 77.7,
+   "end": 80.0
+  },
+  {
+   "start": 80.0,
+   "end": 82.333
+  },
+  {
+   "start": 82.333,
+   "end": 84.633
+  },
+  {
+   "start": 84.633,
+   "end": 86.933
+  },
+  {
+   "start": 86.933,
+   "end": 89.233
+  },
+  {
+   "start": 89.233,
+   "end": 96.167
+  },
+  {
+   "start": 96.167,
+   "end": 100.8
+  },
+  {
+   "start": 100.8,
+   "end": 103.067
+  },
+  {
+   "start": 103.067,
+   "end": 105.367
+  },
+  {
+   "start": 105.367,
+   "end": 110.0
+  },
+  {
+   "start": 110.0,
+   "end": 112.3
+  },
+  {
+   "start": 112.3,
+   "end": 114.6
+  },
+  {
+   "start": 114.6,
+   "end": 119.2
+  },
+  {
+   "start": 119.2,
+   "end": 123.833
+  },
+  {
+   "start": 123.833,
+   "end": 128.467
+  },
+  {
+   "start": 128.467,
+   "end": 135.367
+  }
+ ],
+ "quality": {
+  "frames_decoded": 4061,
+  "luma_mean": 437.2,
+  "dark_pct": 0.0,
+  "bright_pct": 99.6,
+  "sat_mean": 36.8,
+  "audio": {
+   "lufs": -13.3,
+   "true_peak": "-1.8",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.88,
+   "file": "thumbs/t0002880.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 5.18,
+   "file": "thumbs/t0005180.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 9.82,
+   "file": "thumbs/t0009820.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.72,
+   "file": "thumbs/t0016720.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 23.72,
+   "file": "thumbs/t0023720.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 26.02,
+   "file": "thumbs/t0026020.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 28.0,
+   "file": "thumbs/t0028000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 32.0,
+   "file": "thumbs/t0032000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 35.25,
+   "file": "thumbs/t0035250.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 36.0,
+   "file": "thumbs/t0036000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 40.0,
+   "file": "thumbs/t0040000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 44.0,
+   "file": "thumbs/t0044000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 48.0,
+   "file": "thumbs/t0048000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 49.05,
+   "file": "thumbs/t0049050.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 51.35,
+   "file": "thumbs/t0051350.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 52.0,
+   "file": "thumbs/t0052000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 55.98,
+   "file": "thumbs/t0055980.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 60.0,
+   "file": "thumbs/t0060000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 62.75,
+   "file": "thumbs/t0062750.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 64.0,
+   "file": "thumbs/t0064000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 67.55,
+   "file": "thumbs/t0067550.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 72.0,
+   "file": "thumbs/t0072000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 72.78,
+   "file": "thumbs/t0072780.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 75.55,
+   "file": "thumbs/t0075550.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 80.0,
+   "file": "thumbs/t0080000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 82.48,
+   "file": "thumbs/t0082480.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 84.0,
+   "file": "thumbs/t0084000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 84.78,
+   "file": "thumbs/t0084780.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 88.0,
+   "file": "thumbs/t0088000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 89.38,
+   "file": "thumbs/t0089380.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 92.0,
+   "file": "thumbs/t0092000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 96.0,
+   "file": "thumbs/t0096000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 100.95,
+   "file": "thumbs/t0100950.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 103.22,
+   "file": "thumbs/t0103220.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 104.0,
+   "file": "thumbs/t0104000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 105.52,
+   "file": "thumbs/t0105520.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 110.15,
+   "file": "thumbs/t0110150.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 112.0,
+   "file": "thumbs/t0112000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 114.75,
+   "file": "thumbs/t0114750.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 116.0,
+   "file": "thumbs/t0116000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 120.0,
+   "file": "thumbs/t0120000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 123.98,
+   "file": "thumbs/t0123980.jpg",
+   "why": "scene"
+  },
+  {
+   "t": 128.0,
+   "file": "thumbs/t0128000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 128.62,
+   "file": "thumbs/t0128620.jpg",
+   "why": "scene"
+  }
+ ],
+ "id": "m3a0496d1",
+ "name": "20261114_220709_787.mp4",
+ "kind": "video",
+ "sha256": "13c98084e9434a1cfd4070d6098771c0a53d71add30fad828b06e81fcf534f6d",
+ "indexed": "2026-12-21T04:39:03+00:00"
+}

@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": null,
+  "luma_mean": 95.4
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m5a3caac9",
+ "name": "IMG_5718.HEIC",
+ "kind": "photo",
+ "sha256": "9a07d30f9c7737d35dd728180c637942c4841e741f4ca9c320379f9c2ac1b9c9",
+ "indexed": "2026-12-21T04:36:27+00:00"
+}

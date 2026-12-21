@@ -1,0 +1,147 @@
+{
+ "probe": {
+  "duration": 19.824867,
+  "size": 86524067,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2026-11-14T01:22:34.000000Z",
+  "video": {
+   "codec": "hevc",
+   "w": 2160,
+   "h": 3840,
+   "fps": 30.013,
+   "rotation": -90,
+   "pix_fmt": "yuv420p10le",
+   "frames": 595,
+   "hdr": true
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 19.825
+  }
+ ],
+ "quality": {
+  "frames_decoded": 595,
+  "luma_mean": 587.8,
+  "dark_pct": 0.0,
+  "bright_pct": 100.0,
+  "sat_mean": 22.5,
+  "audio": {
+   "lufs": -35.9,
+   "true_peak": "-18.2",
+   "silences": [
+    [
+     0.63,
+     1.02
+    ],
+    [
+     1.65,
+     2.2
+    ],
+    [
+     4.87,
+     5.29
+    ],
+    [
+     5.4,
+     6.07
+    ],
+    [
+     6.09,
+     6.65
+    ],
+    [
+     7.56,
+     9.07
+    ],
+    [
+     9.19,
+     10.58
+    ],
+    [
+     10.75,
+     11.15
+    ],
+    [
+     11.63,
+     12.03
+    ],
+    [
+     13.28,
+     13.69
+    ],
+    [
+     14.61,
+     15.07
+    ],
+    [
+     15.98,
+     16.89
+    ]
+   ]
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 18.0,
+   "file": "thumbs/t0018000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m21eab119",
+ "name": "20261114_092212.mp4",
+ "kind": "video",
+ "sha256": "db876719b0b836c96717a7d5deee3fa7702fc4f8c77518a613970689aa5bccc3",
+ "indexed": "2026-12-21T04:38:19+00:00"
+}

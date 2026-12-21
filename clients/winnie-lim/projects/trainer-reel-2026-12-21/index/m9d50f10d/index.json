@@ -1,0 +1,68 @@
+{
+ "probe": {
+  "duration": 6.171667,
+  "size": 6458295,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2025-06-19T09:06:39.000000Z",
+  "video": {
+   "codec": "hevc",
+   "w": 1080,
+   "h": 1920,
+   "fps": 29.976,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 185,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 44100,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 6.172
+  }
+ ],
+ "quality": {
+  "frames_decoded": 185,
+  "luma_mean": 92.6,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 13.6,
+  "audio": {
+   "lufs": -16.5,
+   "true_peak": "-2.3",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m9d50f10d",
+ "name": "IMG_5717.MOV",
+ "kind": "video",
+ "sha256": "b005e0eb97a4b9aa8d72f91b68ff01d5ca7af38ca2c25f20c0d7cc8abea9a277",
+ "indexed": "2026-12-21T04:34:47+00:00"
+}

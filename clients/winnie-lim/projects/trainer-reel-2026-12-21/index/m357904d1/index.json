@@ -1,0 +1,123 @@
+{
+ "probe": {
+  "duration": 27.145,
+  "size": 81662346,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2025-06-19T08:52:48.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 1080,
+   "h": 1920,
+   "fps": 59.971,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 1628,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 27.145
+  }
+ ],
+ "quality": {
+  "frames_decoded": 1628,
+  "luma_mean": 102.6,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 13.6,
+  "audio": {
+   "lufs": -16.6,
+   "true_peak": "-0.9",
+   "silences": [
+    [
+     8.27,
+     9.09
+    ]
+   ]
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 6.0,
+   "file": "thumbs/t0006000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 8.0,
+   "file": "thumbs/t0008000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 10.0,
+   "file": "thumbs/t0010000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 12.0,
+   "file": "thumbs/t0012000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 14.0,
+   "file": "thumbs/t0014000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 16.0,
+   "file": "thumbs/t0016000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 18.0,
+   "file": "thumbs/t0018000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 20.0,
+   "file": "thumbs/t0020000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 22.0,
+   "file": "thumbs/t0022000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 24.0,
+   "file": "thumbs/t0024000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 26.0,
+   "file": "thumbs/t0026000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m357904d1",
+ "name": "IMG_8517.MOV",
+ "kind": "video",
+ "sha256": "204a6be53cc6fad3554ee1b4b22e3b6e0dbbacea859847293b8fab460d553f51",
+ "indexed": "2026-12-21T04:35:26+00:00"
+}

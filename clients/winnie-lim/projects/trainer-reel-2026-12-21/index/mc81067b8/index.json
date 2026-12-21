@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": "2025:06:19 16:24:26",
+  "luma_mean": 60.3
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mc81067b8",
+ "name": "IMG_8513.JPG",
+ "kind": "photo",
+ "sha256": "3d7af67ff12d168f19e16ea61f5073964cff0f16ce64b4a0f27829418c824c61",
+ "indexed": "2026-12-21T04:35:38+00:00"
+}

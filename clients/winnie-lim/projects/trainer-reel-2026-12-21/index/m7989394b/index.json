@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4032,
+  "h": 3024,
+  "taken": "2023:05:10 11:10:01",
+  "luma_mean": 64.1
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m7989394b",
+ "name": "IMG_7426.JPG",
+ "kind": "photo",
+ "sha256": "aa5fe0d22ce300d0507b7bf44d1d2a8223d2a8d28473f1b57bcc52c0c54aabc2",
+ "indexed": "2026-12-21T04:37:03+00:00"
+}

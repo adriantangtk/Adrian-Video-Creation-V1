@@ -1,0 +1,140 @@
+{
+ "model": "small.en",
+ "words": [
+  {
+   "w": "I",
+   "s": 0.56,
+   "e": 2.0
+  },
+  {
+   "w": "think",
+   "s": 2.0,
+   "e": 2.41
+  },
+  {
+   "w": "that",
+   "s": 2.41,
+   "e": 2.74
+  },
+  {
+   "w": "I",
+   "s": 2.74,
+   "e": 2.82
+  },
+  {
+   "w": "will",
+   "s": 2.82,
+   "e": 3.15
+  },
+  {
+   "w": "tell",
+   "s": 3.15,
+   "e": 3.48
+  },
+  {
+   "w": "you",
+   "s": 3.48,
+   "e": 3.73
+  },
+  {
+   "w": "why",
+   "s": 3.73,
+   "e": 4.0
+  },
+  {
+   "w": "Yis",
+   "s": 4.0,
+   "e": 4.24
+  },
+  {
+   "w": "a",
+   "s": 4.24,
+   "e": 4.56
+  },
+  {
+   "w": "four",
+   "s": 4.56,
+   "e": 4.69
+  },
+  {
+   "w": "equally,",
+   "s": 4.69,
+   "e": 4.95
+  },
+  {
+   "w": "five",
+   "s": 5.0,
+   "e": 5.58
+  },
+  {
+   "w": "equally",
+   "s": 5.63,
+   "e": 6.0
+  },
+  {
+   "w": "distributed,",
+   "s": 6.0,
+   "e": 7.0
+  },
+  {
+   "w": "okay?",
+   "s": 7.0,
+   "e": 7.16
+  },
+  {
+   "w": "So,",
+   "s": 7.16,
+   "e": 7.31
+  },
+  {
+   "w": "So,",
+   "s": 7.16,
+   "e": 7.31
+  },
+  {
+   "w": "if",
+   "s": 7.31,
+   "e": 7.46
+  },
+  {
+   "w": "I'm",
+   "s": 7.55,
+   "e": 7.7
+  },
+  {
+   "w": "going",
+   "s": 7.7,
+   "e": 8.09
+  },
+  {
+   "w": "to",
+   "s": 8.09,
+   "e": 8.23
+  },
+  {
+   "w": "proceed,",
+   "s": 8.25,
+   "e": 9.0
+  },
+  {
+   "w": "right?",
+   "s": 9.0,
+   "e": 9.3
+  }
+ ],
+ "segments": [
+  {
+   "s": 0.56,
+   "e": 7.16,
+   "text": "I think that I will tell you why Yis a four equally, five equally distributed, okay?"
+  },
+  {
+   "s": 7.16,
+   "e": 9.3,
+   "text": "So, So, if I'm going to proceed, right?"
+  }
+ ],
+ "made": "2026-12-21T04:39:40+00:00",
+ "dropped_as_hallucination": [],
+ "note": "machine transcript: verify names and quotes before use"
+}

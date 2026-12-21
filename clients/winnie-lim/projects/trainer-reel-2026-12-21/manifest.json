@@ -11,12 +11,15 @@
    "size": "2588744",
    "modified": "2025-10-24T01:57:40.792Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8571cfc1.jpg",
    "sha256": "f10b2765abd205977c99e066ce6b846f375d1423848f54016378bf5ab54b9d79",
-   "downloaded": "2026-12-21T04:29:32+00:00"
+   "downloaded": "2026-12-21T04:29:32+00:00",
+   "stages": {
+    "index": "f10b2765abd205977c99e066ce6b846f375d1423848f54016378bf5ab54b9d79"
+   }
   },
   "ma1f0c522": {
    "id": "ma1f0c522",
@@ -29,12 +32,15 @@
    "size": "2717942",
    "modified": "2025-10-24T01:57:40.633Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/ma1f0c522.jpg",
    "sha256": "ec1ad893658d52e8be5a818cef230ca3ad386a7ea615bb22606e9f4eb03b667c",
-   "downloaded": "2026-12-21T04:29:32+00:00"
+   "downloaded": "2026-12-21T04:29:32+00:00",
+   "stages": {
+    "index": "ec1ad893658d52e8be5a818cef230ca3ad386a7ea615bb22606e9f4eb03b667c"
+   }
   },
   "mddeb7acc": {
    "id": "mddeb7acc",
@@ -47,12 +53,15 @@
    "size": "2543426",
    "modified": "2025-10-24T01:57:40.489Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mddeb7acc.jpg",
    "sha256": "23b784d0611f834ea2cd9780b95ae543fc308734e455d6f06669f713454c8caa",
-   "downloaded": "2026-12-21T04:29:32+00:00"
+   "downloaded": "2026-12-21T04:29:32+00:00",
+   "stages": {
+    "index": "23b784d0611f834ea2cd9780b95ae543fc308734e455d6f06669f713454c8caa"
+   }
   },
   "md56f129a": {
    "id": "md56f129a",
@@ -65,12 +74,15 @@
    "size": "2549519",
    "modified": "2025-10-24T01:57:40.304Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/md56f129a.jpg",
    "sha256": "29e1bf7b923351628d4a2dc52ddc593561cfca4b6ba3cab1cb579364c03b768c",
-   "downloaded": "2026-12-21T04:29:34+00:00"
+   "downloaded": "2026-12-21T04:29:34+00:00",
+   "stages": {
+    "index": "29e1bf7b923351628d4a2dc52ddc593561cfca4b6ba3cab1cb579364c03b768c"
+   }
   },
   "m2a90866e": {
    "id": "m2a90866e",
@@ -83,12 +95,16 @@
    "size": "50550198",
    "modified": "2025-10-24T01:57:40.160Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m2a90866e.mp4",
    "sha256": "2faf75f1a5aa43abc12393760dfc5dfed26dc0c58d2ffe999b5d1f2f99469049",
-   "downloaded": "2026-12-21T04:29:37+00:00"
+   "downloaded": "2026-12-21T04:29:37+00:00",
+   "stages": {
+    "index": "2faf75f1a5aa43abc12393760dfc5dfed26dc0c58d2ffe999b5d1f2f99469049",
+    "transcribe": "2faf75f1a5aa43abc12393760dfc5dfed26dc0c58d2ffe999b5d1f2f99469049"
+   }
   },
   "m3e0a9026": {
    "id": "m3e0a9026",
@@ -101,12 +117,16 @@
    "size": "81267202",
    "modified": "2025-10-24T01:57:39.932Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m3e0a9026.mp4",
    "sha256": "41777692d997568d490201dac4d0cdfcd95411b28fd8139a4a3bc57df7a7c2f6",
-   "downloaded": "2026-12-21T04:29:39+00:00"
+   "downloaded": "2026-12-21T04:29:39+00:00",
+   "stages": {
+    "index": "41777692d997568d490201dac4d0cdfcd95411b28fd8139a4a3bc57df7a7c2f6",
+    "transcribe": "41777692d997568d490201dac4d0cdfcd95411b28fd8139a4a3bc57df7a7c2f6"
+   }
   },
   "m21c41e09": {
    "id": "m21c41e09",
@@ -119,12 +139,15 @@
    "size": "1696083",
    "modified": "2025-10-24T01:57:39.576Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m21c41e09.jpg",
    "sha256": "d191cf1ef9e775971ea05fd3445f7f6915f81762d8325fa23c21252c8c7825c4",
-   "downloaded": "2026-12-21T04:29:39+00:00"
+   "downloaded": "2026-12-21T04:29:39+00:00",
+   "stages": {
+    "index": "d191cf1ef9e775971ea05fd3445f7f6915f81762d8325fa23c21252c8c7825c4"
+   }
   },
   "mf824c2d4": {
    "id": "mf824c2d4",
@@ -137,12 +160,16 @@
    "size": "17013021",
    "modified": "2025-10-24T01:57:39.401Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mf824c2d4.mp4",
    "sha256": "6900b53d98c72225fb8b65a50ddb23fcd664444ddd8c61ee0ae9d10578667a04",
-   "downloaded": "2026-12-21T04:29:39+00:00"
+   "downloaded": "2026-12-21T04:29:39+00:00",
+   "stages": {
+    "index": "6900b53d98c72225fb8b65a50ddb23fcd664444ddd8c61ee0ae9d10578667a04",
+    "transcribe": "6900b53d98c72225fb8b65a50ddb23fcd664444ddd8c61ee0ae9d10578667a04"
+   }
   },
   "m44000d93": {
    "id": "m44000d93",
@@ -155,12 +182,16 @@
    "size": "121948163",
    "modified": "2025-10-24T01:57:39.165Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m44000d93.mp4",
    "sha256": "299fbaff5be1fbf0ecc1e0c33a5c9b59398d4714fd2ae7b7779ed1664296881d",
-   "downloaded": "2026-12-21T04:29:43+00:00"
+   "downloaded": "2026-12-21T04:29:43+00:00",
+   "stages": {
+    "index": "299fbaff5be1fbf0ecc1e0c33a5c9b59398d4714fd2ae7b7779ed1664296881d",
+    "transcribe": "299fbaff5be1fbf0ecc1e0c33a5c9b59398d4714fd2ae7b7779ed1664296881d"
+   }
   },
   "m356cc613": {
    "id": "m356cc613",
@@ -173,12 +204,15 @@
    "size": "7187806",
    "modified": "2025-10-24T01:57:38.507Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m356cc613.mp4",
    "sha256": "2af7672a6a9b198347c90f39b49c2e534546e545d12bfec768ac4eae43776f2e",
-   "downloaded": "2026-12-21T04:29:43+00:00"
+   "downloaded": "2026-12-21T04:29:43+00:00",
+   "stages": {
+    "index": "2af7672a6a9b198347c90f39b49c2e534546e545d12bfec768ac4eae43776f2e"
+   }
   },
   "maa1515da": {
    "id": "maa1515da",
@@ -191,12 +225,15 @@
    "size": "28466691",
    "modified": "2025-10-24T01:57:38.229Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/maa1515da.mp4",
    "sha256": "f55982961e22e34c974748f42d55754622de67aedd10197b3f441aa662111488",
-   "downloaded": "2026-12-21T04:29:43+00:00"
+   "downloaded": "2026-12-21T04:29:43+00:00",
+   "stages": {
+    "index": "f55982961e22e34c974748f42d55754622de67aedd10197b3f441aa662111488"
+   }
   },
   "mb4e9b907": {
    "id": "mb4e9b907",
@@ -209,12 +246,15 @@
    "size": "30404627",
    "modified": "2025-10-24T01:57:37.940Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mb4e9b907.mp4",
    "sha256": "00966458a06f76c4df57d08cbe9047bd24f4a63e880f8b8c49fd3feb9c6c6ee3",
-   "downloaded": "2026-12-21T04:29:43+00:00"
+   "downloaded": "2026-12-21T04:29:43+00:00",
+   "stages": {
+    "index": "00966458a06f76c4df57d08cbe9047bd24f4a63e880f8b8c49fd3feb9c6c6ee3"
+   }
   },
   "m4b7c820b": {
    "id": "m4b7c820b",
@@ -227,12 +267,15 @@
    "size": "10699302",
    "modified": "2025-10-24T01:57:37.721Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m4b7c820b.mp4",
    "sha256": "ff0a78415041e497a66175db4b4052455867a8248fecf0dd69b21863ab693637",
-   "downloaded": "2026-12-21T04:29:43+00:00"
+   "downloaded": "2026-12-21T04:29:43+00:00",
+   "stages": {
+    "index": "ff0a78415041e497a66175db4b4052455867a8248fecf0dd69b21863ab693637"
+   }
   },
   "m366f3b39": {
    "id": "m366f3b39",
@@ -245,12 +288,15 @@
    "size": "75583336",
    "modified": "2025-10-24T01:57:37.567Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m366f3b39.mp4",
    "sha256": "4ef9531b3d5946ab07bb332365ab5a12adb5590c5d37c39e7845e88ba4fb7377",
-   "downloaded": "2026-12-21T04:29:48+00:00"
+   "downloaded": "2026-12-21T04:29:48+00:00",
+   "stages": {
+    "index": "4ef9531b3d5946ab07bb332365ab5a12adb5590c5d37c39e7845e88ba4fb7377"
+   }
   },
   "m00cfe78c": {
    "id": "m00cfe78c",
@@ -263,12 +309,15 @@
    "size": "3109419",
    "modified": "2025-10-24T01:57:37.115Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m00cfe78c.jpg",
    "sha256": "a5cd66505c5b55c69c43a2efdf35987a641573a9ee1248b4f977c234c3d3e6ef",
-   "downloaded": "2026-12-21T04:29:48+00:00"
+   "downloaded": "2026-12-21T04:29:48+00:00",
+   "stages": {
+    "index": "a5cd66505c5b55c69c43a2efdf35987a641573a9ee1248b4f977c234c3d3e6ef"
+   }
   },
   "mfa9fac12": {
    "id": "mfa9fac12",
@@ -281,12 +330,15 @@
    "size": "11897763",
    "modified": "2025-10-24T01:57:37.013Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mfa9fac12.mp4",
    "sha256": "3872d74b72c735df030a36bc71eada32ee9c07c6b223c3a543dffadffafcd6d7",
-   "downloaded": "2026-12-21T04:29:48+00:00"
+   "downloaded": "2026-12-21T04:29:48+00:00",
+   "stages": {
+    "index": "3872d74b72c735df030a36bc71eada32ee9c07c6b223c3a543dffadffafcd6d7"
+   }
   },
   "md02787bd": {
    "id": "md02787bd",
@@ -299,12 +351,15 @@
    "size": "2201503",
    "modified": "2025-10-24T01:57:36.897Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/md02787bd.jpg",
    "sha256": "f91658a20e61c5f322be5791d786cdecf9f24d76a412ba98d64a2c05968755cd",
-   "downloaded": "2026-12-21T04:29:48+00:00"
+   "downloaded": "2026-12-21T04:29:48+00:00",
+   "stages": {
+    "index": "f91658a20e61c5f322be5791d786cdecf9f24d76a412ba98d64a2c05968755cd"
+   }
   },
   "m01815f82": {
    "id": "m01815f82",
@@ -317,12 +372,15 @@
    "size": "103891719",
    "modified": "2025-10-24T01:57:36.794Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m01815f82.mp4",
    "sha256": "78d4df53e3d471e6930b9170a5b6240b32fca98eee39b53b3670fd015461451c",
-   "downloaded": "2026-12-21T04:29:53+00:00"
+   "downloaded": "2026-12-21T04:29:53+00:00",
+   "stages": {
+    "index": "78d4df53e3d471e6930b9170a5b6240b32fca98eee39b53b3670fd015461451c"
+   }
   },
   "m218311eb": {
    "id": "m218311eb",
@@ -335,12 +393,15 @@
    "size": "17937141",
    "modified": "2025-10-24T01:57:36.495Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m218311eb.mp4",
    "sha256": "c4025e935306bb057cc3fb162ec1dd9c5a2c9baf45416177a610eed661e0fe10",
-   "downloaded": "2026-12-21T04:29:53+00:00"
+   "downloaded": "2026-12-21T04:29:53+00:00",
+   "stages": {
+    "index": "c4025e935306bb057cc3fb162ec1dd9c5a2c9baf45416177a610eed661e0fe10"
+   }
   },
   "mfe0e26c9": {
    "id": "mfe0e26c9",
@@ -353,12 +414,15 @@
    "size": "2627157",
    "modified": "2025-10-24T01:57:36.346Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mfe0e26c9.jpg",
    "sha256": "f9e0362e9c9494eee5a15888c41d5d415942f312e48eceeaf656aa8ccbece3b7",
-   "downloaded": "2026-12-21T04:29:53+00:00"
+   "downloaded": "2026-12-21T04:29:53+00:00",
+   "stages": {
+    "index": "f9e0362e9c9494eee5a15888c41d5d415942f312e48eceeaf656aa8ccbece3b7"
+   }
   },
   "m14275f72": {
    "id": "m14275f72",
@@ -371,12 +435,15 @@
    "size": "2638571",
    "modified": "2025-10-24T01:57:36.256Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m14275f72.jpg",
    "sha256": "1e63b0ded97ecc917a7963c458ddc599aaab55bcfff751b75d46c58046accad3",
-   "downloaded": "2026-12-21T04:29:53+00:00"
+   "downloaded": "2026-12-21T04:29:53+00:00",
+   "stages": {
+    "index": "1e63b0ded97ecc917a7963c458ddc599aaab55bcfff751b75d46c58046accad3"
+   }
   },
   "m5ebc6d3a": {
    "id": "m5ebc6d3a",
@@ -389,12 +456,15 @@
    "size": "37283715",
    "modified": "2025-10-24T01:57:36.166Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m5ebc6d3a.mp4",
    "sha256": "a9a384c7b750d3f5e09ad16e306db3e4f35088fe7f9034843527a95abd8b50c1",
-   "downloaded": "2026-12-21T04:29:53+00:00"
+   "downloaded": "2026-12-21T04:29:53+00:00",
+   "stages": {
+    "index": "a9a384c7b750d3f5e09ad16e306db3e4f35088fe7f9034843527a95abd8b50c1"
+   }
   },
   "mf29fdf75": {
    "id": "mf29fdf75",
@@ -407,12 +477,15 @@
    "size": "7781086",
    "modified": "2025-10-24T01:57:36.003Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mf29fdf75.mp4",
    "sha256": "b81befd02fbecf452b17d6e9f864430d3a4d5561206635bbabf33d7a155b93c9",
-   "downloaded": "2026-12-21T04:29:53+00:00"
+   "downloaded": "2026-12-21T04:29:53+00:00",
+   "stages": {
+    "index": "b81befd02fbecf452b17d6e9f864430d3a4d5561206635bbabf33d7a155b93c9"
+   }
   },
   "mca416dba": {
    "id": "mca416dba",
@@ -425,12 +498,15 @@
    "size": "2946055",
    "modified": "2025-10-24T01:57:35.881Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mca416dba.jpg",
    "sha256": "be0bd933dde82b9cf362f81ea01f67f6d44076ff7b247203286c2fe2195896f0",
-   "downloaded": "2026-12-21T04:29:53+00:00"
+   "downloaded": "2026-12-21T04:29:53+00:00",
+   "stages": {
+    "index": "be0bd933dde82b9cf362f81ea01f67f6d44076ff7b247203286c2fe2195896f0"
+   }
   },
   "m16ed6fc2": {
    "id": "m16ed6fc2",
@@ -443,12 +519,15 @@
    "size": "23188893",
    "modified": "2025-10-24T01:57:35.784Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m16ed6fc2.mp4",
    "sha256": "a9bf2e78b983d1610fdf13f5e0ddcf4abf54563bf459027eff2de02770a1bb5b",
-   "downloaded": "2026-12-21T04:29:55+00:00"
+   "downloaded": "2026-12-21T04:29:55+00:00",
+   "stages": {
+    "index": "a9bf2e78b983d1610fdf13f5e0ddcf4abf54563bf459027eff2de02770a1bb5b"
+   }
   },
   "m9d551686": {
    "id": "m9d551686",
@@ -461,12 +540,15 @@
    "size": "149244234",
    "modified": "2025-10-24T01:57:35.605Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m9d551686.mp4",
    "sha256": "72832b97bc310c501d2b8a1e0b663c0ab341f620c59863ed80ff806a932d7150",
-   "downloaded": "2026-12-21T04:29:59+00:00"
+   "downloaded": "2026-12-21T04:29:59+00:00",
+   "stages": {
+    "index": "72832b97bc310c501d2b8a1e0b663c0ab341f620c59863ed80ff806a932d7150"
+   }
   },
   "m339073b0": {
    "id": "m339073b0",
@@ -479,12 +561,15 @@
    "size": "3213612",
    "modified": "2025-10-24T01:57:35.127Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m339073b0.jpg",
    "sha256": "45b8b516b12327396656e14b63ac2a2c00e1cdca33be528b81fb63312bb4f646",
-   "downloaded": "2026-12-21T04:29:59+00:00"
+   "downloaded": "2026-12-21T04:29:59+00:00",
+   "stages": {
+    "index": "45b8b516b12327396656e14b63ac2a2c00e1cdca33be528b81fb63312bb4f646"
+   }
   },
   "m72a231ec": {
    "id": "m72a231ec",
@@ -497,12 +582,15 @@
    "size": "35488609",
    "modified": "2025-10-24T01:57:34.993Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m72a231ec.mp4",
    "sha256": "6d9eba6c5fba73b44e99482eb974fc0a02339de95dbb3a113e15ac8583f97d5b",
-   "downloaded": "2026-12-21T04:29:59+00:00"
+   "downloaded": "2026-12-21T04:29:59+00:00",
+   "stages": {
+    "index": "6d9eba6c5fba73b44e99482eb974fc0a02339de95dbb3a113e15ac8583f97d5b"
+   }
   },
   "m172bfaed": {
    "id": "m172bfaed",
@@ -515,12 +603,15 @@
    "size": "39744701",
    "modified": "2025-10-24T01:57:34.816Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m172bfaed.mp4",
    "sha256": "a809aba1527a1eff4bb99d33204b74c7fff097adb9c5ea37538cd6549ba1df1a",
-   "downloaded": "2026-12-21T04:29:59+00:00"
+   "downloaded": "2026-12-21T04:29:59+00:00",
+   "stages": {
+    "index": "a809aba1527a1eff4bb99d33204b74c7fff097adb9c5ea37538cd6549ba1df1a"
+   }
   },
   "m43de861d": {
    "id": "m43de861d",
@@ -533,12 +624,15 @@
    "size": "112792129",
    "modified": "2025-10-24T01:57:34.599Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m43de861d.mp4",
    "sha256": "0b61de57eaa0a14cd2db83e55767f22555d0514d349a59666e65cb8d313d56b9",
-   "downloaded": "2026-12-21T04:30:04+00:00"
+   "downloaded": "2026-12-21T04:30:04+00:00",
+   "stages": {
+    "index": "0b61de57eaa0a14cd2db83e55767f22555d0514d349a59666e65cb8d313d56b9"
+   }
   },
   "me1863144": {
    "id": "me1863144",
@@ -551,12 +645,15 @@
    "size": "112688411",
    "modified": "2025-10-24T01:57:34.214Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/me1863144.mp4",
    "sha256": "a820c865cab39723c0e384069d5794c9f14a4bcea6e0d498d2f5485184382a0e",
-   "downloaded": "2026-12-21T04:30:04+00:00"
+   "downloaded": "2026-12-21T04:30:04+00:00",
+   "stages": {
+    "index": "a820c865cab39723c0e384069d5794c9f14a4bcea6e0d498d2f5485184382a0e"
+   }
   },
   "me9bba56f": {
    "id": "me9bba56f",
@@ -569,12 +666,15 @@
    "size": "2852009",
    "modified": "2025-10-24T01:57:33.879Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/me9bba56f.jpg",
    "sha256": "542906f10b959139538919adb5118e33f53a5b824204444397cddf207eae5426",
-   "downloaded": "2026-12-21T04:30:04+00:00"
+   "downloaded": "2026-12-21T04:30:04+00:00",
+   "stages": {
+    "index": "542906f10b959139538919adb5118e33f53a5b824204444397cddf207eae5426"
+   }
   },
   "m6134337e": {
    "id": "m6134337e",
@@ -587,12 +687,15 @@
    "size": "81699783",
    "modified": "2025-10-24T01:57:33.746Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m6134337e.mp4",
    "sha256": "790205079d41326ae6f174f0049bee8370ed0d66af37e36626750f8602ea41b8",
-   "downloaded": "2026-12-21T04:30:07+00:00"
+   "downloaded": "2026-12-21T04:30:07+00:00",
+   "stages": {
+    "index": "790205079d41326ae6f174f0049bee8370ed0d66af37e36626750f8602ea41b8"
+   }
   },
   "m06c89c64": {
    "id": "m06c89c64",
@@ -605,12 +708,15 @@
    "size": "2421279",
    "modified": "2025-10-24T01:57:33.475Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m06c89c64.jpg",
    "sha256": "8579500f509b6ae6fca74860a9ea60ae4f93d12b5913b1006da3e46e2937756a",
-   "downloaded": "2026-12-21T04:30:07+00:00"
+   "downloaded": "2026-12-21T04:30:07+00:00",
+   "stages": {
+    "index": "8579500f509b6ae6fca74860a9ea60ae4f93d12b5913b1006da3e46e2937756a"
+   }
   },
   "m2468d824": {
    "id": "m2468d824",
@@ -623,12 +729,15 @@
    "size": "3068805",
    "modified": "2025-10-24T01:57:33.374Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m2468d824.jpg",
    "sha256": "5c7eb8b90e90d8f2a6a161908345cca505dc9adc5412013bdd761571eacd13c1",
-   "downloaded": "2026-12-21T04:30:07+00:00"
+   "downloaded": "2026-12-21T04:30:07+00:00",
+   "stages": {
+    "index": "5c7eb8b90e90d8f2a6a161908345cca505dc9adc5412013bdd761571eacd13c1"
+   }
   },
   "m8eac1fd6": {
    "id": "m8eac1fd6",
@@ -641,12 +750,15 @@
    "size": "22923574",
    "modified": "2025-10-24T01:57:33.222Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8eac1fd6.mp4",
    "sha256": "f44155197f70349168054833a4ac5beeee752fefc0c1557190ef2423e6ad5f30",
-   "downloaded": "2026-12-21T04:30:08+00:00"
+   "downloaded": "2026-12-21T04:30:08+00:00",
+   "stages": {
+    "index": "f44155197f70349168054833a4ac5beeee752fefc0c1557190ef2423e6ad5f30"
+   }
   },
   "m1cfc6f08": {
    "id": "m1cfc6f08",
@@ -675,12 +787,15 @@
    "size": "131900669",
    "modified": "2025-10-23T07:53:18.914Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mdb0793c4.mp4",
    "sha256": "3e18ad36abcb5ffb05f1f68f8eea7e5250e5f340ba39cbf26bf45591dcdcf99b",
-   "downloaded": "2026-12-21T04:30:14+00:00"
+   "downloaded": "2026-12-21T04:30:14+00:00",
+   "stages": {
+    "index": "3e18ad36abcb5ffb05f1f68f8eea7e5250e5f340ba39cbf26bf45591dcdcf99b"
+   }
   },
   "m58b7920f": {
    "id": "m58b7920f",
@@ -693,12 +808,15 @@
    "size": "70765473",
    "modified": "2025-10-23T07:46:38.835Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m58b7920f.mp4",
    "sha256": "022eb7d27e127fe00c494fff7179e03122787621f589004c7590ba1e1e314975",
-   "downloaded": "2026-12-21T04:30:14+00:00"
+   "downloaded": "2026-12-21T04:30:14+00:00",
+   "stages": {
+    "index": "022eb7d27e127fe00c494fff7179e03122787621f589004c7590ba1e1e314975"
+   }
   },
   "m140af23a": {
    "id": "m140af23a",
@@ -711,12 +829,15 @@
    "size": "151517981",
    "modified": "2025-10-23T07:45:11.970Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m140af23a.mp4",
    "sha256": "214d9fe2cd6113153da307ce74a014e16d091040fdce88abac15d49763534a6e",
-   "downloaded": "2026-12-21T04:30:14+00:00"
+   "downloaded": "2026-12-21T04:30:14+00:00",
+   "stages": {
+    "index": "214d9fe2cd6113153da307ce74a014e16d091040fdce88abac15d49763534a6e"
+   }
   },
   "m04eb8a03": {
    "id": "m04eb8a03",
@@ -729,12 +850,15 @@
    "size": "11708487",
    "modified": "2025-06-20T03:38:45.099Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m04eb8a03.mov",
    "sha256": "f3fd90c9bafefad6500f704065a2583a6ba962c80ed21e77d423cd9ca45ac170",
-   "downloaded": "2026-12-21T04:30:14+00:00"
+   "downloaded": "2026-12-21T04:30:14+00:00",
+   "stages": {
+    "index": "f3fd90c9bafefad6500f704065a2583a6ba962c80ed21e77d423cd9ca45ac170"
+   }
   },
   "m91c7ca48": {
    "id": "m91c7ca48",
@@ -747,12 +871,15 @@
    "size": "8962453",
    "modified": "2025-06-20T03:38:38.024Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m91c7ca48.mov",
    "sha256": "32abf6908f6d71c55bc2659570692f385b46710cc673a35881445aee6938eb04",
-   "downloaded": "2026-12-21T04:30:15+00:00"
+   "downloaded": "2026-12-21T04:30:15+00:00",
+   "stages": {
+    "index": "32abf6908f6d71c55bc2659570692f385b46710cc673a35881445aee6938eb04"
+   }
   },
   "m927d8c86": {
    "id": "m927d8c86",
@@ -765,12 +892,15 @@
    "size": "7812238",
    "modified": "2025-06-20T03:38:31.716Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m927d8c86.mov",
    "sha256": "0a8ab2e560cf1250ac0e200c27f52ca6278d7c7e9f7edeee075ec8a75156c7fe",
-   "downloaded": "2026-12-21T04:30:15+00:00"
+   "downloaded": "2026-12-21T04:30:15+00:00",
+   "stages": {
+    "index": "0a8ab2e560cf1250ac0e200c27f52ca6278d7c7e9f7edeee075ec8a75156c7fe"
+   }
   },
   "m854f79db": {
    "id": "m854f79db",
@@ -783,12 +913,15 @@
    "size": "7665414",
    "modified": "2025-06-20T03:38:26.165Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m854f79db.mov",
    "sha256": "e40b71853c31495aece3b5ec4fad870c414c4e307a8c9cc4a2e1fceeb059ff4e",
-   "downloaded": "2026-12-21T04:30:16+00:00"
+   "downloaded": "2026-12-21T04:30:16+00:00",
+   "stages": {
+    "index": "e40b71853c31495aece3b5ec4fad870c414c4e307a8c9cc4a2e1fceeb059ff4e"
+   }
   },
   "m9d50f10d": {
    "id": "m9d50f10d",
@@ -801,12 +934,15 @@
    "size": "6458295",
    "modified": "2025-06-20T03:38:20.538Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m9d50f10d.mov",
    "sha256": "b005e0eb97a4b9aa8d72f91b68ff01d5ca7af38ca2c25f20c0d7cc8abea9a277",
-   "downloaded": "2026-12-21T04:30:17+00:00"
+   "downloaded": "2026-12-21T04:30:17+00:00",
+   "stages": {
+    "index": "b005e0eb97a4b9aa8d72f91b68ff01d5ca7af38ca2c25f20c0d7cc8abea9a277"
+   }
   },
   "m72c6caa0": {
    "id": "m72c6caa0",
@@ -819,12 +955,15 @@
    "size": "6281565",
    "modified": "2025-06-20T03:38:14.645Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m72c6caa0.mov",
    "sha256": "33886affc5494b63f1098fc7c0fda1f97b72581d679b2007b1d75701d47a4014",
-   "downloaded": "2026-12-21T04:30:17+00:00"
+   "downloaded": "2026-12-21T04:30:17+00:00",
+   "stages": {
+    "index": "33886affc5494b63f1098fc7c0fda1f97b72581d679b2007b1d75701d47a4014"
+   }
   },
   "mb5b89647": {
    "id": "mb5b89647",
@@ -837,12 +976,15 @@
    "size": "4654277",
    "modified": "2025-06-20T03:38:09.270Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mb5b89647.mov",
    "sha256": "5cb885bb1c68809e7bd75b5e069b4cf693fc33a0e4a1f857f6a0265237822c59",
-   "downloaded": "2026-12-21T04:30:17+00:00"
+   "downloaded": "2026-12-21T04:30:17+00:00",
+   "stages": {
+    "index": "5cb885bb1c68809e7bd75b5e069b4cf693fc33a0e4a1f857f6a0265237822c59"
+   }
   },
   "m163243e0": {
    "id": "m163243e0",
@@ -855,12 +997,15 @@
    "size": "4003661",
    "modified": "2025-06-20T03:38:03.899Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m163243e0.mov",
    "sha256": "b5690a832779937c0b5c8d1628b6f4b0c8f1c8800293c0ab7bc9c3cd527adfbb",
-   "downloaded": "2026-12-21T04:30:18+00:00"
+   "downloaded": "2026-12-21T04:30:18+00:00",
+   "stages": {
+    "index": "b5690a832779937c0b5c8d1628b6f4b0c8f1c8800293c0ab7bc9c3cd527adfbb"
+   }
   },
   "m78d6474d": {
    "id": "m78d6474d",
@@ -873,13 +1018,16 @@
    "size": "2791738",
    "modified": "2025-06-20T03:37:57.483Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m78d6474d.jpg",
    "sha256": "5c09487a50815cebc8d5e47cf59606185bf2f6cd72bbf7ffa9511d2ae6aa4a5d",
    "downloaded": "2026-12-21T04:30:18+00:00",
-   "original_local": "cache/media/m78d6474d.heic"
+   "original_local": "cache/media/m78d6474d.heic",
+   "stages": {
+    "index": "5c09487a50815cebc8d5e47cf59606185bf2f6cd72bbf7ffa9511d2ae6aa4a5d"
+   }
   },
   "m8f129a97": {
    "id": "m8f129a97",
@@ -892,13 +1040,16 @@
    "size": "2387946",
    "modified": "2025-06-20T03:37:51.325Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8f129a97.jpg",
    "sha256": "b5439c8b5ef9c7c3ee6d29faa20a69667890362898eb9bd3aa18ecb447aa6ea0",
    "downloaded": "2026-12-21T04:30:18+00:00",
-   "original_local": "cache/media/m8f129a97.heic"
+   "original_local": "cache/media/m8f129a97.heic",
+   "stages": {
+    "index": "b5439c8b5ef9c7c3ee6d29faa20a69667890362898eb9bd3aa18ecb447aa6ea0"
+   }
   },
   "m5af776a7": {
    "id": "m5af776a7",
@@ -911,13 +1062,16 @@
    "size": "2619647",
    "modified": "2025-06-20T03:37:45.721Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m5af776a7.jpg",
    "sha256": "cf653a4cce0ffd21aaa4ce87149bcdb949b2a22e860e9d27de7f88e972ad059c",
    "downloaded": "2026-12-21T04:30:19+00:00",
-   "original_local": "cache/media/m5af776a7.heic"
+   "original_local": "cache/media/m5af776a7.heic",
+   "stages": {
+    "index": "cf653a4cce0ffd21aaa4ce87149bcdb949b2a22e860e9d27de7f88e972ad059c"
+   }
   },
   "m05018d92": {
    "id": "m05018d92",
@@ -930,13 +1084,16 @@
    "size": "2173001",
    "modified": "2025-06-20T03:37:40.259Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m05018d92.jpg",
    "sha256": "3fa7924c2e64589b85eca92291e12861cd147d85bf330b4d05cd496eaf80b529",
    "downloaded": "2026-12-21T04:30:19+00:00",
-   "original_local": "cache/media/m05018d92.heic"
+   "original_local": "cache/media/m05018d92.heic",
+   "stages": {
+    "index": "3fa7924c2e64589b85eca92291e12861cd147d85bf330b4d05cd496eaf80b529"
+   }
   },
   "m3fca9eb3": {
    "id": "m3fca9eb3",
@@ -949,13 +1106,16 @@
    "size": "2641165",
    "modified": "2025-06-20T03:37:35.080Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m3fca9eb3.jpg",
    "sha256": "8c05dada3d6a7ed8939ad0020f9d39891da0f46eff2847e17b442b6f9102e646",
    "downloaded": "2026-12-21T04:30:20+00:00",
-   "original_local": "cache/media/m3fca9eb3.heic"
+   "original_local": "cache/media/m3fca9eb3.heic",
+   "stages": {
+    "index": "8c05dada3d6a7ed8939ad0020f9d39891da0f46eff2847e17b442b6f9102e646"
+   }
   },
   "mbf63f7fe": {
    "id": "mbf63f7fe",
@@ -968,13 +1128,16 @@
    "size": "2058156",
    "modified": "2025-06-20T03:37:30.084Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mbf63f7fe.jpg",
    "sha256": "d94219550a2532c28d7064aeb990b2046639b5bc29577fd26a0a59236c75fcfc",
    "downloaded": "2026-12-21T04:30:20+00:00",
-   "original_local": "cache/media/mbf63f7fe.heic"
+   "original_local": "cache/media/mbf63f7fe.heic",
+   "stages": {
+    "index": "d94219550a2532c28d7064aeb990b2046639b5bc29577fd26a0a59236c75fcfc"
+   }
   },
   "mc7fb1fca": {
    "id": "mc7fb1fca",
@@ -987,13 +1150,16 @@
    "size": "2562543",
    "modified": "2025-06-20T03:37:25.513Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mc7fb1fca.jpg",
    "sha256": "ce2f974e3ca4d32c13f465eef974dee3beee18e7bdca3a2a891394fff88ac834",
    "downloaded": "2026-12-21T04:30:20+00:00",
-   "original_local": "cache/media/mc7fb1fca.heic"
+   "original_local": "cache/media/mc7fb1fca.heic",
+   "stages": {
+    "index": "ce2f974e3ca4d32c13f465eef974dee3beee18e7bdca3a2a891394fff88ac834"
+   }
   },
   "mafea8078": {
    "id": "mafea8078",
@@ -1006,12 +1172,15 @@
    "size": "2665465",
    "modified": "2025-06-20T02:10:46Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mafea8078.jpg",
    "sha256": "81bfe4b50893f2f0331abc5943554cf3105c0f60a2453007bc860eefcac3b8a0",
-   "downloaded": "2026-12-21T04:30:20+00:00"
+   "downloaded": "2026-12-21T04:30:20+00:00",
+   "stages": {
+    "index": "81bfe4b50893f2f0331abc5943554cf3105c0f60a2453007bc860eefcac3b8a0"
+   }
   },
   "m28b3ccb1": {
    "id": "m28b3ccb1",
@@ -1024,12 +1193,15 @@
    "size": "120641048",
    "modified": "2025-06-20T02:10:44Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m28b3ccb1.mov",
    "sha256": "65e20ce3c3f19635df014325e54f97837917289dc3858df25fd8446f2d12f230",
-   "downloaded": "2026-12-21T04:30:25+00:00"
+   "downloaded": "2026-12-21T04:30:25+00:00",
+   "stages": {
+    "index": "65e20ce3c3f19635df014325e54f97837917289dc3858df25fd8446f2d12f230"
+   }
   },
   "m357904d1": {
    "id": "m357904d1",
@@ -1042,12 +1214,15 @@
    "size": "81662346",
    "modified": "2025-06-20T02:10:22Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m357904d1.mov",
    "sha256": "204a6be53cc6fad3554ee1b4b22e3b6e0dbbacea859847293b8fab460d553f51",
-   "downloaded": "2026-12-21T04:30:27+00:00"
+   "downloaded": "2026-12-21T04:30:27+00:00",
+   "stages": {
+    "index": "204a6be53cc6fad3554ee1b4b22e3b6e0dbbacea859847293b8fab460d553f51"
+   }
   },
   "m50a5284e": {
    "id": "m50a5284e",
@@ -1060,12 +1235,15 @@
    "size": "83734707",
    "modified": "2025-06-20T02:10:02Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m50a5284e.mov",
    "sha256": "8f5816b3560ca38de3fb78ca02577cd81548bd179968e218e5d18fbd87a60360",
-   "downloaded": "2026-12-21T04:30:27+00:00"
+   "downloaded": "2026-12-21T04:30:27+00:00",
+   "stages": {
+    "index": "8f5816b3560ca38de3fb78ca02577cd81548bd179968e218e5d18fbd87a60360"
+   }
   },
   "mca105445": {
    "id": "mca105445",
@@ -1078,12 +1256,15 @@
    "size": "31257662",
    "modified": "2025-06-20T02:09:50Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mca105445.mov",
    "sha256": "e5d2953d03aebfde3ba442e5c60e906b61171ad0db7b1cfb5812049bccb38948",
-   "downloaded": "2026-12-21T04:30:27+00:00"
+   "downloaded": "2026-12-21T04:30:27+00:00",
+   "stages": {
+    "index": "e5d2953d03aebfde3ba442e5c60e906b61171ad0db7b1cfb5812049bccb38948"
+   }
   },
   "m9ec0a4b9": {
    "id": "m9ec0a4b9",
@@ -1096,12 +1277,15 @@
    "size": "22819213",
    "modified": "2025-06-20T02:09:44Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m9ec0a4b9.mov",
    "sha256": "ba28c877a684057197ee62a13d9af76373516e30b96a22bbcb4a8ab3ad9a8151",
-   "downloaded": "2026-12-21T04:30:28+00:00"
+   "downloaded": "2026-12-21T04:30:28+00:00",
+   "stages": {
+    "index": "ba28c877a684057197ee62a13d9af76373516e30b96a22bbcb4a8ab3ad9a8151"
+   }
   },
   "mc81067b8": {
    "id": "mc81067b8",
@@ -1114,12 +1298,15 @@
    "size": "2155170",
    "modified": "2025-06-20T02:09:40Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mc81067b8.jpg",
    "sha256": "3d7af67ff12d168f19e16ea61f5073964cff0f16ce64b4a0f27829418c824c61",
-   "downloaded": "2026-12-21T04:30:28+00:00"
+   "downloaded": "2026-12-21T04:30:28+00:00",
+   "stages": {
+    "index": "3d7af67ff12d168f19e16ea61f5073964cff0f16ce64b4a0f27829418c824c61"
+   }
   },
   "m127679bc": {
    "id": "m127679bc",
@@ -1132,12 +1319,15 @@
    "size": "5397377",
    "modified": "2025-06-20T02:09:38Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m127679bc.jpg",
    "sha256": "256af8a60523a4f267f59ce7cd45b6aa73499bd1c5500d1715b9b7bac82abd94",
-   "downloaded": "2026-12-21T04:30:28+00:00"
+   "downloaded": "2026-12-21T04:30:28+00:00",
+   "stages": {
+    "index": "256af8a60523a4f267f59ce7cd45b6aa73499bd1c5500d1715b9b7bac82abd94"
+   }
   },
   "md4d69405": {
    "id": "md4d69405",
@@ -1150,12 +1340,15 @@
    "size": "4673956",
    "modified": "2025-06-20T02:09:36Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/md4d69405.jpg",
    "sha256": "fae0776802e054a74315a008ae098337336164cc9a8485da61420534d27e0337",
-   "downloaded": "2026-12-21T04:30:29+00:00"
+   "downloaded": "2026-12-21T04:30:29+00:00",
+   "stages": {
+    "index": "fae0776802e054a74315a008ae098337336164cc9a8485da61420534d27e0337"
+   }
   },
   "m8242161d": {
    "id": "m8242161d",
@@ -1168,12 +1361,15 @@
    "size": "4942287",
    "modified": "2025-06-20T02:09:35Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8242161d.jpg",
    "sha256": "a88eab2d363f1c3ba116b66d8837909907931e257846278cdadf0b80888de67b",
-   "downloaded": "2026-12-21T04:30:29+00:00"
+   "downloaded": "2026-12-21T04:30:29+00:00",
+   "stages": {
+    "index": "a88eab2d363f1c3ba116b66d8837909907931e257846278cdadf0b80888de67b"
+   }
   },
   "m2faeb624": {
    "id": "m2faeb624",
@@ -1186,12 +1382,15 @@
    "size": "54514644",
    "modified": "2025-06-20T02:09:34Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m2faeb624.mov",
    "sha256": "43c1e6288fc843b8f50b97650ea02210b2d9df321142165e02da2dc4a94b4f40",
-   "downloaded": "2026-12-21T04:30:33+00:00"
+   "downloaded": "2026-12-21T04:30:33+00:00",
+   "stages": {
+    "index": "43c1e6288fc843b8f50b97650ea02210b2d9df321142165e02da2dc4a94b4f40"
+   }
   },
   "m7060bb1c": {
    "id": "m7060bb1c",
@@ -1204,12 +1403,15 @@
    "size": "2704906",
    "modified": "2025-06-20T02:09:25Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m7060bb1c.jpg",
    "sha256": "3395a4b8f205e4f089205292cdd3a97c39983fb18ce19688819aa87a663a8d86",
-   "downloaded": "2026-12-21T04:30:33+00:00"
+   "downloaded": "2026-12-21T04:30:33+00:00",
+   "stages": {
+    "index": "3395a4b8f205e4f089205292cdd3a97c39983fb18ce19688819aa87a663a8d86"
+   }
   },
   "md77ebd3a": {
    "id": "md77ebd3a",
@@ -1222,12 +1424,15 @@
    "size": "2776404",
    "modified": "2025-06-20T02:09:23Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/md77ebd3a.jpg",
    "sha256": "37d39e1b369bfa5c2d7c642fba6f7b8cdfb7570841512ae97dcf7b1ea4a10c50",
-   "downloaded": "2026-12-21T04:30:33+00:00"
+   "downloaded": "2026-12-21T04:30:33+00:00",
+   "stages": {
+    "index": "37d39e1b369bfa5c2d7c642fba6f7b8cdfb7570841512ae97dcf7b1ea4a10c50"
+   }
   },
   "meb39f8e3": {
    "id": "meb39f8e3",
@@ -1240,12 +1445,15 @@
    "size": "3273192",
    "modified": "2025-06-20T02:09:22Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/meb39f8e3.jpg",
    "sha256": "3685257dda8185508701535d7a33d390b30419a220aba49a78a8c13060ad2be4",
-   "downloaded": "2026-12-21T04:30:33+00:00"
+   "downloaded": "2026-12-21T04:30:33+00:00",
+   "stages": {
+    "index": "3685257dda8185508701535d7a33d390b30419a220aba49a78a8c13060ad2be4"
+   }
   },
   "maa82d77f": {
    "id": "maa82d77f",
@@ -1258,12 +1466,15 @@
    "size": "2983312",
    "modified": "2025-06-20T02:09:21Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/maa82d77f.jpg",
    "sha256": "7dcd0bdbc0188ff8d7a070c96fb1491f67190071c321ddc692dddeba77c3934a",
-   "downloaded": "2026-12-21T04:30:33+00:00"
+   "downloaded": "2026-12-21T04:30:33+00:00",
+   "stages": {
+    "index": "7dcd0bdbc0188ff8d7a070c96fb1491f67190071c321ddc692dddeba77c3934a"
+   }
   },
   "mab5ee5e4": {
    "id": "mab5ee5e4",
@@ -1276,12 +1487,15 @@
    "size": "100475989",
    "modified": "2025-06-20T02:09:19Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mab5ee5e4.mov",
    "sha256": "257f12e9019f4b60c01369ff5d5a92cddb48fa738f7646bdda680b5758029f53",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "257f12e9019f4b60c01369ff5d5a92cddb48fa738f7646bdda680b5758029f53"
+   }
   },
   "m1526324e": {
    "id": "m1526324e",
@@ -1294,12 +1508,15 @@
    "size": "1634245",
    "modified": "2025-06-20T02:09:04Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m1526324e.jpg",
    "sha256": "839b2cc01789b3b95c2872fcf27b5335940261b812adbf672db189f6a44c806c",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "839b2cc01789b3b95c2872fcf27b5335940261b812adbf672db189f6a44c806c"
+   }
   },
   "m7faa956e": {
    "id": "m7faa956e",
@@ -1312,12 +1529,15 @@
    "size": "12948727",
    "modified": "2025-06-20T02:09:03Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m7faa956e.mov",
    "sha256": "25e7e46df82ba9f79cc9ceb661ccf6b60afca5b5eaf16e0dd27dd646e4c65b0c",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "25e7e46df82ba9f79cc9ceb661ccf6b60afca5b5eaf16e0dd27dd646e4c65b0c"
+   }
   },
   "m57623070": {
    "id": "m57623070",
@@ -1330,12 +1550,15 @@
    "size": "2585881",
    "modified": "2025-06-20T02:09:01Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m57623070.jpg",
    "sha256": "e7b9a846b4a3d7a3bc4b0994c89849088ebaa81ac6c73084ce11c21b1201e7ac",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "e7b9a846b4a3d7a3bc4b0994c89849088ebaa81ac6c73084ce11c21b1201e7ac"
+   }
   },
   "m41138dd2": {
    "id": "m41138dd2",
@@ -1348,12 +1571,15 @@
    "size": "2622131",
    "modified": "2025-06-20T02:08:59Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m41138dd2.jpg",
    "sha256": "80bed740766c4e9ff9071ef75f3c51115cfa681c7510702d9fce50ee52f5c7b3",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "80bed740766c4e9ff9071ef75f3c51115cfa681c7510702d9fce50ee52f5c7b3"
+   }
   },
   "m145f5532": {
    "id": "m145f5532",
@@ -1366,12 +1592,15 @@
    "size": "2794433",
    "modified": "2025-06-20T02:08:58Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m145f5532.jpg",
    "sha256": "edc8faeef0e6288c3115a9612fd1f58a8a4ac9c6ad139e083625e3f196a484fe",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "edc8faeef0e6288c3115a9612fd1f58a8a4ac9c6ad139e083625e3f196a484fe"
+   }
   },
   "m9911d46a": {
    "id": "m9911d46a",
@@ -1384,12 +1613,15 @@
    "size": "2457263",
    "modified": "2025-06-20T02:08:56Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m9911d46a.jpg",
    "sha256": "dd3768b82efe200327effede1d1d8b3f0eb16e9d8a4d6062650e67c8eae60b54",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "dd3768b82efe200327effede1d1d8b3f0eb16e9d8a4d6062650e67c8eae60b54"
+   }
   },
   "m61258ae6": {
    "id": "m61258ae6",
@@ -1402,12 +1634,15 @@
    "size": "2700640",
    "modified": "2025-06-20T02:08:55Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m61258ae6.jpg",
    "sha256": "ec66364c7f4d12445ffb8c60ad7d8b6dd495f01d48673e37c2f463b253b372cc",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "ec66364c7f4d12445ffb8c60ad7d8b6dd495f01d48673e37c2f463b253b372cc"
+   }
   },
   "m8b514a72": {
    "id": "m8b514a72",
@@ -1420,12 +1655,15 @@
    "size": "3210678",
    "modified": "2025-06-20T02:08:54Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8b514a72.jpg",
    "sha256": "2c575090899d6ec21664d454278c9cb4da41c4cb2f25c32527895bffe4ea92d4",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "2c575090899d6ec21664d454278c9cb4da41c4cb2f25c32527895bffe4ea92d4"
+   }
   },
   "mdf59d880": {
    "id": "mdf59d880",
@@ -1438,12 +1676,15 @@
    "size": "3352373",
    "modified": "2025-06-20T02:08:53Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mdf59d880.jpg",
    "sha256": "88c3d14c77ebe4a281b21add40d2a458419f2b1b4e7f23e93b0aaa308de80fbf",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "88c3d14c77ebe4a281b21add40d2a458419f2b1b4e7f23e93b0aaa308de80fbf"
+   }
   },
   "m1e013b13": {
    "id": "m1e013b13",
@@ -1456,12 +1697,15 @@
    "size": "4518298",
    "modified": "2025-06-20T02:08:51Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m1e013b13.jpg",
    "sha256": "af60c1d379222e421798d7956a8b34fa5d8791114a698cd5117ba12dee165c87",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "af60c1d379222e421798d7956a8b34fa5d8791114a698cd5117ba12dee165c87"
+   }
   },
   "m0d6746e3": {
    "id": "m0d6746e3",
@@ -1474,12 +1718,15 @@
    "size": "4768855",
    "modified": "2025-06-20T02:08:50Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m0d6746e3.jpg",
    "sha256": "eeab994d6c08c9d7473cadbcb77cf3e84e9b74764cd6afd4d675e20f7e19f18a",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "eeab994d6c08c9d7473cadbcb77cf3e84e9b74764cd6afd4d675e20f7e19f18a"
+   }
   },
   "m8e20cc68": {
    "id": "m8e20cc68",
@@ -1492,12 +1739,15 @@
    "size": "4453104",
    "modified": "2025-06-20T02:08:49Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8e20cc68.jpg",
    "sha256": "d80cf71aa07a553bc0629ab834509cab0fe09b3bda9790baf4595934d6265f0a",
-   "downloaded": "2026-12-21T04:30:37+00:00"
+   "downloaded": "2026-12-21T04:30:37+00:00",
+   "stages": {
+    "index": "d80cf71aa07a553bc0629ab834509cab0fe09b3bda9790baf4595934d6265f0a"
+   }
   },
   "mb1a9ca9b": {
    "id": "mb1a9ca9b",
@@ -1510,12 +1760,15 @@
    "size": "4552152",
    "modified": "2025-06-20T02:08:48Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mb1a9ca9b.jpg",
    "sha256": "9d9f124377e49c3ae18c8447fdfdf4ad7f9ecce72682c4ed76117ef666101db0",
-   "downloaded": "2026-12-21T04:30:38+00:00"
+   "downloaded": "2026-12-21T04:30:38+00:00",
+   "stages": {
+    "index": "9d9f124377e49c3ae18c8447fdfdf4ad7f9ecce72682c4ed76117ef666101db0"
+   }
   },
   "mebdfc33a": {
    "id": "mebdfc33a",
@@ -1528,12 +1781,15 @@
    "size": "4542682",
    "modified": "2025-06-20T02:08:46Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mebdfc33a.jpg",
    "sha256": "ca212c59f6dcc992427417d35163c5d3c96d9875d54acf59097affcaec0bbc9a",
-   "downloaded": "2026-12-21T04:30:38+00:00"
+   "downloaded": "2026-12-21T04:30:38+00:00",
+   "stages": {
+    "index": "ca212c59f6dcc992427417d35163c5d3c96d9875d54acf59097affcaec0bbc9a"
+   }
   },
   "m9606e22e": {
    "id": "m9606e22e",
@@ -1546,12 +1802,15 @@
    "size": "4564935",
    "modified": "2025-06-20T02:08:44Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m9606e22e.jpg",
    "sha256": "6f2e21604c176d0ad80c58256eebd9712d464c98117487637015b3f99db88945",
-   "downloaded": "2026-12-21T04:30:38+00:00"
+   "downloaded": "2026-12-21T04:30:38+00:00",
+   "stages": {
+    "index": "6f2e21604c176d0ad80c58256eebd9712d464c98117487637015b3f99db88945"
+   }
   },
   "mbf2b391d": {
    "id": "mbf2b391d",
@@ -1564,12 +1823,15 @@
    "size": "37715934",
    "modified": "2025-06-20T02:08:43Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mbf2b391d.mov",
    "sha256": "2a0b0e61dd2db5c74222f90d0ce4618b03a15b4cd3909436ed41f7ff73222b54",
-   "downloaded": "2026-12-21T04:30:40+00:00"
+   "downloaded": "2026-12-21T04:30:40+00:00",
+   "stages": {
+    "index": "2a0b0e61dd2db5c74222f90d0ce4618b03a15b4cd3909436ed41f7ff73222b54"
+   }
   },
   "m2b946e83": {
    "id": "m2b946e83",
@@ -1582,12 +1844,15 @@
    "size": "3424901",
    "modified": "2025-06-20T02:08:41Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m2b946e83.jpg",
    "sha256": "4ab84a12133e47aeca0bcb4db442b96ed80450d6e2260c7c315e1f948b9ae34b",
-   "downloaded": "2026-12-21T04:30:40+00:00"
+   "downloaded": "2026-12-21T04:30:40+00:00",
+   "stages": {
+    "index": "4ab84a12133e47aeca0bcb4db442b96ed80450d6e2260c7c315e1f948b9ae34b"
+   }
   },
   "m67adf0ba": {
    "id": "m67adf0ba",
@@ -1600,12 +1865,15 @@
    "size": "3328718",
    "modified": "2025-06-20T02:08:39Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m67adf0ba.jpg",
    "sha256": "a0c07c270093c047b81cb9f34dc51a8ce95cf7f8470e3acb7641d0e7cdafb405",
-   "downloaded": "2026-12-21T04:30:40+00:00"
+   "downloaded": "2026-12-21T04:30:40+00:00",
+   "stages": {
+    "index": "a0c07c270093c047b81cb9f34dc51a8ce95cf7f8470e3acb7641d0e7cdafb405"
+   }
   },
   "mb8400d9d": {
    "id": "mb8400d9d",
@@ -1618,12 +1886,15 @@
    "size": "2730014",
    "modified": "2025-06-20T02:08:38Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mb8400d9d.jpg",
    "sha256": "2b67a021311e825671cfd68b1754401dd5da603ce334a373b7cc5c95c8d6634e",
-   "downloaded": "2026-12-21T04:30:40+00:00"
+   "downloaded": "2026-12-21T04:30:40+00:00",
+   "stages": {
+    "index": "2b67a021311e825671cfd68b1754401dd5da603ce334a373b7cc5c95c8d6634e"
+   }
   },
   "m36aa559b": {
    "id": "m36aa559b",
@@ -1636,12 +1907,15 @@
    "size": "68541887",
    "modified": "2025-06-20T02:08:34Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m36aa559b.mov",
    "sha256": "3dcf8be9d1fd7a5c5ea42e844a6909de7382f607dad7633dd5b76a837b7e312f",
-   "downloaded": "2026-12-21T04:30:44+00:00"
+   "downloaded": "2026-12-21T04:30:44+00:00",
+   "stages": {
+    "index": "3dcf8be9d1fd7a5c5ea42e844a6909de7382f607dad7633dd5b76a837b7e312f"
+   }
   },
   "m9c182edf": {
    "id": "m9c182edf",
@@ -1654,12 +1928,15 @@
    "size": "2971031",
    "modified": "2025-06-20T02:08:24Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m9c182edf.jpg",
    "sha256": "7b14fb6b139bc33682a452e00ad7e65b073ce54d054893ab07e65fb5453797da",
-   "downloaded": "2026-12-21T04:30:44+00:00"
+   "downloaded": "2026-12-21T04:30:44+00:00",
+   "stages": {
+    "index": "7b14fb6b139bc33682a452e00ad7e65b073ce54d054893ab07e65fb5453797da"
+   }
   },
   "m02481337": {
    "id": "m02481337",
@@ -1672,12 +1949,15 @@
    "size": "2904897",
    "modified": "2025-06-20T02:08:23Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m02481337.jpg",
    "sha256": "50ec87acbed30a52a5ff6973dc78949b0f35e233356732d0fe75d4c63c0fdc93",
-   "downloaded": "2026-12-21T04:30:44+00:00"
+   "downloaded": "2026-12-21T04:30:44+00:00",
+   "stages": {
+    "index": "50ec87acbed30a52a5ff6973dc78949b0f35e233356732d0fe75d4c63c0fdc93"
+   }
   },
   "mfaf0fc53": {
    "id": "mfaf0fc53",
@@ -1690,12 +1970,15 @@
    "size": "3111111",
    "modified": "2025-06-20T02:08:22Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mfaf0fc53.jpg",
    "sha256": "8f1043341f8b49a861db27501cb5d79a77fe1b1cdb4e2dff709ddfae62abb7d1",
-   "downloaded": "2026-12-21T04:30:44+00:00"
+   "downloaded": "2026-12-21T04:30:44+00:00",
+   "stages": {
+    "index": "8f1043341f8b49a861db27501cb5d79a77fe1b1cdb4e2dff709ddfae62abb7d1"
+   }
   },
   "me1f8f18e": {
    "id": "me1f8f18e",
@@ -1708,12 +1991,15 @@
    "size": "3386105",
    "modified": "2025-06-20T02:08:21Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/me1f8f18e.jpg",
    "sha256": "3bcd432abefdf3308cc6a774f83749c3a8ff7e651a981b2d19af821a38d10c9a",
-   "downloaded": "2026-12-21T04:30:44+00:00"
+   "downloaded": "2026-12-21T04:30:44+00:00",
+   "stages": {
+    "index": "3bcd432abefdf3308cc6a774f83749c3a8ff7e651a981b2d19af821a38d10c9a"
+   }
   },
   "mc87c2070": {
    "id": "mc87c2070",
@@ -1726,12 +2012,15 @@
    "size": "2797188",
    "modified": "2025-06-20T02:08:19Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mc87c2070.jpg",
    "sha256": "a0bfc11e0ba49cf0c1bb96f26888479895c6fc09a3b515fc2dfe7ae29be097f2",
-   "downloaded": "2026-12-21T04:30:44+00:00"
+   "downloaded": "2026-12-21T04:30:44+00:00",
+   "stages": {
+    "index": "a0bfc11e0ba49cf0c1bb96f26888479895c6fc09a3b515fc2dfe7ae29be097f2"
+   }
   },
   "md7a24713": {
    "id": "md7a24713",
@@ -1744,12 +2033,15 @@
    "size": "2745507",
    "modified": "2025-06-20T02:08:18Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/md7a24713.jpg",
    "sha256": "3835a4a1c0d9e0ca75a7846b8de0ea31fd8c699821a18b2d33cecc2631345897",
-   "downloaded": "2026-12-21T04:30:44+00:00"
+   "downloaded": "2026-12-21T04:30:44+00:00",
+   "stages": {
+    "index": "3835a4a1c0d9e0ca75a7846b8de0ea31fd8c699821a18b2d33cecc2631345897"
+   }
   },
   "mac9dbe21": {
    "id": "mac9dbe21",
@@ -1762,12 +2054,15 @@
    "size": "3215493",
    "modified": "2025-06-20T02:08:17Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mac9dbe21.jpg",
    "sha256": "f0ae13879152c73f009852c9eaf15cec3b5fc8838d6a2460367ea3df4b8afe81",
-   "downloaded": "2026-12-21T04:30:44+00:00"
+   "downloaded": "2026-12-21T04:30:44+00:00",
+   "stages": {
+    "index": "f0ae13879152c73f009852c9eaf15cec3b5fc8838d6a2460367ea3df4b8afe81"
+   }
   },
   "m8455fc32": {
    "id": "m8455fc32",
@@ -1780,12 +2075,15 @@
    "size": "124219984",
    "modified": "2025-06-20T02:08:15Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8455fc32.mov",
    "sha256": "f40acb7092fabcea99a648bee1c93083562abd772c87351fd5b663a1b67ebae9",
-   "downloaded": "2026-12-21T04:30:50+00:00"
+   "downloaded": "2026-12-21T04:30:50+00:00",
+   "stages": {
+    "index": "f40acb7092fabcea99a648bee1c93083562abd772c87351fd5b663a1b67ebae9"
+   }
   },
   "mfcb10cbf": {
    "id": "mfcb10cbf",
@@ -1798,12 +2096,15 @@
    "size": "70640695",
    "modified": "2025-06-20T02:07:56Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mfcb10cbf.mov",
    "sha256": "84c912dd1bb1e9e57323bd8cbd25c28beb988ae89f9063a3750ba2b10b2bd8f0",
-   "downloaded": "2026-12-21T04:30:50+00:00"
+   "downloaded": "2026-12-21T04:30:50+00:00",
+   "stages": {
+    "index": "84c912dd1bb1e9e57323bd8cbd25c28beb988ae89f9063a3750ba2b10b2bd8f0"
+   }
   },
   "mefa5807a": {
    "id": "mefa5807a",
@@ -1816,12 +2117,15 @@
    "size": "2861710",
    "modified": "2025-06-20T02:07:45Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mefa5807a.jpg",
    "sha256": "23b10bc5002d05d9c5863c633fb6b1122017afc8b1a68a93e00fd8ff7acfbe28",
-   "downloaded": "2026-12-21T04:30:50+00:00"
+   "downloaded": "2026-12-21T04:30:50+00:00",
+   "stages": {
+    "index": "23b10bc5002d05d9c5863c633fb6b1122017afc8b1a68a93e00fd8ff7acfbe28"
+   }
   },
   "m8ac99442": {
    "id": "m8ac99442",
@@ -1834,12 +2138,15 @@
    "size": "2859288",
    "modified": "2025-06-20T02:07:44Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8ac99442.jpg",
    "sha256": "099273c9f08a7326e23f2c8d97607a34c82bd68192816d1addc55a8c1424ad56",
-   "downloaded": "2026-12-21T04:30:50+00:00"
+   "downloaded": "2026-12-21T04:30:50+00:00",
+   "stages": {
+    "index": "099273c9f08a7326e23f2c8d97607a34c82bd68192816d1addc55a8c1424ad56"
+   }
   },
   "mdc76abb6": {
    "id": "mdc76abb6",
@@ -1852,12 +2159,15 @@
    "size": "2867953",
    "modified": "2025-06-20T02:07:43Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mdc76abb6.jpg",
    "sha256": "3d119a2c535911bf53f6c10afce785008cb6b9fec576bd4b8a77ca54ae1ec2ad",
-   "downloaded": "2026-12-21T04:30:50+00:00"
+   "downloaded": "2026-12-21T04:30:50+00:00",
+   "stages": {
+    "index": "3d119a2c535911bf53f6c10afce785008cb6b9fec576bd4b8a77ca54ae1ec2ad"
+   }
   },
   "m1fff0ca1": {
    "id": "m1fff0ca1",
@@ -1870,12 +2180,15 @@
    "size": "2841812",
    "modified": "2025-06-20T02:07:42Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m1fff0ca1.jpg",
    "sha256": "c7812ef0dfc93d8b511c5cfb7376c4dc9c6ca3da606ba1b047853c1600182f77",
-   "downloaded": "2026-12-21T04:30:50+00:00"
+   "downloaded": "2026-12-21T04:30:50+00:00",
+   "stages": {
+    "index": "c7812ef0dfc93d8b511c5cfb7376c4dc9c6ca3da606ba1b047853c1600182f77"
+   }
   },
   "m97ac0311": {
    "id": "m97ac0311",
@@ -1888,12 +2201,15 @@
    "size": "1323001",
    "modified": "2025-06-20T02:07:40Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m97ac0311.mov",
    "sha256": "eb76766fec94e9552bd0fe69e5cc866394fc16c804fb7a1d0f2ee82c07354b5a",
-   "downloaded": "2026-12-21T04:30:50+00:00"
+   "downloaded": "2026-12-21T04:30:50+00:00",
+   "stages": {
+    "index": "eb76766fec94e9552bd0fe69e5cc866394fc16c804fb7a1d0f2ee82c07354b5a"
+   }
   },
   "m230c2b69": {
    "id": "m230c2b69",
@@ -1906,12 +2222,15 @@
    "size": "44302195",
    "modified": "2025-06-20T02:07:39Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m230c2b69.mov",
    "sha256": "6916b3f1803204c5496420d2531a310a5a2d6eec30256d8f5044a563351b1f38",
-   "downloaded": "2026-12-21T04:30:51+00:00"
+   "downloaded": "2026-12-21T04:30:51+00:00",
+   "stages": {
+    "index": "6916b3f1803204c5496420d2531a310a5a2d6eec30256d8f5044a563351b1f38"
+   }
   },
   "m0c521e8a": {
    "id": "m0c521e8a",
@@ -1924,12 +2243,15 @@
    "size": "61100264",
    "modified": "2025-06-20T02:07:32Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m0c521e8a.mov",
    "sha256": "214e8dd2a912efce87e74fe6c592156fabd8263f2d0474acad35d1a0b53ba290",
-   "downloaded": "2026-12-21T04:30:53+00:00"
+   "downloaded": "2026-12-21T04:30:53+00:00",
+   "stages": {
+    "index": "214e8dd2a912efce87e74fe6c592156fabd8263f2d0474acad35d1a0b53ba290"
+   }
   },
   "m655c0e3c": {
    "id": "m655c0e3c",
@@ -1942,12 +2264,15 @@
    "size": "2805612",
    "modified": "2025-06-20T02:07:22Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m655c0e3c.jpg",
    "sha256": "f6915237d02e1bf9960056c06d3f06ea159b2453ca03f9b771cca7d043266f92",
-   "downloaded": "2026-12-21T04:30:53+00:00"
+   "downloaded": "2026-12-21T04:30:53+00:00",
+   "stages": {
+    "index": "f6915237d02e1bf9960056c06d3f06ea159b2453ca03f9b771cca7d043266f92"
+   }
   },
   "m8242b4dd": {
    "id": "m8242b4dd",
@@ -1960,12 +2285,15 @@
    "size": "3002203",
    "modified": "2025-06-20T02:07:21Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8242b4dd.jpg",
    "sha256": "f8b248f17a45b0179d681202d561ba86bcd7ca778b8a7ea1b2ba21dd94b69db4",
-   "downloaded": "2026-12-21T04:30:53+00:00"
+   "downloaded": "2026-12-21T04:30:53+00:00",
+   "stages": {
+    "index": "f8b248f17a45b0179d681202d561ba86bcd7ca778b8a7ea1b2ba21dd94b69db4"
+   }
   },
   "m02504bb5": {
    "id": "m02504bb5",
@@ -1978,13 +2306,16 @@
    "size": "2341343",
    "modified": "2025-06-20T01:26:17.629Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m02504bb5.jpg",
    "sha256": "955242cb6319ff93b96bcd4fd75c7bad95512411118dd2569597233189eee945",
    "downloaded": "2026-12-21T04:30:53+00:00",
-   "original_local": "cache/media/m02504bb5.heic"
+   "original_local": "cache/media/m02504bb5.heic",
+   "stages": {
+    "index": "955242cb6319ff93b96bcd4fd75c7bad95512411118dd2569597233189eee945"
+   }
   },
   "m5a3caac9": {
    "id": "m5a3caac9",
@@ -1997,13 +2328,16 @@
    "size": "2332478",
    "modified": "2025-06-20T01:26:13.408Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m5a3caac9.jpg",
    "sha256": "9a07d30f9c7737d35dd728180c637942c4841e741f4ca9c320379f9c2ac1b9c9",
    "downloaded": "2026-12-21T04:30:53+00:00",
-   "original_local": "cache/media/m5a3caac9.heic"
+   "original_local": "cache/media/m5a3caac9.heic",
+   "stages": {
+    "index": "9a07d30f9c7737d35dd728180c637942c4841e741f4ca9c320379f9c2ac1b9c9"
+   }
   },
   "mf5419098": {
    "id": "mf5419098",
@@ -2016,13 +2350,16 @@
    "size": "2693239",
    "modified": "2025-06-20T01:26:08.784Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mf5419098.jpg",
    "sha256": "46040a548b1574658da0f9904509b8161bcc961344d1966d1c3bf0270ce2bb8f",
    "downloaded": "2026-12-21T04:30:53+00:00",
-   "original_local": "cache/media/mf5419098.heic"
+   "original_local": "cache/media/mf5419098.heic",
+   "stages": {
+    "index": "46040a548b1574658da0f9904509b8161bcc961344d1966d1c3bf0270ce2bb8f"
+   }
   },
   "ma0b8814d": {
    "id": "ma0b8814d",
@@ -2035,13 +2372,16 @@
    "size": "2874812",
    "modified": "2025-06-20T01:26:04.126Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/ma0b8814d.jpg",
    "sha256": "b65dd77c817ba1d7d9281035a701148edb9b0f9cc1e847f48e111ac7c193ce73",
    "downloaded": "2026-12-21T04:30:53+00:00",
-   "original_local": "cache/media/ma0b8814d.heic"
+   "original_local": "cache/media/ma0b8814d.heic",
+   "stages": {
+    "index": "b65dd77c817ba1d7d9281035a701148edb9b0f9cc1e847f48e111ac7c193ce73"
+   }
   },
   "mfc8ab896": {
    "id": "mfc8ab896",
@@ -2054,13 +2394,16 @@
    "size": "2470020",
    "modified": "2025-06-20T01:25:59.478Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mfc8ab896.jpg",
    "sha256": "5ec1ddcf23b1900ea9b26b94e5248a82afc46a8f63f6811cca94357ed1031324",
    "downloaded": "2026-12-21T04:30:53+00:00",
-   "original_local": "cache/media/mfc8ab896.heic"
+   "original_local": "cache/media/mfc8ab896.heic",
+   "stages": {
+    "index": "5ec1ddcf23b1900ea9b26b94e5248a82afc46a8f63f6811cca94357ed1031324"
+   }
   },
   "m9abafd5d": {
    "id": "m9abafd5d",
@@ -2073,13 +2416,16 @@
    "size": "1893092",
    "modified": "2025-06-20T01:25:54.893Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m9abafd5d.jpg",
    "sha256": "df5cdbdb9a2b4461117af960be35bc0dd4d08f828087c60fc99645b33ffafcf4",
    "downloaded": "2026-12-21T04:30:53+00:00",
-   "original_local": "cache/media/m9abafd5d.heic"
+   "original_local": "cache/media/m9abafd5d.heic",
+   "stages": {
+    "index": "df5cdbdb9a2b4461117af960be35bc0dd4d08f828087c60fc99645b33ffafcf4"
+   }
   },
   "mc03b8296": {
    "id": "mc03b8296",
@@ -2092,13 +2438,16 @@
    "size": "2775679",
    "modified": "2025-06-20T01:25:50.494Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mc03b8296.jpg",
    "sha256": "f248afa6634cec4fc75c25de6f8f470ac52d36475b57a6adb2ab5e30dc7b5836",
    "downloaded": "2026-12-21T04:30:54+00:00",
-   "original_local": "cache/media/mc03b8296.heic"
+   "original_local": "cache/media/mc03b8296.heic",
+   "stages": {
+    "index": "f248afa6634cec4fc75c25de6f8f470ac52d36475b57a6adb2ab5e30dc7b5836"
+   }
   },
   "m2e2997e9": {
    "id": "m2e2997e9",
@@ -2111,13 +2460,16 @@
    "size": "2392694",
    "modified": "2025-06-20T01:25:44.609Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m2e2997e9.jpg",
    "sha256": "98d2dc50c3192ffba0e8066ffc26e8d35169895371d3e0b6141e75f02f050e76",
    "downloaded": "2026-12-21T04:30:54+00:00",
-   "original_local": "cache/media/m2e2997e9.heic"
+   "original_local": "cache/media/m2e2997e9.heic",
+   "stages": {
+    "index": "98d2dc50c3192ffba0e8066ffc26e8d35169895371d3e0b6141e75f02f050e76"
+   }
   },
   "mb37a2abd": {
    "id": "mb37a2abd",
@@ -2130,13 +2482,16 @@
    "size": "1806517",
    "modified": "2025-06-20T01:25:40.194Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mb37a2abd.jpg",
    "sha256": "4e796c2c18720750d476486142e0173577b4e7687599a01f3fd82b29d2ca5ec3",
    "downloaded": "2026-12-21T04:30:55+00:00",
-   "original_local": "cache/media/mb37a2abd.heic"
+   "original_local": "cache/media/mb37a2abd.heic",
+   "stages": {
+    "index": "4e796c2c18720750d476486142e0173577b4e7687599a01f3fd82b29d2ca5ec3"
+   }
   },
   "mf7d51532": {
    "id": "mf7d51532",
@@ -2149,13 +2504,16 @@
    "size": "2339546",
    "modified": "2025-06-20T01:25:35.969Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mf7d51532.jpg",
    "sha256": "4f679ebc6c29cbb7ee80222cd15fc43df065166719c40bbfb3d341c35f64a5bf",
    "downloaded": "2026-12-21T04:30:55+00:00",
-   "original_local": "cache/media/mf7d51532.heic"
+   "original_local": "cache/media/mf7d51532.heic",
+   "stages": {
+    "index": "4f679ebc6c29cbb7ee80222cd15fc43df065166719c40bbfb3d341c35f64a5bf"
+   }
   },
   "mc8d48622": {
    "id": "mc8d48622",
@@ -2168,13 +2526,16 @@
    "size": "2326813",
    "modified": "2025-06-20T01:25:31.603Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mc8d48622.jpg",
    "sha256": "72686533ea8c7302b77323621da63f539990c42c93ff1c71a81fb3b8ee425bac",
    "downloaded": "2026-12-21T04:30:55+00:00",
-   "original_local": "cache/media/mc8d48622.heic"
+   "original_local": "cache/media/mc8d48622.heic",
+   "stages": {
+    "index": "72686533ea8c7302b77323621da63f539990c42c93ff1c71a81fb3b8ee425bac"
+   }
   },
   "md24efb86": {
    "id": "md24efb86",
@@ -2187,13 +2548,16 @@
    "size": "2810584",
    "modified": "2025-06-20T01:25:27.002Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/md24efb86.jpg",
    "sha256": "4eb052b12f808aa0b4abb4c1241977a97c3213e75d87e84947f43a34a38e4cc4",
    "downloaded": "2026-12-21T04:30:55+00:00",
-   "original_local": "cache/media/md24efb86.heic"
+   "original_local": "cache/media/md24efb86.heic",
+   "stages": {
+    "index": "4eb052b12f808aa0b4abb4c1241977a97c3213e75d87e84947f43a34a38e4cc4"
+   }
   },
   "mf58c7e58": {
    "id": "mf58c7e58",
@@ -2206,13 +2570,16 @@
    "size": "2260482",
    "modified": "2025-06-20T01:25:22.003Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mf58c7e58.jpg",
    "sha256": "ca6a06060aca94eed0e8b284eff55094902f15f7e98b066efaedb7bb977cc391",
    "downloaded": "2026-12-21T04:30:55+00:00",
-   "original_local": "cache/media/mf58c7e58.heic"
+   "original_local": "cache/media/mf58c7e58.heic",
+   "stages": {
+    "index": "ca6a06060aca94eed0e8b284eff55094902f15f7e98b066efaedb7bb977cc391"
+   }
   },
   "mb27b10bb": {
    "id": "mb27b10bb",
@@ -2225,13 +2592,16 @@
    "size": "2245501",
    "modified": "2025-06-20T01:25:17.335Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mb27b10bb.jpg",
    "sha256": "10e86db2cdc2a1b135de71808260aaa03c58441558c2db0391b7132134dd2a1f",
    "downloaded": "2026-12-21T04:30:56+00:00",
-   "original_local": "cache/media/mb27b10bb.heic"
+   "original_local": "cache/media/mb27b10bb.heic",
+   "stages": {
+    "index": "10e86db2cdc2a1b135de71808260aaa03c58441558c2db0391b7132134dd2a1f"
+   }
   },
   "m018f3a1f": {
    "id": "m018f3a1f",
@@ -2244,13 +2614,16 @@
    "size": "2622231",
    "modified": "2025-06-20T01:25:05.929Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m018f3a1f.jpg",
    "sha256": "edf978c93378c6ce400072c8ba6db7e04da4d83184146ec0542974670b7e2b4a",
    "downloaded": "2026-12-21T04:30:56+00:00",
-   "original_local": "cache/media/m018f3a1f.heic"
+   "original_local": "cache/media/m018f3a1f.heic",
+   "stages": {
+    "index": "edf978c93378c6ce400072c8ba6db7e04da4d83184146ec0542974670b7e2b4a"
+   }
   },
   "m24182152": {
    "id": "m24182152",
@@ -2263,12 +2636,15 @@
    "size": "2754174",
    "modified": "2025-06-20T01:21:49Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m24182152.jpg",
    "sha256": "f1682de7f89a5212fb283ea56e3a4afe48af484d3bc04a5b3d95a931e61c6630",
-   "downloaded": "2026-12-21T04:30:56+00:00"
+   "downloaded": "2026-12-21T04:30:56+00:00",
+   "stages": {
+    "index": "f1682de7f89a5212fb283ea56e3a4afe48af484d3bc04a5b3d95a931e61c6630"
+   }
   },
   "m6842c95e": {
    "id": "m6842c95e",
@@ -2281,12 +2657,15 @@
    "size": "2761929",
    "modified": "2025-06-20T01:21:49Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m6842c95e.jpg",
    "sha256": "e3caf088c04d1ecd3e98756a255e1dddf10b6c9e1289fd0f9466ecf13417699c",
-   "downloaded": "2026-12-21T04:30:57+00:00"
+   "downloaded": "2026-12-21T04:30:57+00:00",
+   "stages": {
+    "index": "e3caf088c04d1ecd3e98756a255e1dddf10b6c9e1289fd0f9466ecf13417699c"
+   }
   },
   "m35b0ea25": {
    "id": "m35b0ea25",
@@ -2299,12 +2678,15 @@
    "size": "2689727",
    "modified": "2025-06-20T01:21:49Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m35b0ea25.jpg",
    "sha256": "00759f9c4b35cb180587de96183eaba838cee10937bce32fb4276d4617bae277",
-   "downloaded": "2026-12-21T04:30:59+00:00"
+   "downloaded": "2026-12-21T04:30:59+00:00",
+   "stages": {
+    "index": "00759f9c4b35cb180587de96183eaba838cee10937bce32fb4276d4617bae277"
+   }
   },
   "m21c613f6": {
    "id": "m21c613f6",
@@ -2317,12 +2699,15 @@
    "size": "258979",
    "modified": "2023-08-24T06:26:52Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m21c613f6.png",
    "sha256": "1045bca4f850a426ce9b4f9328299952c2a400f2277ce88fa074bf4b9038265b",
-   "downloaded": "2026-12-21T04:30:59+00:00"
+   "downloaded": "2026-12-21T04:30:59+00:00",
+   "stages": {
+    "index": "1045bca4f850a426ce9b4f9328299952c2a400f2277ce88fa074bf4b9038265b"
+   }
   },
   "m9c2a21dc": {
    "id": "m9c2a21dc",
@@ -2335,12 +2720,15 @@
    "size": "280485",
    "modified": "2023-08-24T06:26:50Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m9c2a21dc.png",
    "sha256": "53188e6dbcebbc2423b7569cda6ac19269632228b1884caf5c4167e1bac36a24",
-   "downloaded": "2026-12-21T04:30:59+00:00"
+   "downloaded": "2026-12-21T04:30:59+00:00",
+   "stages": {
+    "index": "53188e6dbcebbc2423b7569cda6ac19269632228b1884caf5c4167e1bac36a24"
+   }
   },
   "m65c66b99": {
    "id": "m65c66b99",
@@ -2353,12 +2741,15 @@
    "size": "342220",
    "modified": "2023-08-24T06:26:48Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m65c66b99.png",
    "sha256": "cec5d76519695b6332d53bc66bf8952cef5d052e1444352f5b4fc61da3a2e92e",
-   "downloaded": "2026-12-21T04:30:59+00:00"
+   "downloaded": "2026-12-21T04:30:59+00:00",
+   "stages": {
+    "index": "cec5d76519695b6332d53bc66bf8952cef5d052e1444352f5b4fc61da3a2e92e"
+   }
   },
   "m26dfe1c8": {
    "id": "m26dfe1c8",
@@ -2371,12 +2762,15 @@
    "size": "385950",
    "modified": "2023-08-24T06:26:46Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m26dfe1c8.png",
    "sha256": "5f4aef872fe6a6d8a702d7c8d382a00ab18048359f2830612c40ca751aa7c4d2",
-   "downloaded": "2026-12-21T04:30:59+00:00"
+   "downloaded": "2026-12-21T04:30:59+00:00",
+   "stages": {
+    "index": "5f4aef872fe6a6d8a702d7c8d382a00ab18048359f2830612c40ca751aa7c4d2"
+   }
   },
   "m07ae48f3": {
    "id": "m07ae48f3",
@@ -2389,12 +2783,15 @@
    "size": "160379634",
    "modified": "2023-05-14T15:29:21.152Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m07ae48f3.mov",
    "sha256": "e92715da5c630a24c4babbf68f181f23ded2be1ce97f75aaa39d5824c5b134c8",
-   "downloaded": "2026-12-21T04:31:07+00:00"
+   "downloaded": "2026-12-21T04:31:07+00:00",
+   "stages": {
+    "index": "e92715da5c630a24c4babbf68f181f23ded2be1ce97f75aaa39d5824c5b134c8"
+   }
   },
   "m06d06720": {
    "id": "m06d06720",
@@ -2407,12 +2804,15 @@
    "size": "108538004",
    "modified": "2023-05-14T15:25:17.750Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m06d06720.mov",
    "sha256": "d5b697f998c1f130481a614de36e082cc93f4af811dc3573c83bf6484b722be0",
-   "downloaded": "2026-12-21T04:31:07+00:00"
+   "downloaded": "2026-12-21T04:31:07+00:00",
+   "stages": {
+    "index": "d5b697f998c1f130481a614de36e082cc93f4af811dc3573c83bf6484b722be0"
+   }
   },
   "me613e212": {
    "id": "me613e212",
@@ -2425,12 +2825,15 @@
    "size": "60899619",
    "modified": "2023-05-14T15:22:35.418Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/me613e212.mov",
    "sha256": "d0d1b19e152234f0fe8dd5de694f571029d6333c567cda580c45f4e426846edc",
-   "downloaded": "2026-12-21T04:31:07+00:00"
+   "downloaded": "2026-12-21T04:31:07+00:00",
+   "stages": {
+    "index": "d0d1b19e152234f0fe8dd5de694f571029d6333c567cda580c45f4e426846edc"
+   }
   },
   "ma093bcd0": {
    "id": "ma093bcd0",
@@ -2443,12 +2846,15 @@
    "size": "44171188",
    "modified": "2023-05-14T15:21:03.163Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/ma093bcd0.mov",
    "sha256": "e9109f309948a4cccb311c18528cc782213c9cf9095e30518525fdba3c5ed4c5",
-   "downloaded": "2026-12-21T04:31:07+00:00"
+   "downloaded": "2026-12-21T04:31:07+00:00",
+   "stages": {
+    "index": "e9109f309948a4cccb311c18528cc782213c9cf9095e30518525fdba3c5ed4c5"
+   }
   },
   "m42011cfd": {
    "id": "m42011cfd",
@@ -2461,12 +2867,15 @@
    "size": "24973728",
    "modified": "2023-05-14T14:52:35.634Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m42011cfd.mov",
    "sha256": "fe91eb15e37a141fdf508e68f9a7ef8badcfbcafa2ca8eb401b5106868f5f2a9",
-   "downloaded": "2026-12-21T04:31:07+00:00"
+   "downloaded": "2026-12-21T04:31:07+00:00",
+   "stages": {
+    "index": "fe91eb15e37a141fdf508e68f9a7ef8badcfbcafa2ca8eb401b5106868f5f2a9"
+   }
   },
   "m8d1e324c": {
    "id": "m8d1e324c",
@@ -2479,12 +2888,15 @@
    "size": "24524007",
    "modified": "2023-05-14T14:51:44.253Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m8d1e324c.mov",
    "sha256": "03596b98cf5500b8d001ee76e14b006f36ccd7f112cbe9cc2bedfee0fcc44770",
-   "downloaded": "2026-12-21T04:31:09+00:00"
+   "downloaded": "2026-12-21T04:31:09+00:00",
+   "stages": {
+    "index": "03596b98cf5500b8d001ee76e14b006f36ccd7f112cbe9cc2bedfee0fcc44770"
+   }
   },
   "m0ce6c8ec": {
    "id": "m0ce6c8ec",
@@ -2497,12 +2909,15 @@
    "size": "11192324",
    "modified": "2023-05-14T14:51:03.489Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m0ce6c8ec.mov",
    "sha256": "102c1229615a3efdc60d559bed21b692fb78b7f5cc64fa7c71b454c87939147b",
-   "downloaded": "2026-12-21T04:31:09+00:00"
+   "downloaded": "2026-12-21T04:31:09+00:00",
+   "stages": {
+    "index": "102c1229615a3efdc60d559bed21b692fb78b7f5cc64fa7c71b454c87939147b"
+   }
   },
   "m9fbe92b8": {
    "id": "m9fbe92b8",
@@ -2515,12 +2930,15 @@
    "size": "4514281",
    "modified": "2023-05-14T14:50:42.363Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m9fbe92b8.jpg",
    "sha256": "d945a1bf8fe7c1def6cb88e2de847dc796c2b2f0c297a93cd1d488c5d5d8a873",
-   "downloaded": "2026-12-21T04:31:09+00:00"
+   "downloaded": "2026-12-21T04:31:09+00:00",
+   "stages": {
+    "index": "d945a1bf8fe7c1def6cb88e2de847dc796c2b2f0c297a93cd1d488c5d5d8a873"
+   }
   },
   "mc855bd59": {
    "id": "mc855bd59",
@@ -2533,12 +2951,15 @@
    "size": "4199337",
    "modified": "2023-05-14T13:40:27.667Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mc855bd59.jpg",
    "sha256": "bf27ba7e659c013b5cabb2941fe1030cd2173d204de7f2dc3065e93e66b27e8a",
-   "downloaded": "2026-12-21T04:31:09+00:00"
+   "downloaded": "2026-12-21T04:31:09+00:00",
+   "stages": {
+    "index": "bf27ba7e659c013b5cabb2941fe1030cd2173d204de7f2dc3065e93e66b27e8a"
+   }
   },
   "me224723e": {
    "id": "me224723e",
@@ -2551,12 +2972,15 @@
    "size": "3685433",
    "modified": "2023-05-14T13:40:17.228Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/me224723e.jpg",
    "sha256": "b159c49da279c4495af9e38b0d4c16734cf71528590622bf5753c42462d0c827",
-   "downloaded": "2026-12-21T04:31:10+00:00"
+   "downloaded": "2026-12-21T04:31:10+00:00",
+   "stages": {
+    "index": "b159c49da279c4495af9e38b0d4c16734cf71528590622bf5753c42462d0c827"
+   }
   },
   "mdbb32e75": {
    "id": "mdbb32e75",
@@ -2569,12 +2993,15 @@
    "size": "3648882",
    "modified": "2023-05-14T13:40:08.404Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mdbb32e75.jpg",
    "sha256": "47c4239521ad69408016732db07bc1a9603f1b0b664cc31d22ac30df56316b7d",
-   "downloaded": "2026-12-21T04:31:10+00:00"
+   "downloaded": "2026-12-21T04:31:10+00:00",
+   "stages": {
+    "index": "47c4239521ad69408016732db07bc1a9603f1b0b664cc31d22ac30df56316b7d"
+   }
   },
   "m4bb41a13": {
    "id": "m4bb41a13",
@@ -2587,12 +3014,15 @@
    "size": "3349641",
    "modified": "2023-05-14T13:39:59.836Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m4bb41a13.jpg",
    "sha256": "4c94ce85afa7b7b02e4ce0d260cba2dd0f99fd0ce473e776de2a49060ac751ba",
-   "downloaded": "2026-12-21T04:31:10+00:00"
+   "downloaded": "2026-12-21T04:31:10+00:00",
+   "stages": {
+    "index": "4c94ce85afa7b7b02e4ce0d260cba2dd0f99fd0ce473e776de2a49060ac751ba"
+   }
   },
   "m2f20bf42": {
    "id": "m2f20bf42",
@@ -2605,12 +3035,15 @@
    "size": "3077165",
    "modified": "2023-05-14T13:39:50.666Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m2f20bf42.jpg",
    "sha256": "904b3741e50529240e2b438a2299970b20625e7298797711b56b06d820b8bc31",
-   "downloaded": "2026-12-21T04:31:11+00:00"
+   "downloaded": "2026-12-21T04:31:11+00:00",
+   "stages": {
+    "index": "904b3741e50529240e2b438a2299970b20625e7298797711b56b06d820b8bc31"
+   }
   },
   "mf73b9756": {
    "id": "mf73b9756",
@@ -2623,12 +3056,15 @@
    "size": "3041885",
    "modified": "2023-05-14T13:39:41.407Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mf73b9756.jpg",
    "sha256": "4b76f352156a86b5dcca46391d5325c355935039f9fe4671df2e57cf313486be",
-   "downloaded": "2026-12-21T04:31:11+00:00"
+   "downloaded": "2026-12-21T04:31:11+00:00",
+   "stages": {
+    "index": "4b76f352156a86b5dcca46391d5325c355935039f9fe4671df2e57cf313486be"
+   }
   },
   "m79c45503": {
    "id": "m79c45503",
@@ -2641,12 +3077,15 @@
    "size": "2990198",
    "modified": "2023-05-14T13:39:33.223Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m79c45503.jpg",
    "sha256": "4a54838125c38e16228b950374d0175673a99a3033a71c58d7fa3a1aaba538b9",
-   "downloaded": "2026-12-21T04:31:11+00:00"
+   "downloaded": "2026-12-21T04:31:11+00:00",
+   "stages": {
+    "index": "4a54838125c38e16228b950374d0175673a99a3033a71c58d7fa3a1aaba538b9"
+   }
   },
   "m345a3d4d": {
    "id": "m345a3d4d",
@@ -2659,12 +3098,15 @@
    "size": "2720594",
    "modified": "2023-05-14T13:39:25.317Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m345a3d4d.jpg",
    "sha256": "0e084bf54d5458fdd007ce6860d52dea940d71c628678a14d6a5851e01db7f3d",
-   "downloaded": "2026-12-21T04:31:12+00:00"
+   "downloaded": "2026-12-21T04:31:12+00:00",
+   "stages": {
+    "index": "0e084bf54d5458fdd007ce6860d52dea940d71c628678a14d6a5851e01db7f3d"
+   }
   },
   "m7989394b": {
    "id": "m7989394b",
@@ -2677,12 +3119,15 @@
    "size": "2635506",
    "modified": "2023-05-14T13:38:24.605Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m7989394b.jpg",
    "sha256": "aa5fe0d22ce300d0507b7bf44d1d2a8223d2a8d28473f1b57bcc52c0c54aabc2",
-   "downloaded": "2026-12-21T04:31:12+00:00"
+   "downloaded": "2026-12-21T04:31:12+00:00",
+   "stages": {
+    "index": "aa5fe0d22ce300d0507b7bf44d1d2a8223d2a8d28473f1b57bcc52c0c54aabc2"
+   }
   },
   "m96a2f3db": {
    "id": "m96a2f3db",
@@ -2695,12 +3140,15 @@
    "size": "2492542",
    "modified": "2023-05-14T13:38:16.405Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m96a2f3db.jpg",
    "sha256": "17ac9ecf653d51fd1cb2a78e15347c81efd230d7073e4841f6ca48bc35ec72b8",
-   "downloaded": "2026-12-21T04:31:13+00:00"
+   "downloaded": "2026-12-21T04:31:13+00:00",
+   "stages": {
+    "index": "17ac9ecf653d51fd1cb2a78e15347c81efd230d7073e4841f6ca48bc35ec72b8"
+   }
   },
   "m0d368808": {
    "id": "m0d368808",
@@ -2713,12 +3161,15 @@
    "size": "2325741",
    "modified": "2023-05-14T13:38:09.449Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m0d368808.jpg",
    "sha256": "24f49b936218c7e04336e88f80e02958badd7d287580cf62118471a2e45a133d",
-   "downloaded": "2026-12-21T04:31:13+00:00"
+   "downloaded": "2026-12-21T04:31:13+00:00",
+   "stages": {
+    "index": "24f49b936218c7e04336e88f80e02958badd7d287580cf62118471a2e45a133d"
+   }
   },
   "mdfeeacc7": {
    "id": "mdfeeacc7",
@@ -2731,12 +3182,15 @@
    "size": "1834676",
    "modified": "2023-05-14T13:38:02.135Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/mdfeeacc7.jpg",
    "sha256": "bef5f44cb7e39af5d3bca837d276225c91b2fafc5450c9d1beeeaec29d3a71d0",
-   "downloaded": "2026-12-21T04:31:13+00:00"
+   "downloaded": "2026-12-21T04:31:13+00:00",
+   "stages": {
+    "index": "bef5f44cb7e39af5d3bca837d276225c91b2fafc5450c9d1beeeaec29d3a71d0"
+   }
   },
   "m51523169": {
    "id": "m51523169",
@@ -2749,12 +3203,15 @@
    "size": "1655877",
    "modified": "2023-05-14T13:37:55.867Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m51523169.jpg",
    "sha256": "c587e0a0d88b4dc0d28935c06c2100dcedc64279ffb11f05a706bc604f35f661",
-   "downloaded": "2026-12-21T04:31:14+00:00"
+   "downloaded": "2026-12-21T04:31:14+00:00",
+   "stages": {
+    "index": "c587e0a0d88b4dc0d28935c06c2100dcedc64279ffb11f05a706bc604f35f661"
+   }
   },
   "m33b81337": {
    "id": "m33b81337",
@@ -2767,12 +3224,15 @@
    "size": "1646695",
    "modified": "2023-05-14T13:37:50.321Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m33b81337.jpg",
    "sha256": "50e98b4fa68f5632bd4cf884fb9205e2bcb2b992e73540d92d05086bec6883f9",
-   "downloaded": "2026-12-21T04:31:14+00:00"
+   "downloaded": "2026-12-21T04:31:14+00:00",
+   "stages": {
+    "index": "50e98b4fa68f5632bd4cf884fb9205e2bcb2b992e73540d92d05086bec6883f9"
+   }
   },
   "m06d793fc": {
    "id": "m06d793fc",
@@ -2785,12 +3245,15 @@
    "size": "1632014",
    "modified": "2023-05-14T13:37:45.327Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m06d793fc.jpg",
    "sha256": "f6a77efbafc8292ae129283d3a72ccbfa8ba5941e9f79cd3645d38971a4dbced",
-   "downloaded": "2026-12-21T04:31:14+00:00"
+   "downloaded": "2026-12-21T04:31:14+00:00",
+   "stages": {
+    "index": "f6a77efbafc8292ae129283d3a72ccbfa8ba5941e9f79cd3645d38971a4dbced"
+   }
   },
   "m63a24b51": {
    "id": "m63a24b51",
@@ -2803,12 +3266,15 @@
    "size": "1553547",
    "modified": "2023-05-14T13:37:39.583Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m63a24b51.jpg",
    "sha256": "95c3932ccfdc9de524dff2ff95b2b2d671ba118f6faf49d2e85f66ff6a835cf0",
-   "downloaded": "2026-12-21T04:31:15+00:00"
+   "downloaded": "2026-12-21T04:31:15+00:00",
+   "stages": {
+    "index": "95c3932ccfdc9de524dff2ff95b2b2d671ba118f6faf49d2e85f66ff6a835cf0"
+   }
   },
   "m74cfb44f": {
    "id": "m74cfb44f",
@@ -2821,12 +3287,15 @@
    "size": "1407566",
    "modified": "2023-05-14T13:37:33.982Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m74cfb44f.jpg",
    "sha256": "aa1db78c2562be1bba1c2483133a18080544e84dfe0e10dc9613c27ce134fcf7",
-   "downloaded": "2026-12-21T04:31:15+00:00"
+   "downloaded": "2026-12-21T04:31:15+00:00",
+   "stages": {
+    "index": "aa1db78c2562be1bba1c2483133a18080544e84dfe0e10dc9613c27ce134fcf7"
+   }
   },
   "m434fbcad": {
    "id": "m434fbcad",
@@ -2839,12 +3308,15 @@
    "size": "1316033",
    "modified": "2023-05-14T13:37:29.359Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m434fbcad.jpg",
    "sha256": "25fa31dc79ac6719d5d4a4301b90f8ddb20d7f2cd88a29012ddaeda49204b364",
-   "downloaded": "2026-12-21T04:31:15+00:00"
+   "downloaded": "2026-12-21T04:31:15+00:00",
+   "stages": {
+    "index": "25fa31dc79ac6719d5d4a4301b90f8ddb20d7f2cd88a29012ddaeda49204b364"
+   }
   },
   "m84573907": {
    "id": "m84573907",
@@ -2857,12 +3329,15 @@
    "size": "1306664",
    "modified": "2023-05-14T13:37:24.239Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m84573907.jpg",
    "sha256": "469a518e712a0974d0262f0549e9be27f0416d9cfc3b96e20966aee811faf2ab",
-   "downloaded": "2026-12-21T04:31:16+00:00"
+   "downloaded": "2026-12-21T04:31:16+00:00",
+   "stages": {
+    "index": "469a518e712a0974d0262f0549e9be27f0416d9cfc3b96e20966aee811faf2ab"
+   }
   },
   "meb52b64c": {
    "id": "meb52b64c",
@@ -2875,12 +3350,15 @@
    "size": "1286626",
    "modified": "2023-05-14T13:37:19.367Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/meb52b64c.jpg",
    "sha256": "df3f7de7973927790fe2618d4aa78d32b6a19df19b009061db19b5c925e6e7bf",
-   "downloaded": "2026-12-21T04:31:16+00:00"
+   "downloaded": "2026-12-21T04:31:16+00:00",
+   "stages": {
+    "index": "df3f7de7973927790fe2618d4aa78d32b6a19df19b009061db19b5c925e6e7bf"
+   }
   },
   "m635e0118": {
    "id": "m635e0118",
@@ -2893,12 +3371,15 @@
    "size": "1250368",
    "modified": "2023-05-14T13:37:14.331Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m635e0118.jpg",
    "sha256": "035cc2411754006d9dd89362f79920316278de9db92d55b5c7057d3e6a2916a0",
-   "downloaded": "2026-12-21T04:31:16+00:00"
+   "downloaded": "2026-12-21T04:31:16+00:00",
+   "stages": {
+    "index": "035cc2411754006d9dd89362f79920316278de9db92d55b5c7057d3e6a2916a0"
+   }
   },
   "m1eac3737": {
    "id": "m1eac3737",
@@ -2911,12 +3392,15 @@
    "size": "1247269",
    "modified": "2023-05-14T13:37:09.536Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m1eac3737.jpg",
    "sha256": "9ffe81b8e17f1318405fd69e2b26ea8997b46714f15f284f8d069fdf47ae8962",
-   "downloaded": "2026-12-21T04:31:17+00:00"
+   "downloaded": "2026-12-21T04:31:17+00:00",
+   "stages": {
+    "index": "9ffe81b8e17f1318405fd69e2b26ea8997b46714f15f284f8d069fdf47ae8962"
+   }
   },
   "m3685e14b": {
    "id": "m3685e14b",
@@ -2929,12 +3413,15 @@
    "size": "1240574",
    "modified": "2023-05-14T13:37:04.915Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m3685e14b.jpg",
    "sha256": "d3b4d72901ab50c408c4d5f1eb693838fde636b7eff25134319dd043332884c3",
-   "downloaded": "2026-12-21T04:31:18+00:00"
+   "downloaded": "2026-12-21T04:31:18+00:00",
+   "stages": {
+    "index": "d3b4d72901ab50c408c4d5f1eb693838fde636b7eff25134319dd043332884c3"
+   }
   },
   "m25d40aac": {
    "id": "m25d40aac",
@@ -2947,12 +3434,15 @@
    "size": "1188391",
    "modified": "2023-05-14T13:36:59.988Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m25d40aac.jpg",
    "sha256": "7b4aec7a6ba0b7e6af11c8f72e2809002d7207251441e4936356180fcfe74dbc",
-   "downloaded": "2026-12-21T04:31:18+00:00"
+   "downloaded": "2026-12-21T04:31:18+00:00",
+   "stages": {
+    "index": "7b4aec7a6ba0b7e6af11c8f72e2809002d7207251441e4936356180fcfe74dbc"
+   }
   },
   "m3a0496d1": {
    "id": "m3a0496d1",
@@ -2965,12 +3455,15 @@
    "size": "406479847",
    "modified": "2026-11-14T14:10:19Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m3a0496d1.mp4",
    "sha256": "13c98084e9434a1cfd4070d6098771c0a53d71add30fad828b06e81fcf534f6d",
-   "downloaded": "2026-12-21T04:31:33+00:00"
+   "downloaded": "2026-12-21T04:31:33+00:00",
+   "stages": {
+    "index": "13c98084e9434a1cfd4070d6098771c0a53d71add30fad828b06e81fcf534f6d"
+   }
   },
   "m21eab119": {
    "id": "m21eab119",
@@ -2983,12 +3476,15 @@
    "size": "86524067",
    "modified": "2026-11-14T13:03:04Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m21eab119.mp4",
    "sha256": "db876719b0b836c96717a7d5deee3fa7702fc4f8c77518a613970689aa5bccc3",
-   "downloaded": "2026-12-21T04:31:33+00:00"
+   "downloaded": "2026-12-21T04:31:33+00:00",
+   "stages": {
+    "index": "db876719b0b836c96717a7d5deee3fa7702fc4f8c77518a613970689aa5bccc3"
+   }
   },
   "m4d56c8a6": {
    "id": "m4d56c8a6",
@@ -3001,12 +3497,15 @@
    "size": "41406430",
    "modified": "2026-11-14T13:02:57Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m4d56c8a6.mp4",
    "sha256": "dca9cd82855f18560c19962100a3c4152f2a2f310525aea8f3e8f13a817776db",
-   "downloaded": "2026-12-21T04:31:33+00:00"
+   "downloaded": "2026-12-21T04:31:33+00:00",
+   "stages": {
+    "index": "dca9cd82855f18560c19962100a3c4152f2a2f310525aea8f3e8f13a817776db"
+   }
   },
   "ma3225fe8": {
    "id": "ma3225fe8",
@@ -3019,12 +3518,15 @@
    "size": "122562103",
    "modified": "2026-11-14T13:03:02Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/ma3225fe8.mp4",
    "sha256": "069fa93f7e222b0e6e223b1791d490a2eb8399ec7ddcf199e1a30dfac909ee8d",
-   "downloaded": "2026-12-21T04:31:33+00:00"
+   "downloaded": "2026-12-21T04:31:33+00:00",
+   "stages": {
+    "index": "069fa93f7e222b0e6e223b1791d490a2eb8399ec7ddcf199e1a30dfac909ee8d"
+   }
   },
   "m11fdb853": {
    "id": "m11fdb853",
@@ -3037,12 +3539,15 @@
    "size": "22562391",
    "modified": "2026-11-14T13:03:03Z",
    "md5": null,
-   "status": "ready",
+   "status": "indexed",
    "first_seen": "2026-12-21T04:29:31+00:00",
    "history": [],
    "local": "cache/media/m11fdb853.mp4",
    "sha256": "522999ee29be9c6c4a39dc5d751e4b46198bdcdd369b8c95db21b5bfd95ecc37",
-   "downloaded": "2026-12-21T04:31:33+00:00"
+   "downloaded": "2026-12-21T04:31:33+00:00",
+   "stages": {
+    "index": "522999ee29be9c6c4a39dc5d751e4b46198bdcdd369b8c95db21b5bfd95ecc37"
+   }
   }
  },
  "scans": [
@@ -3061,5 +3566,5 @@
    }
   }
  ],
- "updated": "2026-12-21T04:31:38+00:00"
+ "updated": "2026-12-21T04:39:57+00:00"
 }

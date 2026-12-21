@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4032,
+  "h": 3024,
+  "taken": "2025:06:19 15:46:06",
+  "luma_mean": 81.4
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m8ac99442",
+ "name": "IMG_8476.JPG",
+ "kind": "photo",
+ "sha256": "099273c9f08a7326e23f2c8d97607a34c82bd68192816d1addc55a8c1424ad56",
+ "indexed": "2026-12-21T04:36:11+00:00"
+}

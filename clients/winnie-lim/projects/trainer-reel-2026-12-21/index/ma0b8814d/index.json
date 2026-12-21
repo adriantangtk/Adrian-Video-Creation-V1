@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": null,
+  "luma_mean": 96.6
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "ma0b8814d",
+ "name": "IMG_5697.HEIC",
+ "kind": "photo",
+ "sha256": "b65dd77c817ba1d7d9281035a701148edb9b0f9cc1e847f48e111ac7c193ce73",
+ "indexed": "2026-12-21T04:36:27+00:00"
+}

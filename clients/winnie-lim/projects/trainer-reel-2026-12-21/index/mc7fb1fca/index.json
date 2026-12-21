@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": null,
+  "luma_mean": 104.3
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mc7fb1fca",
+ "name": "IMG_5706.HEIC",
+ "kind": "photo",
+ "sha256": "ce2f974e3ca4d32c13f465eef974dee3beee18e7bdca3a2a891394fff88ac834",
+ "indexed": "2026-12-21T04:34:57+00:00"
+}

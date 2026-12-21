@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": null,
+  "luma_mean": 99.5
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mf5419098",
+ "name": "IMG_5705.HEIC",
+ "kind": "photo",
+ "sha256": "46040a548b1574658da0f9904509b8161bcc961344d1966d1c3bf0270ce2bb8f",
+ "indexed": "2026-12-21T04:36:27+00:00"
+}

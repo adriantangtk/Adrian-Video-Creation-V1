@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": null,
+  "luma_mean": 121.6
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mb37a2abd",
+ "name": "IMG_5695.HEIC",
+ "kind": "photo",
+ "sha256": "4e796c2c18720750d476486142e0173577b4e7687599a01f3fd82b29d2ca5ec3",
+ "indexed": "2026-12-21T04:36:27+00:00"
+}

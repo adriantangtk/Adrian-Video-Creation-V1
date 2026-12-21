@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3000,
+  "h": 4000,
+  "taken": "2025:10:23 14:36:42",
+  "luma_mean": 98.6
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "me9bba56f",
+ "name": "20251023_143641.jpg",
+ "kind": "photo",
+ "sha256": "542906f10b959139538919adb5118e33f53a5b824204444397cddf207eae5426",
+ "indexed": "2026-12-21T04:33:29+00:00"
+}

@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4032,
+  "h": 3024,
+  "taken": "2023:05:10 10:48:23",
+  "luma_mean": 99.5
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m4bb41a13",
+ "name": "IMG_7393.JPG",
+ "kind": "photo",
+ "sha256": "4c94ce85afa7b7b02e4ce0d260cba2dd0f99fd0ce473e776de2a49060ac751ba",
+ "indexed": "2026-12-21T04:37:03+00:00"
+}

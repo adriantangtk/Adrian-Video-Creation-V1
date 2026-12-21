@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": null,
+  "luma_mean": 98.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mf58c7e58",
+ "name": "IMG_5710.HEIC",
+ "kind": "photo",
+ "sha256": "ca6a06060aca94eed0e8b284eff55094902f15f7e98b066efaedb7bb977cc391",
+ "indexed": "2026-12-21T04:36:28+00:00"
+}

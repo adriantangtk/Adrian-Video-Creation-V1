@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4032,
+  "h": 3024,
+  "taken": "2025:06:19 16:04:43",
+  "luma_mean": 81.8
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m145f5532",
+ "name": "IMG_8499.JPG",
+ "kind": "photo",
+ "sha256": "edc8faeef0e6288c3115a9612fd1f58a8a4ac9c6ad139e083625e3f196a484fe",
+ "indexed": "2026-12-21T04:35:46+00:00"
+}

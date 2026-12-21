@@ -1,0 +1,53 @@
+{
+ "probe": {
+  "duration": 0.433333,
+  "size": 1323001,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2025-06-19T07:45:54.000000Z",
+  "video": {
+   "codec": "h264",
+   "w": 1920,
+   "h": 1080,
+   "fps": 60.0,
+   "rotation": 0,
+   "pix_fmt": "yuv420p",
+   "frames": 26,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 0.433
+  }
+ ],
+ "quality": {
+  "frames_decoded": 26,
+  "luma_mean": 106.1,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 10.1,
+  "audio": {
+   "lufs": -15.7,
+   "true_peak": "-5.3",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m97ac0311",
+ "name": "IMG_8473.MOV",
+ "kind": "video",
+ "sha256": "eb76766fec94e9552bd0fe69e5cc866394fc16c804fb7a1d0f2ee82c07354b5a",
+ "indexed": "2026-12-21T04:36:13+00:00"
+}

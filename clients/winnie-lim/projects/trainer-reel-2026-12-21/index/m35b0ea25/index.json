@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": "2025:06:19 17:28:54",
+  "luma_mean": 86.8
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m35b0ea25",
+ "name": "IMG_8520.JPG",
+ "kind": "photo",
+ "sha256": "00759f9c4b35cb180587de96183eaba838cee10937bce32fb4276d4617bae277",
+ "indexed": "2026-12-21T04:36:28+00:00"
+}

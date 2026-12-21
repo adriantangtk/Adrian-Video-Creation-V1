@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": "2025:06:19 15:43:50",
+  "luma_mean": 98.9
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m67adf0ba",
+ "name": "IMG_8467.JPG",
+ "kind": "photo",
+ "sha256": "a0c07c270093c047b81cb9f34dc51a8ce95cf7f8470e3acb7641d0e7cdafb405",
+ "indexed": "2026-12-21T04:35:51+00:00"
+}

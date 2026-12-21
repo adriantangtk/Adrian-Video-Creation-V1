@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": "2023:05:10 10:48:30",
+  "luma_mean": 89.1
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mdfeeacc7",
+ "name": "IMG_7394.JPG",
+ "kind": "photo",
+ "sha256": "bef5f44cb7e39af5d3bca837d276225c91b2fafc5450c9d1beeeaec29d3a71d0",
+ "indexed": "2026-12-21T04:37:04+00:00"
+}

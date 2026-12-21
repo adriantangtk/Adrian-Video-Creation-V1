@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 1980,
+  "h": 3520,
+  "taken": "2023:05:10 11:11:05",
+  "luma_mean": 86.6
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m51523169",
+ "name": "IMG_7436.JPG",
+ "kind": "photo",
+ "sha256": "c587e0a0d88b4dc0d28935c06c2100dcedc64279ffb11f05a706bc604f35f661",
+ "indexed": "2026-12-21T04:37:04+00:00"
+}

@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 1753,
+  "h": 1315,
+  "taken": null,
+  "luma_mean": 88.2
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m21c613f6",
+ "name": "MicrosoftTeams-image (13).png",
+ "kind": "photo",
+ "sha256": "1045bca4f850a426ce9b4f9328299952c2a400f2277ce88fa074bf4b9038265b",
+ "indexed": "2026-12-21T04:36:28+00:00"
+}

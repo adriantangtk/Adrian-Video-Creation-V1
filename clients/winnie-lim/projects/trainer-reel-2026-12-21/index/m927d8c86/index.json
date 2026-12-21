@@ -1,0 +1,63 @@
+{
+ "probe": {
+  "duration": 5.205,
+  "size": 7812238,
+  "format": "mov,mp4,m4a,3gp,3g2,mj2",
+  "created": "2025-06-19T08:30:27.000000Z",
+  "video": {
+   "codec": "hevc",
+   "w": 1080,
+   "h": 1920,
+   "fps": 29.971,
+   "rotation": -90,
+   "pix_fmt": "yuv420p",
+   "frames": 156,
+   "hdr": false
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 44100,
+   "channels": 2
+  }
+ },
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 5.205
+  }
+ ],
+ "quality": {
+  "frames_decoded": 156,
+  "luma_mean": 86.3,
+  "dark_pct": 0.0,
+  "bright_pct": 0.0,
+  "sat_mean": 10.0,
+  "audio": {
+   "lufs": -15.4,
+   "true_peak": "-1.4",
+   "silences": []
+  }
+ },
+ "thumbs": [
+  {
+   "t": 0.1,
+   "file": "thumbs/t0000100.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 2.0,
+   "file": "thumbs/t0002000.jpg",
+   "why": "interval"
+  },
+  {
+   "t": 4.0,
+   "file": "thumbs/t0004000.jpg",
+   "why": "interval"
+  }
+ ],
+ "id": "m927d8c86",
+ "name": "IMG_5700.MOV",
+ "kind": "video",
+ "sha256": "0a8ab2e560cf1250ac0e200c27f52ca6278d7c7e9f7edeee075ec8a75156c7fe",
+ "indexed": "2026-12-21T04:34:38+00:00"
+}

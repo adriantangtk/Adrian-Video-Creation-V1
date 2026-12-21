@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 2160,
+  "h": 3840,
+  "taken": "2025:06:19 16:05:15",
+  "luma_mean": 88.6
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m1526324e",
+ "name": "E6B4988A-7EE2-40E9-B9B0-211B2C5A1A0C.jpg",
+ "kind": "photo",
+ "sha256": "839b2cc01789b3b95c2872fcf27b5335940261b812adbf672db189f6a44c806c",
+ "indexed": "2026-12-21T04:35:40+00:00"
+}

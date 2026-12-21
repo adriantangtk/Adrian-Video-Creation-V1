@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 1980,
+  "h": 3520,
+  "taken": "2023:05:10 10:53:53",
+  "luma_mean": 96.9
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m25d40aac",
+ "name": "IMG_7410.JPG",
+ "kind": "photo",
+ "sha256": "7b4aec7a6ba0b7e6af11c8f72e2809002d7207251441e4936356180fcfe74dbc",
+ "indexed": "2026-12-21T04:37:04+00:00"
+}

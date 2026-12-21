@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": "2025:06:19 16:17:30",
+  "luma_mean": 88.0
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "meb39f8e3",
+ "name": "IMG_8506.JPG",
+ "kind": "photo",
+ "sha256": "3685257dda8185508701535d7a33d390b30419a220aba49a78a8c13060ad2be4",
+ "indexed": "2026-12-21T04:35:39+00:00"
+}

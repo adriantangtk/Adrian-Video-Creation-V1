@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4032,
+  "h": 3024,
+  "taken": "2023:05:10 09:06:10",
+  "luma_mean": 96.7
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m79c45503",
+ "name": "IMG_7365.JPG",
+ "kind": "photo",
+ "sha256": "4a54838125c38e16228b950374d0175673a99a3033a71c58d7fa3a1aaba538b9",
+ "indexed": "2026-12-21T04:37:03+00:00"
+}

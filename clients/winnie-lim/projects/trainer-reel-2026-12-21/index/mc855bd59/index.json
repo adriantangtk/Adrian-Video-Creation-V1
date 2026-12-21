@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": "2023:05:10 10:48:18",
+  "luma_mean": 92.3
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mc855bd59",
+ "name": "IMG_7392.JPG",
+ "kind": "photo",
+ "sha256": "bf27ba7e659c013b5cabb2941fe1030cd2173d204de7f2dc3065e93e66b27e8a",
+ "indexed": "2026-12-21T04:37:02+00:00"
+}

@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "taken": "2025:06:19 17:28:51",
+  "luma_mean": 89.6
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "mafea8078",
+ "name": "IMG_8519.JPG",
+ "kind": "photo",
+ "sha256": "81bfe4b50893f2f0331abc5943554cf3105c0f60a2453007bc860eefcac3b8a0",
+ "indexed": "2026-12-21T04:34:57+00:00"
+}

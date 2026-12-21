@@ -1,0 +1,23 @@
+{
+ "probe": {
+  "kind": "photo",
+  "w": 4032,
+  "h": 3024,
+  "taken": "2025:06:19 16:04:45",
+  "luma_mean": 76.9
+ },
+ "thumbs": [
+  {
+   "t": 0,
+   "file": "thumbs/t0000000.jpg",
+   "why": "photo"
+  }
+ ],
+ "scenes": [],
+ "quality": {},
+ "id": "m57623070",
+ "name": "IMG_8501.JPG",
+ "kind": "photo",
+ "sha256": "e7b9a846b4a3d7a3bc4b0994c89849088ebaa81ac6c73084ce11c21b1201e7ac",
+ "indexed": "2026-12-21T04:35:45+00:00"
+}
