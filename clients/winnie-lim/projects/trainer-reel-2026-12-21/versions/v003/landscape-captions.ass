@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter,56,&H00FFFFFF,&H009A9A9A,&H00000000,&H60000000,-1,0,0,0,100,100,0,0,1,4.5,1.5,2,96,96,120,1
+Style: Hook,Inter,84,&H00FFFFFF,&H00439FFF,&H00000000,&H60000000,-1,0,0,0,100,100,0,0,1,5,2,5,96,96,0,1
+Style: Kinetic,Inter,110,&H00FFFFFF,&H00439FFF,&H00000000,&H60000000,-1,0,0,0,100,100,0,0,1,5,2,5,96,96,0,1
+Style: Lower,Inter,42,&H00FFFFFF,&H00439FFF,&H0022160F,&H60000000,-1,0,0,0,100,100,0,0,3,14,0,1,96,96,90,1
+Style: Callout,Inter,40,&H00FFFFFF,&H00439FFF,&H0022160F,&H60000000,-1,0,0,0,100,100,0,0,3,12,0,5,96,96,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:00.98,Caption,,0,0,0,,3…
+Dialogue: 0,0:00:01.21,0:00:01.96,Caption,,0,0,0,,2…
+Dialogue: 0,0:00:01.96,0:00:02.69,Caption,,0,0,0,,1…
+Dialogue: 0,0:00:02.69,0:00:03.30,Caption,,0,0,0,,Let's go!
+Dialogue: 1,0:00:03.43,0:00:05.33,Hook,,0,0,0,,{\an5\pos(960.0,200)\fscx40\fscy40\t(0,140,\fscx108\fscy108)\t(140,230,\fscx100\fscy100)\fad(0,160)}{\c&H00439FFF}ENERGY.{\r}
+Dialogue: 1,0:00:05.41,0:00:07.31,Hook,,0,0,0,,{\an5\pos(960.0,200)\fscx40\fscy40\t(0,140,\fscx108\fscy108)\t(140,230,\fscx100\fscy100)\fad(0,160)}{\c&H00439FFF}INSIGHT.{\r}
+Dialogue: 1,0:00:07.40,0:00:09.30,Hook,,0,0,0,,{\an5\pos(960.0,200)\fscx40\fscy40\t(0,140,\fscx108\fscy108)\t(140,230,\fscx100\fscy100)\fad(0,160)}{\c&H00439FFF}HEART.{\r}
+Dialogue: 0,0:00:16.04,0:00:17.04,Caption,,0,0,0,,Before we start,
+Dialogue: 1,0:00:16.38,0:00:19.58,Lower,,0,0,0,,{\an1\move(16,150,106,150,0,260)\fad(120,160)}Winnie Lim · Facilitator, Thriving Talents
+Dialogue: 0,0:00:17.04,0:00:19.90,Caption,,0,0,0,,I'll just take one minute to introduce a bit
+Dialogue: 0,0:00:19.90,0:00:22.40,Caption,,0,0,0,,on what we do and also about myself.
+Dialogue: 0,0:00:22.14,0:00:24.38,Caption,,0,0,0,,We all come from a different background,
+Dialogue: 1,0:00:22.44,0:00:25.04,Lower,,0,0,0,,{\an1\move(16,150,106,150,0,260)\fad(120,160)}Dutch Lady · Sales team · 2023
+Dialogue: 0,0:00:24.38,0:00:27.48,Caption,,0,0,0,,different races, different region,
+Dialogue: 0,0:00:27.48,0:00:29.14,Caption,,0,0,0,,different channel.
+Dialogue: 0,0:00:29.14,0:00:32.14,Caption,,0,0,0,,Yes, but we have the same goals.
+Dialogue: 1,0:00:38.16,0:00:41.56,Kinetic,,0,0,0,,{\an5\pos(960.0,540)\fscx40\fscy40\t(0,140,\fscx108\fscy108)\t(140,230,\fscx100\fscy100)\fad(0,160)}EVERY ROOM.\N{\c&H00439FFF}ONE FACILITATOR.{\r}
+Dialogue: 1,0:00:42.07,0:00:44.27,Kinetic,,0,0,0,,{\an5\pos(960,300)\fscx40\fscy40\t(0,140,\fscx108\fscy108)\t(140,230,\fscx100\fscy100)\fad(0,160)}01 · {\c&H00439FFF}ENERGY{\r}
+Dialogue: 1,0:00:44.57,0:00:47.17,Lower,,0,0,0,,{\an1\move(16,150,106,150,0,260)\fad(120,160)}SLB · Tax Team Building · 2025
+Dialogue: 0,0:00:48.01,0:00:49.96,Caption,,0,0,0,,How is the tea break?
+Dialogue: 1,0:00:48.27,0:00:50.67,Lower,,0,0,0,,{\an1\move(16,150,106,150,0,260)\fad(120,160)}Blueprint · Business simulation · 2025
+Dialogue: 0,0:00:49.96,0:00:51.97,Caption,,0,0,0,,Good or no good?
+Dialogue: 0,0:00:52.01,0:00:54.48,Caption,,0,0,0,,Okay lah!
+Dialogue: 0,0:00:54.48,0:00:57.97,Caption,,0,0,0,,That's a very Malaysian way to answer.
+Dialogue: 1,0:00:58.08,0:01:00.28,Kinetic,,0,0,0,,{\an5\pos(960,300)\fscx40\fscy40\t(0,140,\fscx108\fscy108)\t(140,230,\fscx100\fscy100)\fad(0,160)}02 · {\c&H00439FFF}INSIGHT{\r}
+Dialogue: 0,0:00:58.12,0:00:59.96,Caption,,0,0,0,,They are the leader,
+Dialogue: 0,0:00:59.96,0:01:01.94,Caption,,0,0,0,,they are the go-getter,
+Dialogue: 0,0:01:01.94,0:01:03.72,Caption,,0,0,0,,they must make things happen.
+Dialogue: 0,0:01:05.99,0:01:07.44,Caption,,0,0,0,,Don't tell them you cannot do it.
+Dialogue: 1,0:01:06.18,0:01:08.78,Lower,,0,0,0,,{\an1\move(16,150,106,150,0,260)\fad(120,160)}SLB · Tax Team Building · 2025
+Dialogue: 0,0:01:07.59,0:01:11.95,Caption,,0,0,0,,Or don't promise them you can do it.
+Dialogue: 0,0:01:12.07,0:01:13.91,Caption,,0,0,0,,So if let's say you need to tell them you cannot do it,
+Dialogue: 0,0:01:14.05,0:01:16.31,Caption,,0,0,0,,make sure you give them plan B, contingency plan.
+Dialogue: 0,0:01:16.31,0:01:19.91,Caption,,0,0,0,,Tell them what works. They care what works.
+Dialogue: 1,0:01:22.11,0:01:24.31,Kinetic,,0,0,0,,{\an5\pos(960,300)\fscx40\fscy40\t(0,140,\fscx108\fscy108)\t(140,230,\fscx100\fscy100)\fad(0,160)}03 · {\c&H00439FFF}HEART{\r}
+Dialogue: 0,0:01:22.20,0:01:23.99,Caption,,0,0,0,,Just participate as many as you can
+Dialogue: 0,0:01:24.12,0:01:27.69,Caption,,0,0,0,,because you're going to have a different experience.
+Dialogue: 1,0:01:28.01,0:01:30.21,Lower,,0,0,0,,{\an1\move(16,150,106,150,0,260)\fad(120,160)}Cagamas · Aspiration & Development · 2026
+Dialogue: 0,0:01:29.49,0:01:32.32,Caption,,0,0,0,,I want you to go back to a moment
+Dialogue: 1,0:01:29.70,0:01:32.30,Lower,,0,0,0,,{\an1\move(16,150,106,150,0,260)\fad(120,160)}Dutch Lady · Gratitude round
+Dialogue: 0,0:01:32.64,0:01:38.13,Caption,,0,0,0,,that you feel so grateful.
+Dialogue: 0,0:01:37.90,0:01:42.88,Caption,,0,0,0,,I want you to make the picture brighter,
+Dialogue: 0,0:01:42.99,0:01:46.80,Caption,,0,0,0,,make the picture bigger.
+Dialogue: 1,0:01:54.21,0:01:57.01,Lower,,0,0,0,,{\an1\move(16,150,106,150,0,260)\fad(120,160)}Shell · TSOKL Away Day · 2026
+Dialogue: 0,0:01:54.34,0:01:55.75,Caption,,0,0,0,,Okay,
+Dialogue: 0,0:01:56.31,0:01:57.67,Caption,,0,0,0,,three, two and one,
+Dialogue: 0,0:01:57.67,0:01:58.05,Caption,,0,0,0,,let's go!

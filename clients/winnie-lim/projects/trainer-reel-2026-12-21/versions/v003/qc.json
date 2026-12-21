@@ -1,0 +1,35 @@
+{
+ "landscape": {
+  "file": "/home/user/Adrian-Video-Creation-V1/clients/winnie-lim/projects/trainer-reel-2026-12-21/versions/v003/winnie-lim-trainer-reel-2026-12-21-landscape-v003.mp4",
+  "format": "landscape",
+  "checked": "2026-12-21T08:37:49+00:00",
+  "probe": {
+   "duration": 138.033333,
+   "size": 83021867,
+   "format": "mov,mp4,m4a,3gp,3g2,mj2",
+   "created": null,
+   "video": {
+    "codec": "h264",
+    "w": 1920,
+    "h": 1080,
+    "fps": 30.0,
+    "rotation": 0,
+    "pix_fmt": "yuv420p",
+    "frames": 4141,
+    "hdr": false
+   },
+   "audio": {
+    "codec": "aac",
+    "rate": 48000,
+    "channels": 2
+   }
+  },
+  "lufs": -14.6,
+  "true_peak": -2.7,
+  "black": [],
+  "freeze_starts": [],
+  "issues": [],
+  "size_mb": 83.02,
+  "review_sheet": "/home/user/Adrian-Video-Creation-V1/clients/winnie-lim/projects/trainer-reel-2026-12-21/versions/v003/stills/landscape-review.jpg"
+ }
+}
